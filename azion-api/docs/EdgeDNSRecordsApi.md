@@ -13,7 +13,7 @@ Method | HTTP request | Description
 
 
 # **createDnsRecord**
-> RecordResponse createDnsRecord(recordRequest)
+> RecordResponse createDnsRecord(zoneId, recordRequest)
 
 Create a new DNS Record in a DNS Zone for your account.
 
@@ -21,17 +21,18 @@ Create a new DNS Record in a DNS Zone for your account.
 
 
 ```typescript
-import { createConfiguration, EdgeDNSRecordsApi } from '';
-import type { EdgeDNSRecordsApiCreateDnsRecordRequest } from '';
+import { createConfiguration, EdgeDNSRecordsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSRecordsApi(configuration);
 
-const request: EdgeDNSRecordsApiCreateDnsRecordRequest = {
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-  
-  recordRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.createDnsRecord(
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+  // recordRequest
+  {
     description: "",
     name: "@",
     ttl: 3600,
@@ -42,9 +43,7 @@ const request: EdgeDNSRecordsApiCreateDnsRecordRequest = {
     policy: "simple",
     weight: 255,
   },
-};
-
-const data = await apiInstance.createDnsRecord(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -87,7 +86,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteDnsRecord**
-> DeleteResponse deleteDnsRecord()
+> DeleteResponse deleteDnsRecord(recordId, zoneId)
 
 Delete a specific DNS Record from a DNS Zone in your account.
 
@@ -95,20 +94,19 @@ Delete a specific DNS Record from a DNS Zone in your account.
 
 
 ```typescript
-import { createConfiguration, EdgeDNSRecordsApi } from '';
-import type { EdgeDNSRecordsApiDeleteDnsRecordRequest } from '';
+import { createConfiguration, EdgeDNSRecordsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSRecordsApi(configuration);
 
-const request: EdgeDNSRecordsApiDeleteDnsRecordRequest = {
-    // A unique integer value identifying the DNS Record.
-  recordId: 1,
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-};
-
-const data = await apiInstance.deleteDnsRecord(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.deleteDnsRecord(
+  // recordId: A unique integer value identifying the DNS Record.
+  1,
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -151,7 +149,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listDnsRecords**
-> PaginatedRecordList listDnsRecords()
+> PaginatedRecordList listDnsRecords(zoneId, fields?, ordering?, page?, pageSize?, search?)
 
 List all DNS Records from a DNS Zone owned by your account.
 
@@ -159,28 +157,27 @@ List all DNS Records from a DNS Zone owned by your account.
 
 
 ```typescript
-import { createConfiguration, EdgeDNSRecordsApi } from '';
-import type { EdgeDNSRecordsApiListDnsRecordsRequest } from '';
+import { createConfiguration, EdgeDNSRecordsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSRecordsApi(configuration);
 
-const request: EdgeDNSRecordsApiListDnsRecordsRequest = {
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Which field to use when ordering the results. (optional)
-  ordering: "ordering_example",
-    // A page number within the paginated result set. (optional)
-  page: 1,
-    // A numeric value that indicates the number of items per page. (optional)
-  pageSize: 1,
-    // A search term. (optional)
-  search: "search_example",
-};
-
-const data = await apiInstance.listDnsRecords(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listDnsRecords(
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // ordering: Which field to use when ordering the results. (optional)
+  "ordering_example",
+  // page: A page number within the paginated result set. (optional)
+  1,
+  // pageSize: A numeric value that indicates the number of items per page. (optional)
+  1,
+  // search: A search term. (optional)
+  "search_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -227,7 +224,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateDnsRecord**
-> RecordResponse partialUpdateDnsRecord()
+> RecordResponse partialUpdateDnsRecord(recordId, zoneId, patchedRecordRequest?)
 
 Update one or more fields of an existing DNS Record without affecting other fields.
 
@@ -235,19 +232,20 @@ Update one or more fields of an existing DNS Record without affecting other fiel
 
 
 ```typescript
-import { createConfiguration, EdgeDNSRecordsApi } from '';
-import type { EdgeDNSRecordsApiPartialUpdateDnsRecordRequest } from '';
+import { createConfiguration, EdgeDNSRecordsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSRecordsApi(configuration);
 
-const request: EdgeDNSRecordsApiPartialUpdateDnsRecordRequest = {
-    // A unique integer value identifying the DNS Record.
-  recordId: 1,
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-  
-  patchedRecordRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.partialUpdateDnsRecord(
+  // recordId: A unique integer value identifying the DNS Record.
+  1,
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+  // patchedRecordRequest (optional)
+  {
     description: "",
     name: "@",
     ttl: 3600,
@@ -258,9 +256,7 @@ const request: EdgeDNSRecordsApiPartialUpdateDnsRecordRequest = {
     policy: "simple",
     weight: 255,
   },
-};
-
-const data = await apiInstance.partialUpdateDnsRecord(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -304,7 +300,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveDnsRecord**
-> RecordResponse retrieveDnsRecord()
+> RecordResponse retrieveDnsRecord(recordId, zoneId, fields?)
 
 Retrieve details of a specific DNS Record from a DNS Zone in your account.
 
@@ -312,22 +308,21 @@ Retrieve details of a specific DNS Record from a DNS Zone in your account.
 
 
 ```typescript
-import { createConfiguration, EdgeDNSRecordsApi } from '';
-import type { EdgeDNSRecordsApiRetrieveDnsRecordRequest } from '';
+import { createConfiguration, EdgeDNSRecordsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSRecordsApi(configuration);
 
-const request: EdgeDNSRecordsApiRetrieveDnsRecordRequest = {
-    // A unique integer value identifying the DNS Record.
-  recordId: 1,
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.retrieveDnsRecord(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.retrieveDnsRecord(
+  // recordId: A unique integer value identifying the DNS Record.
+  1,
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -371,7 +366,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateDnsRecord**
-> RecordResponse updateDnsRecord(recordRequest)
+> RecordResponse updateDnsRecord(recordId, zoneId, recordRequest)
 
 Update an existing a DNS Record. This replaces the entire DNS Record with the new data provided.
 
@@ -379,19 +374,20 @@ Update an existing a DNS Record. This replaces the entire DNS Record with the ne
 
 
 ```typescript
-import { createConfiguration, EdgeDNSRecordsApi } from '';
-import type { EdgeDNSRecordsApiUpdateDnsRecordRequest } from '';
+import { createConfiguration, EdgeDNSRecordsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSRecordsApi(configuration);
 
-const request: EdgeDNSRecordsApiUpdateDnsRecordRequest = {
-    // A unique integer value identifying the DNS Record.
-  recordId: 1,
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-  
-  recordRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.updateDnsRecord(
+  // recordId: A unique integer value identifying the DNS Record.
+  1,
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+  // recordRequest
+  {
     description: "",
     name: "@",
     ttl: 3600,
@@ -402,9 +398,7 @@ const request: EdgeDNSRecordsApiUpdateDnsRecordRequest = {
     policy: "simple",
     weight: 255,
   },
-};
-
-const data = await apiInstance.updateDnsRecord(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

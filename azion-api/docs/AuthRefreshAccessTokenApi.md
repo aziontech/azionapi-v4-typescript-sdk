@@ -8,7 +8,7 @@ Method | HTTP request | Description
 
 
 # **authUserRefreshToken**
-> TokenResponse authUserRefreshToken()
+> TokenResponse authUserRefreshToken(tokenRequest?)
 
 Refresh JWT access token, via a POST request.
 
@@ -16,20 +16,19 @@ Refresh JWT access token, via a POST request.
 
 
 ```typescript
-import { createConfiguration, AuthRefreshAccessTokenApi } from '';
-import type { AuthRefreshAccessTokenApiAuthUserRefreshTokenRequest } from '';
+import { createConfiguration, AuthRefreshAccessTokenApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new AuthRefreshAccessTokenApi(configuration);
 
-const request: AuthRefreshAccessTokenApiAuthUserRefreshTokenRequest = {
-  
-  tokenRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.authUserRefreshToken(
+  // tokenRequest (optional)
+  {
     accountId: 1,
   },
-};
-
-const data = await apiInstance.authUserRefreshToken(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

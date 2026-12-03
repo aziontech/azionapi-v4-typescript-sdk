@@ -16,15 +16,16 @@ Request a new certificate for your account.
 
 
 ```typescript
-import { createConfiguration, DigitalCertificatesRequestACertificateApi } from '';
-import type { DigitalCertificatesRequestACertificateApiRequestCertificateRequest } from '';
+import { createConfiguration, DigitalCertificatesRequestACertificateApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesRequestACertificateApi(configuration);
 
-const request: DigitalCertificatesRequestACertificateApiRequestCertificateRequest = {
-  
-  certificateRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.requestCertificate(
+  // certificateRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     certificate: "jUR,rZ#UM/?R,Fp^l6$ARj",
     privateKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
@@ -39,9 +40,7 @@ const request: DigitalCertificatesRequestACertificateApiRequestCertificateReques
     ],
     sourceCertificate: 1,
   },
-};
-
-const data = await apiInstance.requestCertificate(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

@@ -22,15 +22,16 @@ Create a new Network List in your account.
 
 
 ```typescript
-import { createConfiguration, NetworkListsApi } from '';
-import type { NetworkListsApiCreateNetworkListRequest } from '';
+import { createConfiguration, NetworkListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new NetworkListsApi(configuration);
 
-const request: NetworkListsApiCreateNetworkListRequest = {
-  
-  networkListRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.createNetworkList(
+  // networkListRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     type: "asn",
     items: [
@@ -38,9 +39,7 @@ const request: NetworkListsApiCreateNetworkListRequest = {
     ],
     active: true,
   },
-};
-
-const data = await apiInstance.createNetworkList(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -82,7 +81,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteNetworkList**
-> DeleteResponse deleteNetworkList()
+> DeleteResponse deleteNetworkList(networkListId)
 
 Delete a specific Network List in your account.
 
@@ -90,18 +89,17 @@ Delete a specific Network List in your account.
 
 
 ```typescript
-import { createConfiguration, NetworkListsApi } from '';
-import type { NetworkListsApiDeleteNetworkListRequest } from '';
+import { createConfiguration, NetworkListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new NetworkListsApi(configuration);
 
-const request: NetworkListsApiDeleteNetworkListRequest = {
-    // A unique integer value identifying the network list.
-  networkListId: 1,
-};
-
-const data = await apiInstance.deleteNetworkList(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.deleteNetworkList(
+  // networkListId: A unique integer value identifying the network list.
+  1,
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -143,7 +141,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listNetworkLists**
-> PaginatedNetworkListSummaryList listNetworkLists()
+> PaginatedNetworkListSummaryList listNetworkLists(fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, listTypeIn?, name?, ordering?, page?, pageSize?, search?)
 
 List all Network Lists owned by your account.
 
@@ -151,38 +149,37 @@ List all Network Lists owned by your account.
 
 
 ```typescript
-import { createConfiguration, NetworkListsApi } from '';
-import type { NetworkListsApiListNetworkListsRequest } from '';
+import { createConfiguration, NetworkListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new NetworkListsApi(configuration);
 
-const request: NetworkListsApiListNetworkListsRequest = {
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Filter by id (accepts comma-separated values). (optional)
-  id: 1,
-    // Filter by last editor (case-insensitive, partial match). (optional)
-  lastEditor: "last_editor_example",
-    // Filter by last modified date (greater than or equal). (optional)
-  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by last modified date (less than or equal). (optional)
-  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by list type (accepts comma-separated values). (optional)
-  listTypeIn: "list_type__in_example",
-    // Filter by name (case-insensitive, partial match). (optional)
-  name: "name_example",
-    // Which field to use when ordering the results. (optional)
-  ordering: "ordering_example",
-    // A page number within the paginated result set. (optional)
-  page: 1,
-    // A numeric value that indicates the number of items per page. (optional)
-  pageSize: 1,
-    // A search term. (optional)
-  search: "search_example",
-};
-
-const data = await apiInstance.listNetworkLists(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listNetworkLists(
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // id: Filter by id (accepts comma-separated values). (optional)
+  1,
+  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
+  "last_editor_example",
+  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // listTypeIn: Filter by list type (accepts comma-separated values). (optional)
+  "list_type__in_example",
+  // name: Filter by name (case-insensitive, partial match). (optional)
+  "name_example",
+  // ordering: Which field to use when ordering the results. (optional)
+  "ordering_example",
+  // page: A page number within the paginated result set. (optional)
+  1,
+  // pageSize: A numeric value that indicates the number of items per page. (optional)
+  1,
+  // search: A search term. (optional)
+  "search_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -234,7 +231,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listOriginShieldIps**
-> NetworkListOriginShieldIPsResponse listOriginShieldIps()
+> NetworkListOriginShieldIPsResponse listOriginShieldIps(fields?)
 
 List all IP addresses of the Azion Origin Shield Network List.
 
@@ -242,18 +239,17 @@ List all IP addresses of the Azion Origin Shield Network List.
 
 
 ```typescript
-import { createConfiguration, NetworkListsApi } from '';
-import type { NetworkListsApiListOriginShieldIpsRequest } from '';
+import { createConfiguration, NetworkListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new NetworkListsApi(configuration);
 
-const request: NetworkListsApiListOriginShieldIpsRequest = {
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.listOriginShieldIps(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listOriginShieldIps(
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -295,7 +291,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateNetworkList**
-> NetworkListResponse partialUpdateNetworkList()
+> NetworkListResponse partialUpdateNetworkList(networkListId, patchedNetworkListRequest?)
 
 Update one or more fields of an existing Network List without affecting other fields.
 
@@ -303,17 +299,18 @@ Update one or more fields of an existing Network List without affecting other fi
 
 
 ```typescript
-import { createConfiguration, NetworkListsApi } from '';
-import type { NetworkListsApiPartialUpdateNetworkListRequest } from '';
+import { createConfiguration, NetworkListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new NetworkListsApi(configuration);
 
-const request: NetworkListsApiPartialUpdateNetworkListRequest = {
-    // A unique integer value identifying the network list.
-  networkListId: 1,
-  
-  patchedNetworkListRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.partialUpdateNetworkList(
+  // networkListId: A unique integer value identifying the network list.
+  1,
+  // patchedNetworkListRequest (optional)
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     type: "asn",
     items: [
@@ -321,9 +318,7 @@ const request: NetworkListsApiPartialUpdateNetworkListRequest = {
     ],
     active: true,
   },
-};
-
-const data = await apiInstance.partialUpdateNetworkList(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -366,7 +361,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveNetworkList**
-> NetworkListResponse retrieveNetworkList()
+> NetworkListResponse retrieveNetworkList(networkListId, fields?, ipv4?, ipv6?)
 
 Retrieve details of a specific Network List in your account.
 
@@ -374,24 +369,23 @@ Retrieve details of a specific Network List in your account.
 
 
 ```typescript
-import { createConfiguration, NetworkListsApi } from '';
-import type { NetworkListsApiRetrieveNetworkListRequest } from '';
+import { createConfiguration, NetworkListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new NetworkListsApi(configuration);
 
-const request: NetworkListsApiRetrieveNetworkListRequest = {
-    // A unique integer value identifying the network list.
-  networkListId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Filter by IPv4. Only applicable for network lists of type \'ip_cidr\'. (optional)
-  ipv4: true,
-    // Filter by IPv6. Only applicable for network lists of type \'ip_cidr\'. (optional)
-  ipv6: true,
-};
-
-const data = await apiInstance.retrieveNetworkList(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.retrieveNetworkList(
+  // networkListId: A unique integer value identifying the network list.
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // ipv4: Filter by IPv4. Only applicable for network lists of type \'ip_cidr\'. (optional)
+  true,
+  // ipv6: Filter by IPv6. Only applicable for network lists of type \'ip_cidr\'. (optional)
+  true,
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -436,7 +430,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateNetworkList**
-> NetworkListResponse updateNetworkList(networkListRequest)
+> NetworkListResponse updateNetworkList(networkListId, networkListRequest)
 
 Update an existing Network List. This replaces the entire Network List with the new data provided.
 
@@ -444,17 +438,18 @@ Update an existing Network List. This replaces the entire Network List with the 
 
 
 ```typescript
-import { createConfiguration, NetworkListsApi } from '';
-import type { NetworkListsApiUpdateNetworkListRequest } from '';
+import { createConfiguration, NetworkListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new NetworkListsApi(configuration);
 
-const request: NetworkListsApiUpdateNetworkListRequest = {
-    // A unique integer value identifying the network list.
-  networkListId: 1,
-  
-  networkListRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.updateNetworkList(
+  // networkListId: A unique integer value identifying the network list.
+  1,
+  // networkListRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     type: "asn",
     items: [
@@ -462,9 +457,7 @@ const request: NetworkListsApiUpdateNetworkListRequest = {
     ],
     active: true,
   },
-};
-
-const data = await apiInstance.updateNetworkList(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

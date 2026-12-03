@@ -101,6 +101,9 @@ sed -i '' 's#{{\#lambda.pascalcase}}{{name}}{{/lambda.pascalcase}}Authentication
 
 ## Releasing
 
+For the full picture, from a spec update to the npm package, see
+[docs/generation-and-release.md](./docs/generation-and-release.md).
+
 Releases are automated by [`release.yaml`](.github/workflows/release.yaml). When a merge to
 `main` changes `azion-api/`:
 

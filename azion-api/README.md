@@ -13,7 +13,7 @@ npm install @aziontech/azion-api-v4-sdk
 ## Usage
 
 Create a configuration with your personal token and pass it to the API classes. There is one
-class per group of endpoints, such as `ApplicationsApi`, `DNSZonesApi` or `FunctionsApi`.
+class per group of endpoints, such as `ApplicationsApi`, `FunctionsApi` or `WAFsApi`.
 
 ```ts
 import { createConfiguration, ApplicationsApi } from "@aziontech/azion-api-v4-sdk";

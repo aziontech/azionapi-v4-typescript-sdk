@@ -14,7 +14,7 @@ import { FirewallModule } from '../models/FirewallModule';
 import { HttpFile } from '../http/http';
 
 export class FirewallModules {
-    'ddosProtection': FirewallModule;
+    'ddosProtection'?: FirewallModule;
     'functions'?: FirewallModule;
     'networkProtection'?: FirewallModule;
     'waf'?: FirewallModule;

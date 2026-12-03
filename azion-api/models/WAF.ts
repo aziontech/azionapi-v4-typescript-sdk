@@ -14,17 +14,23 @@ import { WAFEngineSettingsField } from '../models/WAFEngineSettingsField';
 import { HttpFile } from '../http/http';
 
 export class WAF {
-    'id': number;
+    'id'?: number;
     'active'?: boolean;
     'name': string;
-    'lastEditor': string;
-    'lastModified': Date;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
     'productVersion'?: string | null;
     'engineSettings'?: WAFEngineSettingsField;
-    'isVersioned': boolean;
-    'version': number | null;
-    'versionState': string | null;
-    'versionId': string | null;
+    /**
+    * ID of the version metadata (use in /versions/{id} URLs)
+    */
+    'versionId'?: string | null;
+    /**
+    * Build state of this version (queued, building, ready, error, ...)
+    */
+    'versionState'?: string | null;
+    'isVersioned'?: boolean;
+    'version'?: number | null;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -74,6 +80,18 @@ export class WAF {
             "format": ""
         },
         {
+            "name": "versionId",
+            "baseName": "version_id",
+            "type": "string",
+            "format": ""
+        },
+        {
+            "name": "versionState",
+            "baseName": "version_state",
+            "type": "string",
+            "format": ""
+        },
+        {
             "name": "isVersioned",
             "baseName": "is_versioned",
             "type": "boolean",
@@ -84,18 +102,6 @@ export class WAF {
             "baseName": "version",
             "type": "number",
             "format": "int64"
-        },
-        {
-            "name": "versionState",
-            "baseName": "version_state",
-            "type": "string",
-            "format": ""
-        },
-        {
-            "name": "versionId",
-            "baseName": "version_id",
-            "type": "string",
-            "format": ""
         }    ];
 
     static getAttributeTypeMap() {

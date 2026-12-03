@@ -13,14 +13,14 @@
 import { HttpFile } from '../http/http';
 
 export class Bucket {
-    'name': string;
+    'name'?: string;
     /**
     * * `read_only` - read_only * `read_write` - read_write * `restricted` - restricted
     */
     'workloadsAccess': BucketWorkloadsAccessEnum;
-    'lastEditor': string;
-    'lastModified': Date;
-    'productVersion': string;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'productVersion'?: string;
 
     static readonly discriminator: string | undefined = undefined;
 

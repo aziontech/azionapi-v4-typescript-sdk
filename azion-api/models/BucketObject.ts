@@ -13,16 +13,16 @@
 import { HttpFile } from '../http/http';
 
 export class BucketObject {
-    'key': string;
-    'lastModified': Date;
+    'key'?: string;
+    'lastModified'?: Date;
     /**
     * Size of the object in bytes
     */
-    'size': number;
+    'size'?: number;
     /**
     * Whether this entry represents a folder
     */
-    'isFolder': boolean;
+    'isFolder'?: boolean;
 
     static readonly discriminator: string | undefined = undefined;
 

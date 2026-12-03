@@ -17,7 +17,7 @@ import { HttpFile } from '../http/http';
 
 export class HTTPConnectionOptions {
     /**
-    * DNS resolution policy: force IPv4 or both (IPv4 and IPv6) when connecting.  * `both` - Both * `force_ipv4` - Force IPv4
+    * DNS resolution policy: force IPv4, force IPv6 or both (IPv4 and IPv6) when connecting.  * `both` - Both * `force_ipv4` - Force IPv4 * `force_ipv6` - Force IPv6
     */
     'dnsResolution'?: DnsResolutionEnum;
     /**
@@ -33,7 +33,7 @@ export class HTTPConnectionOptions {
     */
     'host'?: string;
     /**
-    * Optional prefix to add to all request paths (e.g., \'/v1\').
+    * Optional prefix to add to all request paths (e.g., \'/api/v1\').
     */
     'pathPrefix'?: string;
     /**

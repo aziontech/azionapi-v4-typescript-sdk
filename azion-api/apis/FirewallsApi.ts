@@ -9,7 +9,7 @@ import {SecurityAuthentication} from '../auth/auth';
 
 
 import { CloneFirewallRequest } from '../models/CloneFirewallRequest';
-import { DeleteResponse } from '../models/DeleteResponse';
+import { DeleteAsyncResponse } from '../models/DeleteAsyncResponse';
 import { ErrorResponse } from '../models/ErrorResponse';
 import { FirewallRequest } from '../models/FirewallRequest';
 import { FirewallResponse } from '../models/FirewallResponse';
@@ -477,7 +477,7 @@ export class FirewallsApiResponseProcessor {
      */
      public async cloneFirewallWithHttpInfo(response: ResponseContext): Promise<HttpInfo<FirewallResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: FirewallResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "FirewallResponse", ""
@@ -562,7 +562,7 @@ export class FirewallsApiResponseProcessor {
      */
      public async createFirewallWithHttpInfo(response: ResponseContext): Promise<HttpInfo<FirewallResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: FirewallResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "FirewallResponse", ""
@@ -645,13 +645,13 @@ export class FirewallsApiResponseProcessor {
      * @params response Response returned by the server for a request to deleteFirewall
      * @throws ApiException if the response code was not in [200, 299]
      */
-     public async deleteFirewallWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteResponse >> {
+     public async deleteFirewallWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteAsyncResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+        if (isCodeInRange("202", response.httpStatusCode)) {
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
         if (isCodeInRange("401", response.httpStatusCode)) {
@@ -713,10 +713,10 @@ export class FirewallsApiResponseProcessor {
 
         // Work around for missing responses in specification, e.g. for petstore.yaml
         if (response.httpStatusCode >= 200 && response.httpStatusCode <= 299) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
 
@@ -817,7 +817,7 @@ export class FirewallsApiResponseProcessor {
      */
      public async partialUpdateFirewallWithHttpInfo(response: ResponseContext): Promise<HttpInfo<FirewallResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: FirewallResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "FirewallResponse", ""
@@ -987,7 +987,7 @@ export class FirewallsApiResponseProcessor {
      */
      public async updateFirewallWithHttpInfo(response: ResponseContext): Promise<HttpInfo<FirewallResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: FirewallResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "FirewallResponse", ""

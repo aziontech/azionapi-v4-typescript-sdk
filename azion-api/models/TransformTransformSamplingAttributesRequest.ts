@@ -15,7 +15,7 @@ import { HttpFile } from '../http/http';
 
 export class TransformTransformSamplingAttributesRequest {
     /**
-    * Type identifier for this endpoint (sampling)
+    * Discriminator field for TransformRequest
     */
     'type': TransformTransformSamplingAttributesRequestTypeEnum;
     'attributes': TransformSamplingRequest;

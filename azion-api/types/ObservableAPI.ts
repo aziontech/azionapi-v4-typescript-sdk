@@ -9,22 +9,13 @@ import { AWS4HMACAttributesRequest } from '../models/AWS4HMACAttributesRequest';
 import { AWS4HMACRequest } from '../models/AWS4HMACRequest';
 import { AWS4HMACTypeEnum } from '../models/AWS4HMACTypeEnum';
 import { AWSKinesisFirehoseEndpoint } from '../models/AWSKinesisFirehoseEndpoint';
-import { AWSKinesisFirehoseEndpointAttributes } from '../models/AWSKinesisFirehoseEndpointAttributes';
-import { AWSKinesisFirehoseEndpointAttributesRequest } from '../models/AWSKinesisFirehoseEndpointAttributesRequest';
-import { AWSKinesisFirehoseEndpointAttributesTypeEnum } from '../models/AWSKinesisFirehoseEndpointAttributesTypeEnum';
 import { AWSKinesisFirehoseEndpointRequest } from '../models/AWSKinesisFirehoseEndpointRequest';
-import { Account } from '../models/Account';
-import { AccountInfo } from '../models/AccountInfo';
-import { AccountInfoRequest } from '../models/AccountInfoRequest';
-import { AccountRequest } from '../models/AccountRequest';
 import { Address } from '../models/Address';
 import { AddressLoadBalancerModule } from '../models/AddressLoadBalancerModule';
 import { AddressLoadBalancerModuleRequest } from '../models/AddressLoadBalancerModuleRequest';
 import { AddressModules } from '../models/AddressModules';
 import { AddressModulesRequest } from '../models/AddressModulesRequest';
 import { AddressRequest } from '../models/AddressRequest';
-import { AggregatedField } from '../models/AggregatedField';
-import { AggregatedFieldRequest } from '../models/AggregatedFieldRequest';
 import { AlgType } from '../models/AlgType';
 import { Application } from '../models/Application';
 import { ApplicationAcceleratorModule } from '../models/ApplicationAcceleratorModule';
@@ -41,17 +32,9 @@ import { ApplicationRequestPhaseRuleEngineOrder } from '../models/ApplicationReq
 import { ApplicationResponse } from '../models/ApplicationResponse';
 import { ApplicationResponsePhaseRuleEngineOrderRequest } from '../models/ApplicationResponsePhaseRuleEngineOrderRequest';
 import { AzureBlobStorageEndpoint } from '../models/AzureBlobStorageEndpoint';
-import { AzureBlobStorageEndpointAttributes } from '../models/AzureBlobStorageEndpointAttributes';
-import { AzureBlobStorageEndpointAttributesRequest } from '../models/AzureBlobStorageEndpointAttributesRequest';
-import { AzureBlobStorageEndpointAttributesTypeEnum } from '../models/AzureBlobStorageEndpointAttributesTypeEnum';
 import { AzureBlobStorageEndpointRequest } from '../models/AzureBlobStorageEndpointRequest';
 import { AzureMonitorEndpoint } from '../models/AzureMonitorEndpoint';
-import { AzureMonitorEndpointAttributes } from '../models/AzureMonitorEndpointAttributes';
-import { AzureMonitorEndpointAttributesRequest } from '../models/AzureMonitorEndpointAttributesRequest';
-import { AzureMonitorEndpointAttributesTypeEnum } from '../models/AzureMonitorEndpointAttributesTypeEnum';
 import { AzureMonitorEndpointRequest } from '../models/AzureMonitorEndpointRequest';
-import { BaseQuery } from '../models/BaseQuery';
-import { BaseQueryRequest } from '../models/BaseQueryRequest';
 import { BehaviorArgs } from '../models/BehaviorArgs';
 import { BehaviorArgsAttributes } from '../models/BehaviorArgsAttributes';
 import { BehaviorArgsAttributesValue } from '../models/BehaviorArgsAttributesValue';
@@ -60,12 +43,7 @@ import { BehaviorCaptureMatchGroupsAttributes } from '../models/BehaviorCaptureM
 import { BehaviorNoArgs } from '../models/BehaviorNoArgs';
 import { BehaviorNoArgsTypeEnum } from '../models/BehaviorNoArgsTypeEnum';
 import { BigQueryEndpoint } from '../models/BigQueryEndpoint';
-import { BigQueryEndpointAttributes } from '../models/BigQueryEndpointAttributes';
-import { BigQueryEndpointAttributesRequest } from '../models/BigQueryEndpointAttributesRequest';
-import { BigQueryEndpointAttributesTypeEnum } from '../models/BigQueryEndpointAttributesTypeEnum';
 import { BigQueryEndpointRequest } from '../models/BigQueryEndpointRequest';
-import { Brand } from '../models/Brand';
-import { BrandRequest } from '../models/BrandRequest';
 import { BrowserCacheModule } from '../models/BrowserCacheModule';
 import { BrowserCacheModuleBehaviorEnum } from '../models/BrowserCacheModuleBehaviorEnum';
 import { BrowserCacheModuleRequest } from '../models/BrowserCacheModuleRequest';
@@ -74,8 +52,6 @@ import { BucketCreate } from '../models/BucketCreate';
 import { BucketCreateRequest } from '../models/BucketCreateRequest';
 import { BucketCreateResponse } from '../models/BucketCreateResponse';
 import { BucketObject } from '../models/BucketObject';
-import { BuildContextField } from '../models/BuildContextField';
-import { BuildContextFieldRequest } from '../models/BuildContextFieldRequest';
 import { CacheModule } from '../models/CacheModule';
 import { CacheModuleRequest } from '../models/CacheModuleRequest';
 import { CacheSetting } from '../models/CacheSetting';
@@ -104,9 +80,6 @@ import { CertificateResponse } from '../models/CertificateResponse';
 import { CertificateRevocationList } from '../models/CertificateRevocationList';
 import { CertificateRevocationListResponse } from '../models/CertificateRevocationListResponse';
 import { CertificateSigningRequest } from '../models/CertificateSigningRequest';
-import { ChatThread } from '../models/ChatThread';
-import { ChatThreadRequest } from '../models/ChatThreadRequest';
-import { Chunk } from '../models/Chunk';
 import { CiphersEnum } from '../models/CiphersEnum';
 import { CloneApplicationRequest } from '../models/CloneApplicationRequest';
 import { CloneFirewallRequest } from '../models/CloneFirewallRequest';
@@ -117,35 +90,24 @@ import { Connector } from '../models/Connector';
 import { ConnectorHTTP } from '../models/ConnectorHTTP';
 import { ConnectorHTTPAttributes } from '../models/ConnectorHTTPAttributes';
 import { ConnectorHTTPAttributesRequest } from '../models/ConnectorHTTPAttributesRequest';
+import { ConnectorHTTPBase } from '../models/ConnectorHTTPBase';
+import { ConnectorHTTPBaseRequest } from '../models/ConnectorHTTPBaseRequest';
 import { ConnectorHTTPRequest } from '../models/ConnectorHTTPRequest';
 import { ConnectorLiveIngest } from '../models/ConnectorLiveIngest';
 import { ConnectorLiveIngestAttributes } from '../models/ConnectorLiveIngestAttributes';
 import { ConnectorLiveIngestAttributesRequest } from '../models/ConnectorLiveIngestAttributesRequest';
+import { ConnectorLiveIngestBase } from '../models/ConnectorLiveIngestBase';
+import { ConnectorLiveIngestBaseRequest } from '../models/ConnectorLiveIngestBaseRequest';
 import { ConnectorLiveIngestRequest } from '../models/ConnectorLiveIngestRequest';
 import { ConnectorRequest } from '../models/ConnectorRequest';
 import { ConnectorResponse } from '../models/ConnectorResponse';
 import { ConnectorStorage } from '../models/ConnectorStorage';
 import { ConnectorStorageAttributes } from '../models/ConnectorStorageAttributes';
 import { ConnectorStorageAttributesRequest } from '../models/ConnectorStorageAttributesRequest';
+import { ConnectorStorageBase } from '../models/ConnectorStorageBase';
+import { ConnectorStorageBaseRequest } from '../models/ConnectorStorageBaseRequest';
 import { ConnectorStorageRequest } from '../models/ConnectorStorageRequest';
-import { Content } from '../models/Content';
-import { ContentRequest } from '../models/ContentRequest';
 import { ContentTypeEnum } from '../models/ContentTypeEnum';
-import { ContinuousDeployment } from '../models/ContinuousDeployment';
-import { ContinuousDeploymentListResponse } from '../models/ContinuousDeploymentListResponse';
-import { ContinuousDeploymentRequest } from '../models/ContinuousDeploymentRequest';
-import { ContinuousDeploymentResponse } from '../models/ContinuousDeploymentResponse';
-import { CreateAccountRequest } from '../models/CreateAccountRequest';
-import { CreateBrandRequest } from '../models/CreateBrandRequest';
-import { CreateOrganizationRequest } from '../models/CreateOrganizationRequest';
-import { CreateResellerRequest } from '../models/CreateResellerRequest';
-import { CreateWorkspaceRequest } from '../models/CreateWorkspaceRequest';
-import { Credential } from '../models/Credential';
-import { CredentialCreateRequest } from '../models/CredentialCreateRequest';
-import { CredentialResponse } from '../models/CredentialResponse';
-import { Credit } from '../models/Credit';
-import { CreditRequest } from '../models/CreditRequest';
-import { CreditResponse } from '../models/CreditResponse';
 import { CriterionOperatorEnum } from '../models/CriterionOperatorEnum';
 import { CustomPage } from '../models/CustomPage';
 import { CustomPageRequest } from '../models/CustomPageRequest';
@@ -153,10 +115,6 @@ import { CustomPageResponse } from '../models/CustomPageResponse';
 import { DNSSEC } from '../models/DNSSEC';
 import { DNSSECRequest } from '../models/DNSSECRequest';
 import { DNSSECResponse } from '../models/DNSSECResponse';
-import { Dashboard } from '../models/Dashboard';
-import { DashboardListResponse } from '../models/DashboardListResponse';
-import { DashboardRequest } from '../models/DashboardRequest';
-import { DashboardResponse } from '../models/DashboardResponse';
 import { DataSource } from '../models/DataSource';
 import { DataSourceEnum } from '../models/DataSourceEnum';
 import { DataStream } from '../models/DataStream';
@@ -166,44 +124,19 @@ import { DatabaseDetail } from '../models/DatabaseDetail';
 import { DatabaseDetailResponse } from '../models/DatabaseDetailResponse';
 import { DatabaseRequest } from '../models/DatabaseRequest';
 import { DatadogEndpoint } from '../models/DatadogEndpoint';
-import { DatadogEndpointAttributes } from '../models/DatadogEndpointAttributes';
-import { DatadogEndpointAttributesRequest } from '../models/DatadogEndpointAttributesRequest';
-import { DatadogEndpointAttributesTypeEnum } from '../models/DatadogEndpointAttributesTypeEnum';
 import { DatadogEndpointRequest } from '../models/DatadogEndpointRequest';
-import { DefaultDeploymentStrategy } from '../models/DefaultDeploymentStrategy';
-import { DefaultDeploymentStrategyAttrs } from '../models/DefaultDeploymentStrategyAttrs';
-import { DefaultDeploymentStrategyAttrsRequest } from '../models/DefaultDeploymentStrategyAttrsRequest';
-import { DefaultDeploymentStrategyRequest } from '../models/DefaultDeploymentStrategyRequest';
 import { DelegationSigner } from '../models/DelegationSigner';
+import { DeleteAsyncResponse } from '../models/DeleteAsyncResponse';
 import { DeleteResponse } from '../models/DeleteResponse';
-import { DeploymentStrategyDefaultDeploymentStrategy } from '../models/DeploymentStrategyDefaultDeploymentStrategy';
-import { DeploymentStrategyDefaultDeploymentStrategyRequest } from '../models/DeploymentStrategyDefaultDeploymentStrategyRequest';
-import { DeploymentStrategyShared } from '../models/DeploymentStrategyShared';
 import { DeviceGroup } from '../models/DeviceGroup';
 import { DeviceGroupRequest } from '../models/DeviceGroupRequest';
 import { DeviceGroupResponse } from '../models/DeviceGroupResponse';
 import { DnsResolutionEnum } from '../models/DnsResolutionEnum';
-import { Document } from '../models/Document';
-import { DocumentRequest } from '../models/DocumentRequest';
 import { ElasticsearchEndpoint } from '../models/ElasticsearchEndpoint';
-import { ElasticsearchEndpointAttributes } from '../models/ElasticsearchEndpointAttributes';
-import { ElasticsearchEndpointAttributesRequest } from '../models/ElasticsearchEndpointAttributesRequest';
-import { ElasticsearchEndpointAttributesTypeEnum } from '../models/ElasticsearchEndpointAttributesTypeEnum';
 import { ElasticsearchEndpointRequest } from '../models/ElasticsearchEndpointRequest';
-import { EmbeddingModelEnum } from '../models/EmbeddingModelEnum';
 import { EngineVersionEnum } from '../models/EngineVersionEnum';
 import { ErrorResponse } from '../models/ErrorResponse';
-import { Execution } from '../models/Execution';
 import { ExecutionEnvironmentEnum } from '../models/ExecutionEnvironmentEnum';
-import { ExecutionListResponse } from '../models/ExecutionListResponse';
-import { ExecutionResponse } from '../models/ExecutionResponse';
-import { ExecutionScript } from '../models/ExecutionScript';
-import { ExecutionScriptListResponse } from '../models/ExecutionScriptListResponse';
-import { ExecutionScriptResponse } from '../models/ExecutionScriptResponse';
-import { Executor } from '../models/Executor';
-import { ExecutorResponse } from '../models/ExecutorResponse';
-import { Favorite } from '../models/Favorite';
-import { FavoriteRequest } from '../models/FavoriteRequest';
 import { Firewall } from '../models/Firewall';
 import { FirewallBehavior } from '../models/FirewallBehavior';
 import { FirewallBehaviorArgs } from '../models/FirewallBehaviorArgs';
@@ -245,10 +178,6 @@ import { FirewallRule } from '../models/FirewallRule';
 import { FirewallRuleEngineOrderRequest } from '../models/FirewallRuleEngineOrderRequest';
 import { FirewallRuleRequest } from '../models/FirewallRuleRequest';
 import { FirewallRuleResponse } from '../models/FirewallRuleResponse';
-import { Folder } from '../models/Folder';
-import { FolderListResponse } from '../models/FolderListResponse';
-import { FolderRequest } from '../models/FolderRequest';
-import { FolderResponse } from '../models/FolderResponse';
 import { Function } from '../models/Function';
 import { FunctionAzionForm } from '../models/FunctionAzionForm';
 import { FunctionDefaultArgs } from '../models/FunctionDefaultArgs';
@@ -260,12 +189,6 @@ import { FunctionModuleRequest } from '../models/FunctionModuleRequest';
 import { FunctionResponse } from '../models/FunctionResponse';
 import { Functions } from '../models/Functions';
 import { FunctionsRequest } from '../models/FunctionsRequest';
-import { Grant } from '../models/Grant';
-import { GrantRequest } from '../models/GrantRequest';
-import { Group } from '../models/Group';
-import { GroupMembers } from '../models/GroupMembers';
-import { GroupMembersRequest } from '../models/GroupMembersRequest';
-import { GroupRequest } from '../models/GroupRequest';
 import { HMAC } from '../models/HMAC';
 import { HMACRequest } from '../models/HMACRequest';
 import { HTTPConnectionOptions } from '../models/HTTPConnectionOptions';
@@ -273,9 +196,6 @@ import { HTTPConnectionOptionsRequest } from '../models/HTTPConnectionOptionsReq
 import { HTTPModules } from '../models/HTTPModules';
 import { HTTPModulesRequest } from '../models/HTTPModulesRequest';
 import { HttpPostEndpoint } from '../models/HttpPostEndpoint';
-import { HttpPostEndpointAttributes } from '../models/HttpPostEndpointAttributes';
-import { HttpPostEndpointAttributesRequest } from '../models/HttpPostEndpointAttributesRequest';
-import { HttpPostEndpointAttributesTypeEnum } from '../models/HttpPostEndpointAttributesTypeEnum';
 import { HttpPostEndpointRequest } from '../models/HttpPostEndpointRequest';
 import { HttpProtocol } from '../models/HttpProtocol';
 import { HttpProtocolRequest } from '../models/HttpProtocolRequest';
@@ -291,35 +211,18 @@ import { InputDataSourceRequest } from '../models/InputDataSourceRequest';
 import { InputInputDataSourceAttributes } from '../models/InputInputDataSourceAttributes';
 import { InputInputDataSourceAttributesRequest } from '../models/InputInputDataSourceAttributesRequest';
 import { InputShared } from '../models/InputShared';
-import { Integration } from '../models/Integration';
-import { IntegrationListResponse } from '../models/IntegrationListResponse';
-import { IntegrationResponse } from '../models/IntegrationResponse';
 import { JSONAPIErrorObject } from '../models/JSONAPIErrorObject';
 import { JSONAPIErrorSource } from '../models/JSONAPIErrorSource';
-import { KBAskRequest } from '../models/KBAskRequest';
-import { KBAskResponse } from '../models/KBAskResponse';
-import { KBQueryRequest } from '../models/KBQueryRequest';
-import { KBQueryResponse } from '../models/KBQueryResponse';
-import { KBQueryResult } from '../models/KBQueryResult';
 import { KafkaEndpoint } from '../models/KafkaEndpoint';
-import { KafkaEndpointAttributes } from '../models/KafkaEndpointAttributes';
-import { KafkaEndpointAttributesRequest } from '../models/KafkaEndpointAttributesRequest';
-import { KafkaEndpointAttributesTypeEnum } from '../models/KafkaEndpointAttributesTypeEnum';
 import { KafkaEndpointRequest } from '../models/KafkaEndpointRequest';
-import { KnowledgeBase } from '../models/KnowledgeBase';
-import { KnowledgeBaseRequest } from '../models/KnowledgeBaseRequest';
 import { LargeFileCacheModule } from '../models/LargeFileCacheModule';
 import { LargeFileCacheModuleRequest } from '../models/LargeFileCacheModuleRequest';
 import { LayerEnum } from '../models/LayerEnum';
-import { LibraryReportRequest } from '../models/LibraryReportRequest';
 import { LimitByEnum } from '../models/LimitByEnum';
 import { LoadBalancerModule } from '../models/LoadBalancerModule';
 import { LoadBalancerModuleConfig } from '../models/LoadBalancerModuleConfig';
 import { LoadBalancerModuleConfigRequest } from '../models/LoadBalancerModuleConfigRequest';
 import { LoadBalancerModuleRequest } from '../models/LoadBalancerModuleRequest';
-import { LockoutPolicy } from '../models/LockoutPolicy';
-import { LockoutPolicyRequest } from '../models/LockoutPolicyRequest';
-import { LockoutPolicyResponse } from '../models/LockoutPolicyResponse';
 import { LoginRequest } from '../models/LoginRequest';
 import { LoginResponse } from '../models/LoginResponse';
 import { MFAToken } from '../models/MFAToken';
@@ -327,323 +230,150 @@ import { MTLS } from '../models/MTLS';
 import { MTLSConfig } from '../models/MTLSConfig';
 import { MTLSConfigRequest } from '../models/MTLSConfigRequest';
 import { MTLSRequest } from '../models/MTLSRequest';
-import { Message } from '../models/Message';
-import { MessageRequest } from '../models/MessageRequest';
 import { MethodEnum } from '../models/MethodEnum';
 import { MinimumVersionEnum } from '../models/MinimumVersionEnum';
 import { ModeEnum } from '../models/ModeEnum';
 import { ModelRecord } from '../models/ModelRecord';
-import { Namespace } from '../models/Namespace';
-import { NamespaceCreateRequest } from '../models/NamespaceCreateRequest';
-import { NamespaceList } from '../models/NamespaceList';
 import { NetworkList } from '../models/NetworkList';
+import { NetworkListOriginShieldIPs } from '../models/NetworkListOriginShieldIPs';
+import { NetworkListOriginShieldIPsResponse } from '../models/NetworkListOriginShieldIPsResponse';
 import { NetworkListRequest } from '../models/NetworkListRequest';
 import { NetworkListResponse } from '../models/NetworkListResponse';
 import { NetworkListSummary } from '../models/NetworkListSummary';
 import { NetworkListTypeEnum } from '../models/NetworkListTypeEnum';
-import { NodeGroups } from '../models/NodeGroups';
-import { NodeGroupsById } from '../models/NodeGroupsById';
-import { NodeGroupsByIdRequest } from '../models/NodeGroupsByIdRequest';
-import { NodeGroupsRequest } from '../models/NodeGroupsRequest';
-import { NodeServiceBind } from '../models/NodeServiceBind';
-import { NodeServices } from '../models/NodeServices';
-import { NodeServicesRequest } from '../models/NodeServicesRequest';
-import { Nodes } from '../models/Nodes';
-import { NodesRequest } from '../models/NodesRequest';
 import { ObjectResponseAsyncData } from '../models/ObjectResponseAsyncData';
 import { ObjectResponseData } from '../models/ObjectResponseData';
-import { Order } from '../models/Order';
-import { OrderRequest } from '../models/OrderRequest';
-import { OrderResponse } from '../models/OrderResponse';
-import { Organization } from '../models/Organization';
-import { OrganizationRequest } from '../models/OrganizationRequest';
 import { OriginIPACL } from '../models/OriginIPACL';
 import { OriginIPACLRequest } from '../models/OriginIPACLRequest';
 import { OriginShieldConfig } from '../models/OriginShieldConfig';
 import { OriginShieldConfigRequest } from '../models/OriginShieldConfigRequest';
 import { OriginShieldModule } from '../models/OriginShieldModule';
 import { OriginShieldModuleRequest } from '../models/OriginShieldModuleRequest';
-import { OriginTypeEnum } from '../models/OriginTypeEnum';
 import { Output } from '../models/Output';
+import { OutputAWSKinesisFirehoseEndpoint } from '../models/OutputAWSKinesisFirehoseEndpoint';
+import { OutputAWSKinesisFirehoseEndpointRequest } from '../models/OutputAWSKinesisFirehoseEndpointRequest';
+import { OutputAzureBlobStorageEndpoint } from '../models/OutputAzureBlobStorageEndpoint';
+import { OutputAzureBlobStorageEndpointRequest } from '../models/OutputAzureBlobStorageEndpointRequest';
+import { OutputAzureMonitorEndpoint } from '../models/OutputAzureMonitorEndpoint';
+import { OutputAzureMonitorEndpointRequest } from '../models/OutputAzureMonitorEndpointRequest';
+import { OutputBigQueryEndpoint } from '../models/OutputBigQueryEndpoint';
+import { OutputBigQueryEndpointRequest } from '../models/OutputBigQueryEndpointRequest';
+import { OutputDatadogEndpoint } from '../models/OutputDatadogEndpoint';
+import { OutputDatadogEndpointRequest } from '../models/OutputDatadogEndpointRequest';
+import { OutputElasticsearchEndpoint } from '../models/OutputElasticsearchEndpoint';
+import { OutputElasticsearchEndpointRequest } from '../models/OutputElasticsearchEndpointRequest';
+import { OutputHttpPostEndpoint } from '../models/OutputHttpPostEndpoint';
+import { OutputHttpPostEndpointRequest } from '../models/OutputHttpPostEndpointRequest';
+import { OutputKafkaEndpoint } from '../models/OutputKafkaEndpoint';
+import { OutputKafkaEndpointRequest } from '../models/OutputKafkaEndpointRequest';
+import { OutputQRadarEndpoint } from '../models/OutputQRadarEndpoint';
+import { OutputQRadarEndpointRequest } from '../models/OutputQRadarEndpointRequest';
 import { OutputRequest } from '../models/OutputRequest';
-import { OutputTypeEnum } from '../models/OutputTypeEnum';
+import { OutputS3Endpoint } from '../models/OutputS3Endpoint';
+import { OutputS3EndpointRequest } from '../models/OutputS3EndpointRequest';
+import { OutputSplunkEndpoint } from '../models/OutputSplunkEndpoint';
+import { OutputSplunkEndpointRequest } from '../models/OutputSplunkEndpointRequest';
 import { PageBase } from '../models/PageBase';
 import { PageConnector } from '../models/PageConnector';
 import { PageConnectorAttributes } from '../models/PageConnectorAttributes';
 import { PageConnectorAttributesRequest } from '../models/PageConnectorAttributesRequest';
+import { PageConnectorBase } from '../models/PageConnectorBase';
+import { PageConnectorBaseRequest } from '../models/PageConnectorBaseRequest';
 import { PageConnectorRequest } from '../models/PageConnectorRequest';
 import { PageRequestBase } from '../models/PageRequestBase';
-import { PaginatedAccountList } from '../models/PaginatedAccountList';
 import { PaginatedApplicationList } from '../models/PaginatedApplicationList';
 import { PaginatedBucketList } from '../models/PaginatedBucketList';
 import { PaginatedCacheSettingList } from '../models/PaginatedCacheSettingList';
 import { PaginatedCertificateList } from '../models/PaginatedCertificateList';
 import { PaginatedCertificateRevocationList } from '../models/PaginatedCertificateRevocationList';
-import { PaginatedChatThreadList } from '../models/PaginatedChatThreadList';
-import { PaginatedChunkList } from '../models/PaginatedChunkList';
 import { PaginatedConnectorList } from '../models/PaginatedConnectorList';
-import { PaginatedContinuousDeploymentListResponseList } from '../models/PaginatedContinuousDeploymentListResponseList';
-import { PaginatedCredentialList } from '../models/PaginatedCredentialList';
 import { PaginatedCustomPageList } from '../models/PaginatedCustomPageList';
-import { PaginatedDashboardListResponseList } from '../models/PaginatedDashboardListResponseList';
 import { PaginatedDataSourceList } from '../models/PaginatedDataSourceList';
 import { PaginatedDataStreamList } from '../models/PaginatedDataStreamList';
 import { PaginatedDatabaseDetailList } from '../models/PaginatedDatabaseDetailList';
 import { PaginatedDeviceGroupList } from '../models/PaginatedDeviceGroupList';
-import { PaginatedDocumentList } from '../models/PaginatedDocumentList';
 import { PaginatedEdgeFunctionList } from '../models/PaginatedEdgeFunctionList';
-import { PaginatedExecutionListResponseList } from '../models/PaginatedExecutionListResponseList';
-import { PaginatedExecutionScriptListResponseList } from '../models/PaginatedExecutionScriptListResponseList';
-import { PaginatedFavoriteList } from '../models/PaginatedFavoriteList';
 import { PaginatedFirewallFunctionInstanceList } from '../models/PaginatedFirewallFunctionInstanceList';
 import { PaginatedFirewallList } from '../models/PaginatedFirewallList';
 import { PaginatedFirewallRuleList } from '../models/PaginatedFirewallRuleList';
-import { PaginatedFolderListResponseList } from '../models/PaginatedFolderListResponseList';
 import { PaginatedFunctionInstanceList } from '../models/PaginatedFunctionInstanceList';
-import { PaginatedGrantList } from '../models/PaginatedGrantList';
-import { PaginatedGroupList } from '../models/PaginatedGroupList';
-import { PaginatedIntegrationListResponseList } from '../models/PaginatedIntegrationListResponseList';
-import { PaginatedKnowledgeBaseList } from '../models/PaginatedKnowledgeBaseList';
-import { PaginatedMessageList } from '../models/PaginatedMessageList';
 import { PaginatedNetworkListSummaryList } from '../models/PaginatedNetworkListSummaryList';
-import { PaginatedNodeGroupsByIdList } from '../models/PaginatedNodeGroupsByIdList';
-import { PaginatedNodeGroupsList } from '../models/PaginatedNodeGroupsList';
-import { PaginatedNodeServicesList } from '../models/PaginatedNodeServicesList';
-import { PaginatedNodesList } from '../models/PaginatedNodesList';
-import { PaginatedPaymentHistoryList } from '../models/PaginatedPaymentHistoryList';
-import { PaginatedPaymentMethodResponseList } from '../models/PaginatedPaymentMethodResponseList';
-import { PaginatedPlatformListResponseList } from '../models/PaginatedPlatformListResponseList';
-import { PaginatedPolicyList } from '../models/PaginatedPolicyList';
 import { PaginatedRecordList } from '../models/PaginatedRecordList';
-import { PaginatedReportListResponseList } from '../models/PaginatedReportListResponseList';
-import { PaginatedRepositoryListResponseList } from '../models/PaginatedRepositoryListResponseList';
 import { PaginatedRequestPhaseRuleList } from '../models/PaginatedRequestPhaseRuleList';
 import { PaginatedResponsePhaseRuleList } from '../models/PaginatedResponsePhaseRuleList';
-import { PaginatedRowListResponseList } from '../models/PaginatedRowListResponseList';
-import { PaginatedServiceResourceList } from '../models/PaginatedServiceResourceList';
-import { PaginatedServiceTokenList } from '../models/PaginatedServiceTokenList';
-import { PaginatedServicesList } from '../models/PaginatedServicesList';
 import { PaginatedTOTPDeviceList } from '../models/PaginatedTOTPDeviceList';
 import { PaginatedTemplateList } from '../models/PaginatedTemplateList';
-import { PaginatedToolList } from '../models/PaginatedToolList';
-import { PaginatedUserList } from '../models/PaginatedUserList';
 import { PaginatedWAFList } from '../models/PaginatedWAFList';
 import { PaginatedWAFRuleList } from '../models/PaginatedWAFRuleList';
-import { PaginatedWorkloadDeploymentList } from '../models/PaginatedWorkloadDeploymentList';
 import { PaginatedWorkloadList } from '../models/PaginatedWorkloadList';
 import { PaginatedZoneList } from '../models/PaginatedZoneList';
-import { Pagination } from '../models/Pagination';
-import { PatchedAccountRequest } from '../models/PatchedAccountRequest';
 import { PatchedApplicationRequest } from '../models/PatchedApplicationRequest';
-import { PatchedBrandRequest } from '../models/PatchedBrandRequest';
 import { PatchedBucketRequest } from '../models/PatchedBucketRequest';
 import { PatchedCacheSettingRequest } from '../models/PatchedCacheSettingRequest';
 import { PatchedCertificate } from '../models/PatchedCertificate';
 import { PatchedCertificateRevocationList } from '../models/PatchedCertificateRevocationList';
-import { PatchedChatThreadRequest } from '../models/PatchedChatThreadRequest';
+import { PatchedConnectorHTTPBaseRequest } from '../models/PatchedConnectorHTTPBaseRequest';
 import { PatchedConnectorHTTPRequest } from '../models/PatchedConnectorHTTPRequest';
+import { PatchedConnectorLiveIngestBaseRequest } from '../models/PatchedConnectorLiveIngestBaseRequest';
 import { PatchedConnectorLiveIngestRequest } from '../models/PatchedConnectorLiveIngestRequest';
 import { PatchedConnectorRequest } from '../models/PatchedConnectorRequest';
+import { PatchedConnectorStorageBaseRequest } from '../models/PatchedConnectorStorageBaseRequest';
 import { PatchedConnectorStorageRequest } from '../models/PatchedConnectorStorageRequest';
-import { PatchedContinuousDeploymentRequest } from '../models/PatchedContinuousDeploymentRequest';
 import { PatchedCustomPageRequest } from '../models/PatchedCustomPageRequest';
 import { PatchedDNSSECRequest } from '../models/PatchedDNSSECRequest';
-import { PatchedDashboardRequest } from '../models/PatchedDashboardRequest';
 import { PatchedDataStreamRequest } from '../models/PatchedDataStreamRequest';
 import { PatchedDeviceGroupRequest } from '../models/PatchedDeviceGroupRequest';
 import { PatchedFirewallFunctionInstanceRequest } from '../models/PatchedFirewallFunctionInstanceRequest';
 import { PatchedFirewallRequest } from '../models/PatchedFirewallRequest';
 import { PatchedFirewallRuleRequest } from '../models/PatchedFirewallRuleRequest';
-import { PatchedFolderRequest } from '../models/PatchedFolderRequest';
 import { PatchedFunctionInstanceRequest } from '../models/PatchedFunctionInstanceRequest';
 import { PatchedFunctionsRequest } from '../models/PatchedFunctionsRequest';
-import { PatchedGrantRequest } from '../models/PatchedGrantRequest';
-import { PatchedGroupRequest } from '../models/PatchedGroupRequest';
-import { PatchedKnowledgeBaseRequest } from '../models/PatchedKnowledgeBaseRequest';
 import { PatchedNetworkListRequest } from '../models/PatchedNetworkListRequest';
-import { PatchedNodesRequest } from '../models/PatchedNodesRequest';
-import { PatchedOrganizationRequest } from '../models/PatchedOrganizationRequest';
-import { PatchedPartialUpdateRequest } from '../models/PatchedPartialUpdateRequest';
-import { PatchedPolicyRequest } from '../models/PatchedPolicyRequest';
 import { PatchedRecordRequest } from '../models/PatchedRecordRequest';
 import { PatchedRequestPhaseRule } from '../models/PatchedRequestPhaseRule';
-import { PatchedResellerRequest } from '../models/PatchedResellerRequest';
 import { PatchedResponsePhaseRuleRequest } from '../models/PatchedResponsePhaseRuleRequest';
-import { PatchedServiceTokenUpdateRequest } from '../models/PatchedServiceTokenUpdateRequest';
-import { PatchedServicesRequest } from '../models/PatchedServicesRequest';
 import { PatchedTemplateRequest } from '../models/PatchedTemplateRequest';
-import { PatchedToolRequest } from '../models/PatchedToolRequest';
 import { PatchedUpdateZoneRequest } from '../models/PatchedUpdateZoneRequest';
-import { PatchedUserRequest } from '../models/PatchedUserRequest';
-import { PatchedVersionCreateRequest } from '../models/PatchedVersionCreateRequest';
 import { PatchedWAFRequest } from '../models/PatchedWAFRequest';
 import { PatchedWAFRuleRequest } from '../models/PatchedWAFRuleRequest';
-import { PatchedWorkloadDeploymentRequest } from '../models/PatchedWorkloadDeploymentRequest';
 import { PatchedWorkloadRequest } from '../models/PatchedWorkloadRequest';
-import { PatchedWorkspaceRequest } from '../models/PatchedWorkspaceRequest';
-import { PaymentHistory } from '../models/PaymentHistory';
-import { PaymentMethod } from '../models/PaymentMethod';
-import { PaymentMethodRequest } from '../models/PaymentMethodRequest';
-import { PaymentMethodResponse } from '../models/PaymentMethodResponse';
-import { Platform } from '../models/Platform';
-import { PlatformListResponse } from '../models/PlatformListResponse';
-import { Policy } from '../models/Policy';
-import { PolicyRequest } from '../models/PolicyRequest';
-import { PolicyResponse } from '../models/PolicyResponse';
-import { PolicyRule } from '../models/PolicyRule';
-import { PolicyRuleCondition } from '../models/PolicyRuleCondition';
-import { PolicyRuleConditionRequest } from '../models/PolicyRuleConditionRequest';
-import { PolicyRuleRequest } from '../models/PolicyRuleRequest';
 import { Protocols } from '../models/Protocols';
 import { ProtocolsRequest } from '../models/ProtocolsRequest';
-import { Publisher } from '../models/Publisher';
-import { PublisherRequest } from '../models/PublisherRequest';
 import { Purge } from '../models/Purge';
 import { PurgeRequest } from '../models/PurgeRequest';
 import { PurgeResponse } from '../models/PurgeResponse';
 import { QRadarEndpoint } from '../models/QRadarEndpoint';
-import { QRadarEndpointAttributes } from '../models/QRadarEndpointAttributes';
-import { QRadarEndpointAttributesRequest } from '../models/QRadarEndpointAttributesRequest';
-import { QRadarEndpointAttributesTypeEnum } from '../models/QRadarEndpointAttributesTypeEnum';
 import { QRadarEndpointRequest } from '../models/QRadarEndpointRequest';
-import { RecommendationRequest } from '../models/RecommendationRequest';
 import { RecordRequest } from '../models/RecordRequest';
 import { RecordResponse } from '../models/RecordResponse';
 import { RegionEnum } from '../models/RegionEnum';
-import { Report } from '../models/Report';
-import { ReportListResponse } from '../models/ReportListResponse';
-import { ReportRequest } from '../models/ReportRequest';
-import { ReportResponse } from '../models/ReportResponse';
-import { RepositoryListResponse } from '../models/RepositoryListResponse';
 import { RequestPhaseBehavior } from '../models/RequestPhaseBehavior';
 import { RequestPhaseBehaviorRequest } from '../models/RequestPhaseBehaviorRequest';
 import { RequestPhaseRule } from '../models/RequestPhaseRule';
 import { RequestPhaseRuleRequest } from '../models/RequestPhaseRuleRequest';
 import { RequestPhaseRuleResponse } from '../models/RequestPhaseRuleResponse';
-import { Reseller } from '../models/Reseller';
-import { ResellerRequest } from '../models/ResellerRequest';
-import { ResponseAccount } from '../models/ResponseAccount';
-import { ResponseAccountInfo } from '../models/ResponseAccountInfo';
-import { ResponseAsyncAccount } from '../models/ResponseAsyncAccount';
-import { ResponseAsyncAccountInfo } from '../models/ResponseAsyncAccountInfo';
-import { ResponseAsyncChatThread } from '../models/ResponseAsyncChatThread';
-import { ResponseAsyncDeleteChatThread } from '../models/ResponseAsyncDeleteChatThread';
-import { ResponseAsyncDeleteDocument } from '../models/ResponseAsyncDeleteDocument';
-import { ResponseAsyncDeleteKnowledgeBase } from '../models/ResponseAsyncDeleteKnowledgeBase';
-import { ResponseAsyncDeleteMessage } from '../models/ResponseAsyncDeleteMessage';
-import { ResponseAsyncDeleteNodeServiceBind } from '../models/ResponseAsyncDeleteNodeServiceBind';
-import { ResponseAsyncDeleteNodes } from '../models/ResponseAsyncDeleteNodes';
-import { ResponseAsyncDeleteServices } from '../models/ResponseAsyncDeleteServices';
-import { ResponseAsyncDeleteTool } from '../models/ResponseAsyncDeleteTool';
-import { ResponseAsyncDocument } from '../models/ResponseAsyncDocument';
-import { ResponseAsyncKnowledgeBase } from '../models/ResponseAsyncKnowledgeBase';
-import { ResponseAsyncMessage } from '../models/ResponseAsyncMessage';
-import { ResponseAsyncNodeGroupsById } from '../models/ResponseAsyncNodeGroupsById';
-import { ResponseAsyncNodeServices } from '../models/ResponseAsyncNodeServices';
-import { ResponseAsyncNodes } from '../models/ResponseAsyncNodes';
-import { ResponseAsyncServices } from '../models/ResponseAsyncServices';
-import { ResponseAsyncTool } from '../models/ResponseAsyncTool';
 import { ResponseBucketObject } from '../models/ResponseBucketObject';
-import { ResponseChatThread } from '../models/ResponseChatThread';
-import { ResponseDeleteChatThread } from '../models/ResponseDeleteChatThread';
-import { ResponseDeleteDocument } from '../models/ResponseDeleteDocument';
-import { ResponseDeleteFavorite } from '../models/ResponseDeleteFavorite';
-import { ResponseDeleteGrant } from '../models/ResponseDeleteGrant';
-import { ResponseDeleteGroup } from '../models/ResponseDeleteGroup';
-import { ResponseDeleteKnowledgeBase } from '../models/ResponseDeleteKnowledgeBase';
-import { ResponseDeleteMessage } from '../models/ResponseDeleteMessage';
-import { ResponseDeleteServiceToken } from '../models/ResponseDeleteServiceToken';
-import { ResponseDeleteTool } from '../models/ResponseDeleteTool';
-import { ResponseDeleteUser } from '../models/ResponseDeleteUser';
-import { ResponseDocument } from '../models/ResponseDocument';
-import { ResponseFavorite } from '../models/ResponseFavorite';
-import { ResponseGrant } from '../models/ResponseGrant';
-import { ResponseGroup } from '../models/ResponseGroup';
-import { ResponseGroupMembers } from '../models/ResponseGroupMembers';
-import { ResponseKnowledgeBase } from '../models/ResponseKnowledgeBase';
-import { ResponseListAccount } from '../models/ResponseListAccount';
-import { ResponseListFavorite } from '../models/ResponseListFavorite';
-import { ResponseListGrant } from '../models/ResponseListGrant';
-import { ResponseListGroup } from '../models/ResponseListGroup';
-import { ResponseListNodeGroupsById } from '../models/ResponseListNodeGroupsById';
-import { ResponseListNodeServices } from '../models/ResponseListNodeServices';
-import { ResponseListNodes } from '../models/ResponseListNodes';
-import { ResponseListServiceToken } from '../models/ResponseListServiceToken';
-import { ResponseListServices } from '../models/ResponseListServices';
-import { ResponseListUser } from '../models/ResponseListUser';
 import { ResponseLogin } from '../models/ResponseLogin';
-import { ResponseMessage } from '../models/ResponseMessage';
 import { ResponsePhaseBehavior } from '../models/ResponsePhaseBehavior';
 import { ResponsePhaseBehaviorRequest } from '../models/ResponsePhaseBehaviorRequest';
 import { ResponsePhaseRule } from '../models/ResponsePhaseRule';
 import { ResponsePhaseRuleRequest } from '../models/ResponsePhaseRuleRequest';
 import { ResponsePhaseRuleResponse } from '../models/ResponsePhaseRuleResponse';
-import { ResponsePublisher } from '../models/ResponsePublisher';
-import { ResponseRetrieveAccount } from '../models/ResponseRetrieveAccount';
-import { ResponseRetrieveAccountInfo } from '../models/ResponseRetrieveAccountInfo';
-import { ResponseRetrieveChatThread } from '../models/ResponseRetrieveChatThread';
-import { ResponseRetrieveDocument } from '../models/ResponseRetrieveDocument';
-import { ResponseRetrieveGrant } from '../models/ResponseRetrieveGrant';
-import { ResponseRetrieveGroup } from '../models/ResponseRetrieveGroup';
-import { ResponseRetrieveGroupMembers } from '../models/ResponseRetrieveGroupMembers';
-import { ResponseRetrieveKnowledgeBase } from '../models/ResponseRetrieveKnowledgeBase';
-import { ResponseRetrieveMessage } from '../models/ResponseRetrieveMessage';
-import { ResponseRetrieveNodeServiceBind } from '../models/ResponseRetrieveNodeServiceBind';
-import { ResponseRetrieveNodes } from '../models/ResponseRetrieveNodes';
-import { ResponseRetrievePublisher } from '../models/ResponseRetrievePublisher';
-import { ResponseRetrieveServiceToken } from '../models/ResponseRetrieveServiceToken';
-import { ResponseRetrieveServices } from '../models/ResponseRetrieveServices';
-import { ResponseRetrieveTool } from '../models/ResponseRetrieveTool';
-import { ResponseRetrieveUser } from '../models/ResponseRetrieveUser';
-import { ResponseRetrieveUserInfo } from '../models/ResponseRetrieveUserInfo';
-import { ResponseServiceToken } from '../models/ResponseServiceToken';
-import { ResponseServiceTokenCreate } from '../models/ResponseServiceTokenCreate';
-import { ResponseServiceTokenRenew } from '../models/ResponseServiceTokenRenew';
-import { ResponseTool } from '../models/ResponseTool';
-import { ResponseUser } from '../models/ResponseUser';
-import { ResponseUserInfo } from '../models/ResponseUserInfo';
-import { Row } from '../models/Row';
-import { RowListResponse } from '../models/RowListResponse';
-import { RowRequest } from '../models/RowRequest';
-import { RowResponse } from '../models/RowResponse';
 import { RuleIdEnum } from '../models/RuleIdEnum';
 import { RulesetsEnum } from '../models/RulesetsEnum';
 import { RuntimeEnum } from '../models/RuntimeEnum';
 import { S3Endpoint } from '../models/S3Endpoint';
-import { S3EndpointAttributes } from '../models/S3EndpointAttributes';
-import { S3EndpointAttributesRequest } from '../models/S3EndpointAttributesRequest';
-import { S3EndpointAttributesTypeEnum } from '../models/S3EndpointAttributesTypeEnum';
 import { S3EndpointRequest } from '../models/S3EndpointRequest';
 import { SQLResult } from '../models/SQLResult';
 import { SQLResultResponse } from '../models/SQLResultResponse';
 import { SQLStatementsRequest } from '../models/SQLStatementsRequest';
 import { SensitivityEnum } from '../models/SensitivityEnum';
 import { ServerRoleEnum } from '../models/ServerRoleEnum';
-import { ServiceResource } from '../models/ServiceResource';
-import { ServiceResourceId } from '../models/ServiceResourceId';
-import { ServiceResourceIdRequest } from '../models/ServiceResourceIdRequest';
-import { ServiceResourceRequest } from '../models/ServiceResourceRequest';
-import { ServiceToken } from '../models/ServiceToken';
-import { ServiceTokenCreate } from '../models/ServiceTokenCreate';
-import { ServiceTokenCreateRequest } from '../models/ServiceTokenCreateRequest';
-import { ServiceTokenRenew } from '../models/ServiceTokenRenew';
-import { ServiceTokenRenewRequest } from '../models/ServiceTokenRenewRequest';
-import { ServiceTokenUpdateRequest } from '../models/ServiceTokenUpdateRequest';
-import { Services } from '../models/Services';
-import { ServicesRequest } from '../models/ServicesRequest';
-import { SessionTimeoutPolicy } from '../models/SessionTimeoutPolicy';
-import { SessionTimeoutPolicyRequest } from '../models/SessionTimeoutPolicyRequest';
-import { SessionTimeoutPolicyResponse } from '../models/SessionTimeoutPolicyResponse';
 import { SplunkEndpoint } from '../models/SplunkEndpoint';
-import { SplunkEndpointAttributes } from '../models/SplunkEndpointAttributes';
-import { SplunkEndpointAttributesRequest } from '../models/SplunkEndpointAttributesRequest';
-import { SplunkEndpointAttributesTypeEnum } from '../models/SplunkEndpointAttributesTypeEnum';
 import { SplunkEndpointRequest } from '../models/SplunkEndpointRequest';
 import { StateCacheModule } from '../models/StateCacheModule';
 import { StateCacheModuleRequest } from '../models/StateCacheModuleRequest';
-import { StateEnum } from '../models/StateEnum';
 import { StateExecutedResponse } from '../models/StateExecutedResponse';
-import { StatusEnum } from '../models/StatusEnum';
 import { SuccessObjectOperation } from '../models/SuccessObjectOperation';
 import { SuccessObjectOperationAsync } from '../models/SuccessObjectOperationAsync';
 import { TLSWorkload } from '../models/TLSWorkload';
@@ -663,9 +393,6 @@ import { TokenPair } from '../models/TokenPair';
 import { TokenPairResponse } from '../models/TokenPairResponse';
 import { TokenRequest } from '../models/TokenRequest';
 import { TokenResponse } from '../models/TokenResponse';
-import { Tool } from '../models/Tool';
-import { ToolKBLink } from '../models/ToolKBLink';
-import { ToolRequest } from '../models/ToolRequest';
 import { TopologyEnum } from '../models/TopologyEnum';
 import { Transform } from '../models/Transform';
 import { TransformFilterWorkloads } from '../models/TransformFilterWorkloads';
@@ -692,20 +419,9 @@ import { TransformTransformRenderTemplateAttributesRequest } from '../models/Tra
 import { TransformTransformSamplingAttributes } from '../models/TransformTransformSamplingAttributes';
 import { TransformTransformSamplingAttributesRequest } from '../models/TransformTransformSamplingAttributesRequest';
 import { TransportPolicyEnum } from '../models/TransportPolicyEnum';
-import { TriggerEnum } from '../models/TriggerEnum';
-import { UpdateAccountInfoDetailsRequest } from '../models/UpdateAccountInfoDetailsRequest';
-import { UpdateUserInfoRequest } from '../models/UpdateUserInfoRequest';
 import { UpdateZoneRequest } from '../models/UpdateZoneRequest';
-import { User } from '../models/User';
-import { UserInfo } from '../models/UserInfo';
-import { UserInfoRequest } from '../models/UserInfoRequest';
 import { UserLoginMethodResponse } from '../models/UserLoginMethodResponse';
-import { UserRequest } from '../models/UserRequest';
 import { VerificationEnum } from '../models/VerificationEnum';
-import { VersionArchiveRequest } from '../models/VersionArchiveRequest';
-import { VersionBuildRequest } from '../models/VersionBuildRequest';
-import { VersionCancelRequest } from '../models/VersionCancelRequest';
-import { VersionCreateRequest } from '../models/VersionCreateRequest';
 import { WAF } from '../models/WAF';
 import { WAFEngineSettingsAttributesField } from '../models/WAFEngineSettingsAttributesField';
 import { WAFEngineSettingsAttributesFieldRequest } from '../models/WAFEngineSettingsAttributesFieldRequest';
@@ -730,2200 +446,14 @@ import { WAFRuleOperatorEnum } from '../models/WAFRuleOperatorEnum';
 import { WAFRuleRequest } from '../models/WAFRuleRequest';
 import { WAFRuleResponse } from '../models/WAFRuleResponse';
 import { Workload } from '../models/Workload';
-import { WorkloadDeployment } from '../models/WorkloadDeployment';
-import { WorkloadDeploymentRequest } from '../models/WorkloadDeploymentRequest';
-import { WorkloadDeploymentResponse } from '../models/WorkloadDeploymentResponse';
+import { WorkloadDomainAvailability } from '../models/WorkloadDomainAvailability';
+import { WorkloadDomainAvailabilityReasonEnum } from '../models/WorkloadDomainAvailabilityReasonEnum';
+import { WorkloadDomainAvailabilityResponse } from '../models/WorkloadDomainAvailabilityResponse';
 import { WorkloadRequest } from '../models/WorkloadRequest';
 import { WorkloadResponse } from '../models/WorkloadResponse';
-import { Workspace } from '../models/Workspace';
-import { WorkspaceRequest } from '../models/WorkspaceRequest';
 import { Zone } from '../models/Zone';
 import { ZoneRequest } from '../models/ZoneRequest';
 import { ZoneResponse } from '../models/ZoneResponse';
-
-import { AIStudioChatThreadsApiRequestFactory, AIStudioChatThreadsApiResponseProcessor} from "../apis/AIStudioChatThreadsApi";
-export class ObservableAIStudioChatThreadsApi {
-    private requestFactory: AIStudioChatThreadsApiRequestFactory;
-    private responseProcessor: AIStudioChatThreadsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AIStudioChatThreadsApiRequestFactory,
-        responseProcessor?: AIStudioChatThreadsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AIStudioChatThreadsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AIStudioChatThreadsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new chat thread for your account.
-     * Create a chat thread
-     * @param [chatThreadRequest]
-     */
-    public createChatThreadWithHttpInfo(chatThreadRequest?: ChatThreadRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseChatThread | ResponseAsyncChatThread>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createChatThread(chatThreadRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createChatThreadWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new chat thread for your account.
-     * Create a chat thread
-     * @param [chatThreadRequest]
-     */
-    public createChatThread(chatThreadRequest?: ChatThreadRequest, _options?: ConfigurationOptions): Observable<ResponseChatThread | ResponseAsyncChatThread> {
-        return this.createChatThreadWithHttpInfo(chatThreadRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseChatThread | ResponseAsyncChatThread>) => apiResponse.data));
-    }
-
-    /**
-     * Destruction of a specific chat thread in your account.
-     * Destroy a chat thread
-     * @param threadId
-     */
-    public destroyAChatThreadWithHttpInfo(threadId: number, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDeleteChatThread | ResponseAsyncDeleteChatThread>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.destroyAChatThread(threadId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.destroyAChatThreadWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Destruction of a specific chat thread in your account.
-     * Destroy a chat thread
-     * @param threadId
-     */
-    public destroyAChatThread(threadId: number, _options?: ConfigurationOptions): Observable<ResponseDeleteChatThread | ResponseAsyncDeleteChatThread> {
-        return this.destroyAChatThreadWithHttpInfo(threadId, _options).pipe(map((apiResponse: HttpInfo<ResponseDeleteChatThread | ResponseAsyncDeleteChatThread>) => apiResponse.data));
-    }
-
-    /**
-     * List all chat threads owned by your account.
-     * List chat threads
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listChatThreadsWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedChatThreadList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listChatThreads(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listChatThreadsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all chat threads owned by your account.
-     * List chat threads
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listChatThreads(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedChatThreadList> {
-        return this.listChatThreadsWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedChatThreadList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing chat thread without affecting other fields.
-     * Partially update a chat thread
-     * @param threadId
-     * @param [patchedChatThreadRequest]
-     */
-    public partialUpdateChatThreadWithHttpInfo(threadId: number, patchedChatThreadRequest?: PatchedChatThreadRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseChatThread | ResponseAsyncChatThread>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateChatThread(threadId, patchedChatThreadRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateChatThreadWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing chat thread without affecting other fields.
-     * Partially update a chat thread
-     * @param threadId
-     * @param [patchedChatThreadRequest]
-     */
-    public partialUpdateChatThread(threadId: number, patchedChatThreadRequest?: PatchedChatThreadRequest, _options?: ConfigurationOptions): Observable<ResponseChatThread | ResponseAsyncChatThread> {
-        return this.partialUpdateChatThreadWithHttpInfo(threadId, patchedChatThreadRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseChatThread | ResponseAsyncChatThread>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific chat thread in your account.
-     * Retrieve details from a chat thread
-     * @param threadId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveChatThreadWithHttpInfo(threadId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveChatThread>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retriveChatThread(threadId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retriveChatThreadWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific chat thread in your account.
-     * Retrieve details from a chat thread
-     * @param threadId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveChatThread(threadId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveChatThread> {
-        return this.retriveChatThreadWithHttpInfo(threadId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveChatThread>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing chat thread. This replaces the entire chat thread with the new data provided.
-     * Update a chat thread
-     * @param threadId
-     * @param [chatThreadRequest]
-     */
-    public updateChatThreadWithHttpInfo(threadId: number, chatThreadRequest?: ChatThreadRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseChatThread | ResponseAsyncChatThread>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateChatThread(threadId, chatThreadRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateChatThreadWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing chat thread. This replaces the entire chat thread with the new data provided.
-     * Update a chat thread
-     * @param threadId
-     * @param [chatThreadRequest]
-     */
-    public updateChatThread(threadId: number, chatThreadRequest?: ChatThreadRequest, _options?: ConfigurationOptions): Observable<ResponseChatThread | ResponseAsyncChatThread> {
-        return this.updateChatThreadWithHttpInfo(threadId, chatThreadRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseChatThread | ResponseAsyncChatThread>) => apiResponse.data));
-    }
-
-}
-
-import { AIStudioChunksApiRequestFactory, AIStudioChunksApiResponseProcessor} from "../apis/AIStudioChunksApi";
-export class ObservableAIStudioChunksApi {
-    private requestFactory: AIStudioChunksApiRequestFactory;
-    private responseProcessor: AIStudioChunksApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AIStudioChunksApiRequestFactory,
-        responseProcessor?: AIStudioChunksApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AIStudioChunksApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AIStudioChunksApiResponseProcessor();
-    }
-
-    /**
-     * List all chunks owned by your account.
-     * List chunks
-     * @param documentId
-     * @param kbId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listChunksWithHttpInfo(documentId: number, kbId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedChunkList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listChunks(documentId, kbId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listChunksWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all chunks owned by your account.
-     * List chunks
-     * @param documentId
-     * @param kbId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listChunks(documentId: number, kbId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedChunkList> {
-        return this.listChunksWithHttpInfo(documentId, kbId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedChunkList>) => apiResponse.data));
-    }
-
-}
-
-import { AIStudioDocumentsApiRequestFactory, AIStudioDocumentsApiResponseProcessor} from "../apis/AIStudioDocumentsApi";
-export class ObservableAIStudioDocumentsApi {
-    private requestFactory: AIStudioDocumentsApiRequestFactory;
-    private responseProcessor: AIStudioDocumentsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AIStudioDocumentsApiRequestFactory,
-        responseProcessor?: AIStudioDocumentsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AIStudioDocumentsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AIStudioDocumentsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new document for your account.
-     * Create a document
-     * @param kbId
-     * @param [name]
-     * @param [description]
-     * @param [type]
-     * @param [sourceUri]
-     * @param [chunkStrategy]
-     */
-    public createDocumentWithHttpInfo(kbId: number, name?: string, description?: string, type?: string, sourceUri?: string, chunkStrategy?: { [key: string]: any; }, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDocument | ResponseAsyncDocument>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createDocument(kbId, name, description, type, sourceUri, chunkStrategy, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createDocumentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new document for your account.
-     * Create a document
-     * @param kbId
-     * @param [name]
-     * @param [description]
-     * @param [type]
-     * @param [sourceUri]
-     * @param [chunkStrategy]
-     */
-    public createDocument(kbId: number, name?: string, description?: string, type?: string, sourceUri?: string, chunkStrategy?: { [key: string]: any; }, _options?: ConfigurationOptions): Observable<ResponseDocument | ResponseAsyncDocument> {
-        return this.createDocumentWithHttpInfo(kbId, name, description, type, sourceUri, chunkStrategy, _options).pipe(map((apiResponse: HttpInfo<ResponseDocument | ResponseAsyncDocument>) => apiResponse.data));
-    }
-
-    /**
-     * Destruction of a specific document in your account.
-     * Destroy a document
-     * @param documentId
-     * @param kbId
-     */
-    public destroyADocumentWithHttpInfo(documentId: number, kbId: number, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncDeleteDocument | ResponseDeleteDocument>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.destroyADocument(documentId, kbId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.destroyADocumentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Destruction of a specific document in your account.
-     * Destroy a document
-     * @param documentId
-     * @param kbId
-     */
-    public destroyADocument(documentId: number, kbId: number, _options?: ConfigurationOptions): Observable<ResponseAsyncDeleteDocument | ResponseDeleteDocument> {
-        return this.destroyADocumentWithHttpInfo(documentId, kbId, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncDeleteDocument | ResponseDeleteDocument>) => apiResponse.data));
-    }
-
-    /**
-     * List all documents owned by your account.
-     * List documents
-     * @param kbId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listDocumentsWithHttpInfo(kbId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedDocumentList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listDocuments(kbId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listDocumentsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all documents owned by your account.
-     * List documents
-     * @param kbId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listDocuments(kbId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedDocumentList> {
-        return this.listDocumentsWithHttpInfo(kbId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedDocumentList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific document in your account.
-     * Retrieve details from a document
-     * @param documentId
-     * @param kbId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveDocumentWithHttpInfo(documentId: number, kbId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveDocument>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retriveDocument(documentId, kbId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retriveDocumentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific document in your account.
-     * Retrieve details from a document
-     * @param documentId
-     * @param kbId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveDocument(documentId: number, kbId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveDocument> {
-        return this.retriveDocumentWithHttpInfo(documentId, kbId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveDocument>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing document. This replaces the entire document with the new data provided.
-     * Update a document
-     * @param documentId
-     * @param kbId
-     * @param [name]
-     * @param [description]
-     * @param [type]
-     * @param [sourceUri]
-     * @param [chunkStrategy]
-     */
-    public updateDocumentWithHttpInfo(documentId: number, kbId: number, name?: string, description?: string, type?: string, sourceUri?: string, chunkStrategy?: { [key: string]: any; }, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDocument | ResponseAsyncDocument>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateDocument(documentId, kbId, name, description, type, sourceUri, chunkStrategy, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDocumentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing document. This replaces the entire document with the new data provided.
-     * Update a document
-     * @param documentId
-     * @param kbId
-     * @param [name]
-     * @param [description]
-     * @param [type]
-     * @param [sourceUri]
-     * @param [chunkStrategy]
-     */
-    public updateDocument(documentId: number, kbId: number, name?: string, description?: string, type?: string, sourceUri?: string, chunkStrategy?: { [key: string]: any; }, _options?: ConfigurationOptions): Observable<ResponseDocument | ResponseAsyncDocument> {
-        return this.updateDocumentWithHttpInfo(documentId, kbId, name, description, type, sourceUri, chunkStrategy, _options).pipe(map((apiResponse: HttpInfo<ResponseDocument | ResponseAsyncDocument>) => apiResponse.data));
-    }
-
-}
-
-import { AIStudioKnowledgeBasesApiRequestFactory, AIStudioKnowledgeBasesApiResponseProcessor} from "../apis/AIStudioKnowledgeBasesApi";
-export class ObservableAIStudioKnowledgeBasesApi {
-    private requestFactory: AIStudioKnowledgeBasesApiRequestFactory;
-    private responseProcessor: AIStudioKnowledgeBasesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AIStudioKnowledgeBasesApiRequestFactory,
-        responseProcessor?: AIStudioKnowledgeBasesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AIStudioKnowledgeBasesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AIStudioKnowledgeBasesApiResponseProcessor();
-    }
-
-    /**
-     * Ask a question. The agent will use RAG over this knowledge base and answer with context.
-     * Ask the knowledge base
-     * @param kbId
-     * @param kBAskRequest
-     */
-    public askKnowledgeBaseWithHttpInfo(kbId: number, kBAskRequest: KBAskRequest, _options?: ConfigurationOptions): Observable<HttpInfo<KBAskResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.askKnowledgeBase(kbId, kBAskRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.askKnowledgeBaseWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Ask a question. The agent will use RAG over this knowledge base and answer with context.
-     * Ask the knowledge base
-     * @param kbId
-     * @param kBAskRequest
-     */
-    public askKnowledgeBase(kbId: number, kBAskRequest: KBAskRequest, _options?: ConfigurationOptions): Observable<KBAskResponse> {
-        return this.askKnowledgeBaseWithHttpInfo(kbId, kBAskRequest, _options).pipe(map((apiResponse: HttpInfo<KBAskResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new knowledge base for your account.
-     * Create a knowledge base
-     * @param knowledgeBaseRequest
-     */
-    public createKnowledgeBaseWithHttpInfo(knowledgeBaseRequest: KnowledgeBaseRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createKnowledgeBase(knowledgeBaseRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createKnowledgeBaseWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new knowledge base for your account.
-     * Create a knowledge base
-     * @param knowledgeBaseRequest
-     */
-    public createKnowledgeBase(knowledgeBaseRequest: KnowledgeBaseRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase> {
-        return this.createKnowledgeBaseWithHttpInfo(knowledgeBaseRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase>) => apiResponse.data));
-    }
-
-    /**
-     * Destruction of a specific knowledge base in your account.
-     * Destroy a knowledge base
-     * @param kbId
-     */
-    public destroyAKnowledgeBaseWithHttpInfo(kbId: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncDeleteKnowledgeBase | ResponseDeleteKnowledgeBase>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.destroyAKnowledgeBase(kbId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.destroyAKnowledgeBaseWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Destruction of a specific knowledge base in your account.
-     * Destroy a knowledge base
-     * @param kbId
-     */
-    public destroyAKnowledgeBase(kbId: string, _options?: ConfigurationOptions): Observable<ResponseAsyncDeleteKnowledgeBase | ResponseDeleteKnowledgeBase> {
-        return this.destroyAKnowledgeBaseWithHttpInfo(kbId, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncDeleteKnowledgeBase | ResponseDeleteKnowledgeBase>) => apiResponse.data));
-    }
-
-    /**
-     * List all knowledge bases owned by your account.
-     * List knowledge bases
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listKnowledgeBasesWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedKnowledgeBaseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listKnowledgeBases(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listKnowledgeBasesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all knowledge bases owned by your account.
-     * List knowledge bases
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listKnowledgeBases(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedKnowledgeBaseList> {
-        return this.listKnowledgeBasesWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedKnowledgeBaseList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing knowledge base without affecting other fields.
-     * Partially update a knowledge base
-     * @param kbId
-     * @param [patchedKnowledgeBaseRequest]
-     */
-    public partialUpdateKnowledgeBaseWithHttpInfo(kbId: string, patchedKnowledgeBaseRequest?: PatchedKnowledgeBaseRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateKnowledgeBase(kbId, patchedKnowledgeBaseRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateKnowledgeBaseWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing knowledge base without affecting other fields.
-     * Partially update a knowledge base
-     * @param kbId
-     * @param [patchedKnowledgeBaseRequest]
-     */
-    public partialUpdateKnowledgeBase(kbId: string, patchedKnowledgeBaseRequest?: PatchedKnowledgeBaseRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase> {
-        return this.partialUpdateKnowledgeBaseWithHttpInfo(kbId, patchedKnowledgeBaseRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase>) => apiResponse.data));
-    }
-
-    /**
-     * Query a specific chunk from a knowledge base in your account.
-     * Query a chunk from a knowledge base
-     * @param kbId
-     * @param kBQueryRequest
-     */
-    public queryChunkFromKnowledgeBaseWithHttpInfo(kbId: number, kBQueryRequest: KBQueryRequest, _options?: ConfigurationOptions): Observable<HttpInfo<KBQueryResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.queryChunkFromKnowledgeBase(kbId, kBQueryRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.queryChunkFromKnowledgeBaseWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Query a specific chunk from a knowledge base in your account.
-     * Query a chunk from a knowledge base
-     * @param kbId
-     * @param kBQueryRequest
-     */
-    public queryChunkFromKnowledgeBase(kbId: number, kBQueryRequest: KBQueryRequest, _options?: ConfigurationOptions): Observable<KBQueryResponse> {
-        return this.queryChunkFromKnowledgeBaseWithHttpInfo(kbId, kBQueryRequest, _options).pipe(map((apiResponse: HttpInfo<KBQueryResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific knowledge base in your account.
-     * Retrieve details from a knowledge base
-     * @param kbId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveKnowledgeBaseWithHttpInfo(kbId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveKnowledgeBase>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retriveKnowledgeBase(kbId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retriveKnowledgeBaseWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific knowledge base in your account.
-     * Retrieve details from a knowledge base
-     * @param kbId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveKnowledgeBase(kbId: string, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveKnowledgeBase> {
-        return this.retriveKnowledgeBaseWithHttpInfo(kbId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveKnowledgeBase>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing knowledge base. This replaces the entire knowledge base with the new data provided.
-     * Update a knowledge base
-     * @param kbId
-     * @param knowledgeBaseRequest
-     */
-    public updateKnowledgeBaseWithHttpInfo(kbId: string, knowledgeBaseRequest: KnowledgeBaseRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateKnowledgeBase(kbId, knowledgeBaseRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateKnowledgeBaseWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing knowledge base. This replaces the entire knowledge base with the new data provided.
-     * Update a knowledge base
-     * @param kbId
-     * @param knowledgeBaseRequest
-     */
-    public updateKnowledgeBase(kbId: string, knowledgeBaseRequest: KnowledgeBaseRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase> {
-        return this.updateKnowledgeBaseWithHttpInfo(kbId, knowledgeBaseRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncKnowledgeBase | ResponseKnowledgeBase>) => apiResponse.data));
-    }
-
-}
-
-import { AIStudioMessagesApiRequestFactory, AIStudioMessagesApiResponseProcessor} from "../apis/AIStudioMessagesApi";
-export class ObservableAIStudioMessagesApi {
-    private requestFactory: AIStudioMessagesApiRequestFactory;
-    private responseProcessor: AIStudioMessagesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AIStudioMessagesApiRequestFactory,
-        responseProcessor?: AIStudioMessagesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AIStudioMessagesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AIStudioMessagesApiResponseProcessor();
-    }
-
-    /**
-     * Create a new message for your account.
-     * Create a message
-     * @param threadId
-     * @param messageRequest
-     */
-    public createMessageWithHttpInfo(threadId: number, messageRequest: MessageRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseMessage | ResponseAsyncMessage>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createMessage(threadId, messageRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createMessageWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new message for your account.
-     * Create a message
-     * @param threadId
-     * @param messageRequest
-     */
-    public createMessage(threadId: number, messageRequest: MessageRequest, _options?: ConfigurationOptions): Observable<ResponseMessage | ResponseAsyncMessage> {
-        return this.createMessageWithHttpInfo(threadId, messageRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseMessage | ResponseAsyncMessage>) => apiResponse.data));
-    }
-
-    /**
-     * Destruction of a specific message in your account.
-     * Destroy a message
-     * @param messageId
-     * @param threadId
-     */
-    public destroyAMessageWithHttpInfo(messageId: number, threadId: number, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDeleteMessage | ResponseAsyncDeleteMessage>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.destroyAMessage(messageId, threadId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.destroyAMessageWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Destruction of a specific message in your account.
-     * Destroy a message
-     * @param messageId
-     * @param threadId
-     */
-    public destroyAMessage(messageId: number, threadId: number, _options?: ConfigurationOptions): Observable<ResponseDeleteMessage | ResponseAsyncDeleteMessage> {
-        return this.destroyAMessageWithHttpInfo(messageId, threadId, _options).pipe(map((apiResponse: HttpInfo<ResponseDeleteMessage | ResponseAsyncDeleteMessage>) => apiResponse.data));
-    }
-
-    /**
-     * List all messages owned by your account.
-     * List messages
-     * @param threadId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listMessagesWithHttpInfo(threadId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedMessageList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listMessages(threadId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listMessagesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all messages owned by your account.
-     * List messages
-     * @param threadId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listMessages(threadId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedMessageList> {
-        return this.listMessagesWithHttpInfo(threadId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedMessageList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific message in your account.
-     * Retrieve details from a message
-     * @param messageId
-     * @param threadId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveMessageWithHttpInfo(messageId: number, threadId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveMessage>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retriveMessage(messageId, threadId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retriveMessageWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific message in your account.
-     * Retrieve details from a message
-     * @param messageId
-     * @param threadId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveMessage(messageId: number, threadId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveMessage> {
-        return this.retriveMessageWithHttpInfo(messageId, threadId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveMessage>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing message. This replaces the entire message with the new data provided.
-     * Update a message
-     * @param messageId
-     * @param threadId
-     * @param messageRequest
-     */
-    public updateMessageWithHttpInfo(messageId: number, threadId: number, messageRequest: MessageRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseMessage | ResponseAsyncMessage>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateMessage(messageId, threadId, messageRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateMessageWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing message. This replaces the entire message with the new data provided.
-     * Update a message
-     * @param messageId
-     * @param threadId
-     * @param messageRequest
-     */
-    public updateMessage(messageId: number, threadId: number, messageRequest: MessageRequest, _options?: ConfigurationOptions): Observable<ResponseMessage | ResponseAsyncMessage> {
-        return this.updateMessageWithHttpInfo(messageId, threadId, messageRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseMessage | ResponseAsyncMessage>) => apiResponse.data));
-    }
-
-}
-
-import { AIStudioToolsApiRequestFactory, AIStudioToolsApiResponseProcessor} from "../apis/AIStudioToolsApi";
-export class ObservableAIStudioToolsApi {
-    private requestFactory: AIStudioToolsApiRequestFactory;
-    private responseProcessor: AIStudioToolsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AIStudioToolsApiRequestFactory,
-        responseProcessor?: AIStudioToolsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AIStudioToolsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AIStudioToolsApiResponseProcessor();
-    }
-
-    /**
-     * Add a new knowledge base to a specific tool for your account.
-     * Add a knowledge base to a tool
-     * @param toolId
-     * @param toolRequest
-     */
-    public addKnowledgeBaseToAToolWithHttpInfo(toolId: number, toolRequest: ToolRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ToolKBLink>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.addKnowledgeBaseToATool(toolId, toolRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.addKnowledgeBaseToAToolWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Add a new knowledge base to a specific tool for your account.
-     * Add a knowledge base to a tool
-     * @param toolId
-     * @param toolRequest
-     */
-    public addKnowledgeBaseToATool(toolId: number, toolRequest: ToolRequest, _options?: ConfigurationOptions): Observable<ToolKBLink> {
-        return this.addKnowledgeBaseToAToolWithHttpInfo(toolId, toolRequest, _options).pipe(map((apiResponse: HttpInfo<ToolKBLink>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new tool for your account.
-     * Create a tool
-     * @param toolRequest
-     */
-    public createToolWithHttpInfo(toolRequest: ToolRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncTool | ResponseTool>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createTool(toolRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createToolWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new tool for your account.
-     * Create a tool
-     * @param toolRequest
-     */
-    public createTool(toolRequest: ToolRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncTool | ResponseTool> {
-        return this.createToolWithHttpInfo(toolRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncTool | ResponseTool>) => apiResponse.data));
-    }
-
-    /**
-     * Destruction of a specific tool in your account.
-     * Destroy a tool
-     * @param toolId
-     */
-    public destroyAToolWithHttpInfo(toolId: number, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncDeleteTool | ResponseDeleteTool>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.destroyATool(toolId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.destroyAToolWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Destruction of a specific tool in your account.
-     * Destroy a tool
-     * @param toolId
-     */
-    public destroyATool(toolId: number, _options?: ConfigurationOptions): Observable<ResponseAsyncDeleteTool | ResponseDeleteTool> {
-        return this.destroyAToolWithHttpInfo(toolId, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncDeleteTool | ResponseDeleteTool>) => apiResponse.data));
-    }
-
-    /**
-     * List all knowledge bases linked to a specific tool in your account.
-     * List knowledge bases linked to a tool
-     * @param toolId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listKnowledgeBasesLinkedToAToolWithHttpInfo(toolId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedKnowledgeBaseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listKnowledgeBasesLinkedToATool(toolId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listKnowledgeBasesLinkedToAToolWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all knowledge bases linked to a specific tool in your account.
-     * List knowledge bases linked to a tool
-     * @param toolId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listKnowledgeBasesLinkedToATool(toolId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedKnowledgeBaseList> {
-        return this.listKnowledgeBasesLinkedToAToolWithHttpInfo(toolId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedKnowledgeBaseList>) => apiResponse.data));
-    }
-
-    /**
-     * List all tools owned by your account.
-     * List tools
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listToolsWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedToolList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listTools(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listToolsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all tools owned by your account.
-     * List tools
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listTools(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedToolList> {
-        return this.listToolsWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedToolList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing tool without affecting other fields.
-     * Partially update a tool
-     * @param toolId
-     * @param [patchedToolRequest]
-     */
-    public partialUpdateToolWithHttpInfo(toolId: number, patchedToolRequest?: PatchedToolRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncTool | ResponseTool>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateTool(toolId, patchedToolRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateToolWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing tool without affecting other fields.
-     * Partially update a tool
-     * @param toolId
-     * @param [patchedToolRequest]
-     */
-    public partialUpdateTool(toolId: number, patchedToolRequest?: PatchedToolRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncTool | ResponseTool> {
-        return this.partialUpdateToolWithHttpInfo(toolId, patchedToolRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncTool | ResponseTool>) => apiResponse.data));
-    }
-
-    /**
-     * Remove a specific knowledge base from a tool in your account.
-     * Remove a knowledge base from a tool
-     * @param kbId
-     * @param toolId
-     */
-    public removeKnowledgeBaseFromAToolWithHttpInfo(kbId: number, toolId: number, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.removeKnowledgeBaseFromATool(kbId, toolId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.removeKnowledgeBaseFromAToolWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Remove a specific knowledge base from a tool in your account.
-     * Remove a knowledge base from a tool
-     * @param kbId
-     * @param toolId
-     */
-    public removeKnowledgeBaseFromATool(kbId: number, toolId: number, _options?: ConfigurationOptions): Observable<void> {
-        return this.removeKnowledgeBaseFromAToolWithHttpInfo(kbId, toolId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific tool in your account.
-     * Retrieve details from a tool
-     * @param toolId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveToolWithHttpInfo(toolId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveTool>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retriveTool(toolId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retriveToolWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific tool in your account.
-     * Retrieve details from a tool
-     * @param toolId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retriveTool(toolId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveTool> {
-        return this.retriveToolWithHttpInfo(toolId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveTool>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing tool. This replaces the entire tool with the new data provided.
-     * Update a tool
-     * @param toolId
-     * @param toolRequest
-     */
-    public updateToolWithHttpInfo(toolId: number, toolRequest: ToolRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncTool | ResponseTool>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateTool(toolId, toolRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateToolWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing tool. This replaces the entire tool with the new data provided.
-     * Update a tool
-     * @param toolId
-     * @param toolRequest
-     */
-    public updateTool(toolId: number, toolRequest: ToolRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncTool | ResponseTool> {
-        return this.updateToolWithHttpInfo(toolId, toolRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncTool | ResponseTool>) => apiResponse.data));
-    }
-
-}
-
-import { AccountsDescendantsApiRequestFactory, AccountsDescendantsApiResponseProcessor} from "../apis/AccountsDescendantsApi";
-export class ObservableAccountsDescendantsApi {
-    private requestFactory: AccountsDescendantsApiRequestFactory;
-    private responseProcessor: AccountsDescendantsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AccountsDescendantsApiRequestFactory,
-        responseProcessor?: AccountsDescendantsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AccountsDescendantsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AccountsDescendantsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new sub-account under the logged-in user\'s account.
-     * Create a new account
-     * @param [createAccountRequest]
-     */
-    public createDescendantAccountWithHttpInfo(createAccountRequest?: CreateAccountRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAccount | ResponseAsyncAccount>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createDescendantAccount(createAccountRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createDescendantAccountWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new sub-account under the logged-in user\'s account.
-     * Create a new account
-     * @param [createAccountRequest]
-     */
-    public createDescendantAccount(createAccountRequest?: CreateAccountRequest, _options?: ConfigurationOptions): Observable<ResponseAccount | ResponseAsyncAccount> {
-        return this.createDescendantAccountWithHttpInfo(createAccountRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAccount | ResponseAsyncAccount>) => apiResponse.data));
-    }
-
-    /**
-     * List all accounts that are descendants of the logged-in user\'s account.
-     * List accounts
-     * @param [active] Filter by active status.
-     * @param [created] Filter by created date (exact match).
-     * @param [createdGte] Filter by created date (greater than or equal).
-     * @param [createdLte] Filter by created date (less than or equal).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by account ID (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModified] Filter by last modified date (exact match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [parentId] Filter by parent account ID (accepts comma-separated values).
-     * @param [search] A search term.
-     */
-    public listDescendantsAccountsWithHttpInfo(active?: boolean, created?: Date, createdGte?: Date, createdLte?: Date, fields?: string, id?: string, lastEditor?: string, lastModified?: Date, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, parentId?: string, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedAccountList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listDescendantsAccounts(active, created, createdGte, createdLte, fields, id, lastEditor, lastModified, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, parentId, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listDescendantsAccountsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all accounts that are descendants of the logged-in user\'s account.
-     * List accounts
-     * @param [active] Filter by active status.
-     * @param [created] Filter by created date (exact match).
-     * @param [createdGte] Filter by created date (greater than or equal).
-     * @param [createdLte] Filter by created date (less than or equal).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by account ID (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModified] Filter by last modified date (exact match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [parentId] Filter by parent account ID (accepts comma-separated values).
-     * @param [search] A search term.
-     */
-    public listDescendantsAccounts(active?: boolean, created?: Date, createdGte?: Date, createdLte?: Date, fields?: string, id?: string, lastEditor?: string, lastModified?: Date, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, parentId?: string, search?: string, _options?: ConfigurationOptions): Observable<PaginatedAccountList> {
-        return this.listDescendantsAccountsWithHttpInfo(active, created, createdGte, createdLte, fields, id, lastEditor, lastModified, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, parentId, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedAccountList>) => apiResponse.data));
-    }
-
-    /**
-     * Update specific fields of an account under the logged-in user\'s account. Only editable fields, such as `name`, can be updated with this operation.
-     * Partially update account details
-     * @param accountId A unique integer value identifying the account.
-     * @param [patchedAccountRequest]
-     */
-    public partialUpdateDescendantAccountWithHttpInfo(accountId: number, patchedAccountRequest?: PatchedAccountRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAccount | ResponseAsyncAccount>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateDescendantAccount(accountId, patchedAccountRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDescendantAccountWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update specific fields of an account under the logged-in user\'s account. Only editable fields, such as `name`, can be updated with this operation.
-     * Partially update account details
-     * @param accountId A unique integer value identifying the account.
-     * @param [patchedAccountRequest]
-     */
-    public partialUpdateDescendantAccount(accountId: number, patchedAccountRequest?: PatchedAccountRequest, _options?: ConfigurationOptions): Observable<ResponseAccount | ResponseAsyncAccount> {
-        return this.partialUpdateDescendantAccountWithHttpInfo(accountId, patchedAccountRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAccount | ResponseAsyncAccount>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve detailed information of a specific account under the logged-in user\'s account.
-     * Retrieve account details
-     * @param accountId A unique integer value identifying the account.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDescendantAccountWithHttpInfo(accountId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveAccount>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveDescendantAccount(accountId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDescendantAccountWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve detailed information of a specific account under the logged-in user\'s account.
-     * Retrieve account details
-     * @param accountId A unique integer value identifying the account.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDescendantAccount(accountId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveAccount> {
-        return this.retrieveDescendantAccountWithHttpInfo(accountId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveAccount>) => apiResponse.data));
-    }
-
-    /**
-     * Update the information of a specific account under the logged-in user\'s account. This operation allows replacing the entire account data with new values.
-     * Update account details
-     * @param accountId A unique integer value identifying the account.
-     * @param [accountRequest]
-     */
-    public updateDescendantAccountWithHttpInfo(accountId: number, accountRequest?: AccountRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAccount | ResponseAsyncAccount>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateDescendantAccount(accountId, accountRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDescendantAccountWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update the information of a specific account under the logged-in user\'s account. This operation allows replacing the entire account data with new values.
-     * Update account details
-     * @param accountId A unique integer value identifying the account.
-     * @param [accountRequest]
-     */
-    public updateDescendantAccount(accountId: number, accountRequest?: AccountRequest, _options?: ConfigurationOptions): Observable<ResponseAccount | ResponseAsyncAccount> {
-        return this.updateDescendantAccountWithHttpInfo(accountId, accountRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAccount | ResponseAsyncAccount>) => apiResponse.data));
-    }
-
-}
-
-import { AccountsInfoApiRequestFactory, AccountsInfoApiResponseProcessor} from "../apis/AccountsInfoApi";
-export class ObservableAccountsInfoApi {
-    private requestFactory: AccountsInfoApiRequestFactory;
-    private responseProcessor: AccountsInfoApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AccountsInfoApiRequestFactory,
-        responseProcessor?: AccountsInfoApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AccountsInfoApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AccountsInfoApiResponseProcessor();
-    }
-
-    /**
-     * Retrieve detailed information about your account or a specific child account under your logged-in account.
-     * Retrieve account information details
-     * @param accountId A unique integer value identifying the account.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveAccountInfoDetailsWithHttpInfo(accountId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveAccountInfo>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveAccountInfoDetails(accountId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveAccountInfoDetailsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve detailed information about your account or a specific child account under your logged-in account.
-     * Retrieve account information details
-     * @param accountId A unique integer value identifying the account.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveAccountInfoDetails(accountId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveAccountInfo> {
-        return this.retrieveAccountInfoDetailsWithHttpInfo(accountId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveAccountInfo>) => apiResponse.data));
-    }
-
-    /**
-     * Update the information details about your account or a specific child account under your logged-in account. This operation allows replacing the entire account info data with new values. In this operation, you can also clear all detailed information of an account by providing an empty dictionary in the `info` field.
-     * Update account information details
-     * @param accountId A unique integer value identifying the account.
-     * @param [updateAccountInfoDetailsRequest]
-     */
-    public updateAccountInfoDetailsWithHttpInfo(accountId: number, updateAccountInfoDetailsRequest?: UpdateAccountInfoDetailsRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncAccountInfo | ResponseAccountInfo>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateAccountInfoDetails(accountId, updateAccountInfoDetailsRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateAccountInfoDetailsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update the information details about your account or a specific child account under your logged-in account. This operation allows replacing the entire account info data with new values. In this operation, you can also clear all detailed information of an account by providing an empty dictionary in the `info` field.
-     * Update account information details
-     * @param accountId A unique integer value identifying the account.
-     * @param [updateAccountInfoDetailsRequest]
-     */
-    public updateAccountInfoDetails(accountId: number, updateAccountInfoDetailsRequest?: UpdateAccountInfoDetailsRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncAccountInfo | ResponseAccountInfo> {
-        return this.updateAccountInfoDetailsWithHttpInfo(accountId, updateAccountInfoDetailsRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncAccountInfo | ResponseAccountInfo>) => apiResponse.data));
-    }
-
-}
-
-import { AccountsLoggedInApiRequestFactory, AccountsLoggedInApiResponseProcessor} from "../apis/AccountsLoggedInApi";
-export class ObservableAccountsLoggedInApi {
-    private requestFactory: AccountsLoggedInApiRequestFactory;
-    private responseProcessor: AccountsLoggedInApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: AccountsLoggedInApiRequestFactory,
-        responseProcessor?: AccountsLoggedInApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new AccountsLoggedInApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new AccountsLoggedInApiResponseProcessor();
-    }
-
-    /**
-     * Partially update specific fields of the currently logged-in user\'s account. Only editable fields, such as `name`, can be updated with this operation.
-     * Partially update logged account details
-     * @param [patchedAccountRequest]
-     */
-    public partialUpdateLoggedAccountWithHttpInfo(patchedAccountRequest?: PatchedAccountRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAccount | ResponseAsyncAccount>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateLoggedAccount(patchedAccountRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateLoggedAccountWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Partially update specific fields of the currently logged-in user\'s account. Only editable fields, such as `name`, can be updated with this operation.
-     * Partially update logged account details
-     * @param [patchedAccountRequest]
-     */
-    public partialUpdateLoggedAccount(patchedAccountRequest?: PatchedAccountRequest, _options?: ConfigurationOptions): Observable<ResponseAccount | ResponseAsyncAccount> {
-        return this.partialUpdateLoggedAccountWithHttpInfo(patchedAccountRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAccount | ResponseAsyncAccount>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve detailed information about the currently logged-in user\'s account.
-     * Retrieve logged account details
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveLoggedAccountDetailsWithHttpInfo(fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveAccount>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveLoggedAccountDetails(fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveLoggedAccountDetailsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve detailed information about the currently logged-in user\'s account.
-     * Retrieve logged account details
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveLoggedAccountDetails(fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveAccount> {
-        return this.retrieveLoggedAccountDetailsWithHttpInfo(fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveAccount>) => apiResponse.data));
-    }
-
-    /**
-     * Update the details of the currently logged-in user\'s account. This operation allows replacing the entire account data with new values.
-     * Update logged account details
-     * @param [accountRequest]
-     */
-    public updateLoggedAccountWithHttpInfo(accountRequest?: AccountRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAccount | ResponseAsyncAccount>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateLoggedAccount(accountRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateLoggedAccountWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update the details of the currently logged-in user\'s account. This operation allows replacing the entire account data with new values.
-     * Update logged account details
-     * @param [accountRequest]
-     */
-    public updateLoggedAccount(accountRequest?: AccountRequest, _options?: ConfigurationOptions): Observable<ResponseAccount | ResponseAsyncAccount> {
-        return this.updateLoggedAccountWithHttpInfo(accountRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAccount | ResponseAsyncAccount>) => apiResponse.data));
-    }
-
-}
-
-import { ApplicationVersionsApiRequestFactory, ApplicationVersionsApiResponseProcessor} from "../apis/ApplicationVersionsApi";
-export class ObservableApplicationVersionsApi {
-    private requestFactory: ApplicationVersionsApiRequestFactory;
-    private responseProcessor: ApplicationVersionsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: ApplicationVersionsApiRequestFactory,
-        responseProcessor?: ApplicationVersionsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new ApplicationVersionsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new ApplicationVersionsApiResponseProcessor();
-    }
-
-    /**
-     * Archive a ready version (soft-delete).
-     * Archive an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveApplicationVersionWithHttpInfo(applicationId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.archiveApplicationVersion(applicationId, versionId, versionArchiveRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.archiveApplicationVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Archive a ready version (soft-delete).
-     * Archive an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveApplicationVersion(applicationId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.archiveApplicationVersionWithHttpInfo(applicationId, versionId, versionArchiveRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildApplicationVersionWithHttpInfo(applicationId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.buildApplicationVersion(applicationId, versionId, versionBuildRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.buildApplicationVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildApplicationVersion(applicationId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.buildApplicationVersionWithHttpInfo(applicationId, versionId, versionBuildRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel an Application version build
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public cancelApplicationVersionBuildWithHttpInfo(applicationId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.cancelApplicationVersionBuild(applicationId, versionId, versionBuildRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.cancelApplicationVersionBuildWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel an Application version build
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public cancelApplicationVersionBuild(applicationId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.cancelApplicationVersionBuildWithHttpInfo(applicationId, versionId, versionBuildRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new version by cloning an existing one.
-     * Create a new Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param [versionCreateRequest]
-     */
-    public createApplicationVersionWithHttpInfo(applicationId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createApplicationVersion(applicationId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createApplicationVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new version by cloning an existing one.
-     * Create a new Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param [versionCreateRequest]
-     */
-    public createApplicationVersion(applicationId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.createApplicationVersionWithHttpInfo(applicationId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific version of an Application.
-     * Delete an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteApplicationVersionWithHttpInfo(applicationId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteApplicationVersion(applicationId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteApplicationVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific version of an Application.
-     * Delete an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteApplicationVersion(applicationId: number, versionId: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.deleteApplicationVersionWithHttpInfo(applicationId, versionId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * List all versions of a specific Application.
-     * List Application versions
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listApplicationVersionsWithHttpInfo(applicationId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listApplicationVersions(applicationId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listApplicationVersionsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all versions of a specific Application.
-     * List Application versions
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listApplicationVersions(applicationId: number, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.listApplicationVersionsWithHttpInfo(applicationId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Partially update a draft version of an Application.
-     * Partially update an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateApplicationVersionWithHttpInfo(applicationId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateApplicationVersion(applicationId, versionId, patchedVersionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateApplicationVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Partially update a draft version of an Application.
-     * Partially update an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateApplicationVersion(applicationId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.partialUpdateApplicationVersionWithHttpInfo(applicationId, versionId, patchedVersionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific version of an Application.
-     * Retrieve an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveApplicationVersionWithHttpInfo(applicationId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveApplicationVersion(applicationId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveApplicationVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific version of an Application.
-     * Retrieve an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveApplicationVersion(applicationId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.retrieveApplicationVersionWithHttpInfo(applicationId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Update a draft version of an Application.
-     * Update an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateApplicationVersionWithHttpInfo(applicationId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateApplicationVersion(applicationId, versionId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateApplicationVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update a draft version of an Application.
-     * Update an Application version
-     * @param applicationId The ID (global_id) of the Application resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateApplicationVersion(applicationId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.updateApplicationVersionWithHttpInfo(applicationId, versionId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-}
 
 import { ApplicationsApiRequestFactory, ApplicationsApiResponseProcessor} from "../apis/ApplicationsApi";
 export class ObservableApplicationsApi {
@@ -3016,7 +546,7 @@ export class ObservableApplicationsApi {
      * Delete an Application
      * @param applicationId A unique integer value identifying the application.
      */
-    public deleteApplicationWithHttpInfo(applicationId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteApplicationWithHttpInfo(applicationId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteApplication(applicationId, _config);
@@ -3041,8 +571,8 @@ export class ObservableApplicationsApi {
      * Delete an Application
      * @param applicationId A unique integer value identifying the application.
      */
-    public deleteApplication(applicationId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteApplicationWithHttpInfo(applicationId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteApplication(applicationId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteApplicationWithHttpInfo(applicationId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -3262,44 +792,6 @@ export class ObservableApplicationsCacheSettingsApi {
     }
 
     /**
-     * Create a new Cache Setting in your account.
-     * Create an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param cacheSettingRequest
-     */
-    public createCacheSetting2WithHttpInfo(applicationId: number, versionId: string, cacheSettingRequest: CacheSettingRequest, _options?: ConfigurationOptions): Observable<HttpInfo<CacheSettingResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createCacheSetting2(applicationId, versionId, cacheSettingRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createCacheSetting2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Cache Setting in your account.
-     * Create an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param cacheSettingRequest
-     */
-    public createCacheSetting2(applicationId: number, versionId: string, cacheSettingRequest: CacheSettingRequest, _options?: ConfigurationOptions): Observable<CacheSettingResponse> {
-        return this.createCacheSetting2WithHttpInfo(applicationId, versionId, cacheSettingRequest, _options).pipe(map((apiResponse: HttpInfo<CacheSettingResponse>) => apiResponse.data));
-    }
-
-    /**
      * Delete a specific Cache Setting in your account.
      * Delete an Applications Cache Setting
      * @param applicationId A unique integer value identifying the application.
@@ -3333,44 +825,6 @@ export class ObservableApplicationsCacheSettingsApi {
      */
     public deleteCacheSetting(applicationId: number, cacheSettingId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
         return this.deleteCacheSettingWithHttpInfo(applicationId, cacheSettingId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific Cache Setting in your account.
-     * Delete an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param cacheSettingId A unique integer value identifying the cache setting.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteCacheSetting2WithHttpInfo(applicationId: number, cacheSettingId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteCacheSetting2(applicationId, cacheSettingId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteCacheSetting2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific Cache Setting in your account.
-     * Delete an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param cacheSettingId A unique integer value identifying the cache setting.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteCacheSetting2(applicationId: number, cacheSettingId: number, versionId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteCacheSetting2WithHttpInfo(applicationId, cacheSettingId, versionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
     }
 
     /**
@@ -3422,56 +876,6 @@ export class ObservableApplicationsCacheSettingsApi {
     }
 
     /**
-     * List all Cache Settings owned by your account.
-     * List all Applications Cache Settings
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listCacheSettings2WithHttpInfo(applicationId: number, versionId: string, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedCacheSettingList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listCacheSettings2(applicationId, versionId, fields, id, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listCacheSettings2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Cache Settings owned by your account.
-     * List all Applications Cache Settings
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listCacheSettings2(applicationId: number, versionId: string, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedCacheSettingList> {
-        return this.listCacheSettings2WithHttpInfo(applicationId, versionId, fields, id, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedCacheSettingList>) => apiResponse.data));
-    }
-
-    /**
      * Update one or more fields of an existing Cache Setting without affecting other fields.
      * Partially update an Applications Cache Setting
      * @param applicationId A unique integer value identifying the application.
@@ -3507,46 +911,6 @@ export class ObservableApplicationsCacheSettingsApi {
      */
     public partialUpdateCacheSetting(applicationId: number, cacheSettingId: number, patchedCacheSettingRequest?: PatchedCacheSettingRequest, _options?: ConfigurationOptions): Observable<CacheSettingResponse> {
         return this.partialUpdateCacheSettingWithHttpInfo(applicationId, cacheSettingId, patchedCacheSettingRequest, _options).pipe(map((apiResponse: HttpInfo<CacheSettingResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Cache Setting without affecting other fields.
-     * Partially update an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param cacheSettingId A unique integer value identifying the cache setting.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedCacheSettingRequest]
-     */
-    public partialUpdateCacheSetting2WithHttpInfo(applicationId: number, cacheSettingId: number, versionId: string, patchedCacheSettingRequest?: PatchedCacheSettingRequest, _options?: ConfigurationOptions): Observable<HttpInfo<CacheSettingResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateCacheSetting2(applicationId, cacheSettingId, versionId, patchedCacheSettingRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateCacheSetting2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Cache Setting without affecting other fields.
-     * Partially update an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param cacheSettingId A unique integer value identifying the cache setting.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedCacheSettingRequest]
-     */
-    public partialUpdateCacheSetting2(applicationId: number, cacheSettingId: number, versionId: string, patchedCacheSettingRequest?: PatchedCacheSettingRequest, _options?: ConfigurationOptions): Observable<CacheSettingResponse> {
-        return this.partialUpdateCacheSetting2WithHttpInfo(applicationId, cacheSettingId, versionId, patchedCacheSettingRequest, _options).pipe(map((apiResponse: HttpInfo<CacheSettingResponse>) => apiResponse.data));
     }
 
     /**
@@ -3588,46 +952,6 @@ export class ObservableApplicationsCacheSettingsApi {
     }
 
     /**
-     * Retrieve details of a specific Cache Setting in your account.
-     * Retrieve details of an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param cacheSettingId A unique integer value identifying the cache setting.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveCacheSetting2WithHttpInfo(applicationId: number, cacheSettingId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<CacheSettingResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveCacheSetting2(applicationId, cacheSettingId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveCacheSetting2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Cache Setting in your account.
-     * Retrieve details of an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param cacheSettingId A unique integer value identifying the cache setting.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveCacheSetting2(applicationId: number, cacheSettingId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<CacheSettingResponse> {
-        return this.retrieveCacheSetting2WithHttpInfo(applicationId, cacheSettingId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<CacheSettingResponse>) => apiResponse.data));
-    }
-
-    /**
      * Update an existing Cache Setting. This replaces the entire Cache Setting with the new data provided.
      * Update an Applications Cache Setting
      * @param applicationId A unique integer value identifying the application.
@@ -3663,46 +987,6 @@ export class ObservableApplicationsCacheSettingsApi {
      */
     public updateCacheSetting(applicationId: number, cacheSettingId: number, cacheSettingRequest: CacheSettingRequest, _options?: ConfigurationOptions): Observable<CacheSettingResponse> {
         return this.updateCacheSettingWithHttpInfo(applicationId, cacheSettingId, cacheSettingRequest, _options).pipe(map((apiResponse: HttpInfo<CacheSettingResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Cache Setting. This replaces the entire Cache Setting with the new data provided.
-     * Update an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param cacheSettingId A unique integer value identifying the cache setting.
-     * @param versionId The ULID identifier of the version.
-     * @param cacheSettingRequest
-     */
-    public updateCacheSetting2WithHttpInfo(applicationId: number, cacheSettingId: number, versionId: string, cacheSettingRequest: CacheSettingRequest, _options?: ConfigurationOptions): Observable<HttpInfo<CacheSettingResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateCacheSetting2(applicationId, cacheSettingId, versionId, cacheSettingRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateCacheSetting2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Cache Setting. This replaces the entire Cache Setting with the new data provided.
-     * Update an Applications Cache Setting
-     * @param applicationId A unique integer value identifying the application.
-     * @param cacheSettingId A unique integer value identifying the cache setting.
-     * @param versionId The ULID identifier of the version.
-     * @param cacheSettingRequest
-     */
-    public updateCacheSetting2(applicationId: number, cacheSettingId: number, versionId: string, cacheSettingRequest: CacheSettingRequest, _options?: ConfigurationOptions): Observable<CacheSettingResponse> {
-        return this.updateCacheSetting2WithHttpInfo(applicationId, cacheSettingId, versionId, cacheSettingRequest, _options).pipe(map((apiResponse: HttpInfo<CacheSettingResponse>) => apiResponse.data));
     }
 
 }
@@ -3760,50 +1044,12 @@ export class ObservableApplicationsDeviceGroupsApi {
     }
 
     /**
-     * Create a new Device Group in your account.
-     * Create an Applications Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param deviceGroupRequest
-     */
-    public createDeviceGroup2WithHttpInfo(applicationId: number, versionId: string, deviceGroupRequest: DeviceGroupRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DeviceGroupResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createDeviceGroup2(applicationId, versionId, deviceGroupRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createDeviceGroup2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Device Group in your account.
-     * Create an Applications Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param deviceGroupRequest
-     */
-    public createDeviceGroup2(applicationId: number, versionId: string, deviceGroupRequest: DeviceGroupRequest, _options?: ConfigurationOptions): Observable<DeviceGroupResponse> {
-        return this.createDeviceGroup2WithHttpInfo(applicationId, versionId, deviceGroupRequest, _options).pipe(map((apiResponse: HttpInfo<DeviceGroupResponse>) => apiResponse.data));
-    }
-
-    /**
      * Delete a specific Device Group in your account.
      * Delete an Applications Device Group
      * @param applicationId A unique integer value identifying the application.
      * @param deviceGroupId A unique integer value identifying the device group.
      */
-    public deleteDeviceGroupWithHttpInfo(applicationId: number, deviceGroupId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteDeviceGroupWithHttpInfo(applicationId: number, deviceGroupId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteDeviceGroup(applicationId, deviceGroupId, _config);
@@ -3829,46 +1075,8 @@ export class ObservableApplicationsDeviceGroupsApi {
      * @param applicationId A unique integer value identifying the application.
      * @param deviceGroupId A unique integer value identifying the device group.
      */
-    public deleteDeviceGroup(applicationId: number, deviceGroupId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteDeviceGroupWithHttpInfo(applicationId, deviceGroupId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific Device Group in your account.
-     * Delete an Applications Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param deviceGroupId A unique integer value identifying the device group.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteDeviceGroup2WithHttpInfo(applicationId: number, deviceGroupId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteDeviceGroup2(applicationId, deviceGroupId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteDeviceGroup2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific Device Group in your account.
-     * Delete an Applications Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param deviceGroupId A unique integer value identifying the device group.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteDeviceGroup2(applicationId: number, deviceGroupId: number, versionId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteDeviceGroup2WithHttpInfo(applicationId, deviceGroupId, versionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteDeviceGroup(applicationId: number, deviceGroupId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteDeviceGroupWithHttpInfo(applicationId, deviceGroupId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -3922,58 +1130,6 @@ export class ObservableApplicationsDeviceGroupsApi {
     }
 
     /**
-     * List all Device Groups owned by your account.
-     * List Applications Device Groups
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [userAgent] Filter by user agent (case-insensitive, partial match).
-     */
-    public listDeviceGroups2WithHttpInfo(applicationId: number, versionId: string, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, userAgent?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedDeviceGroupList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listDeviceGroups2(applicationId, versionId, fields, id, name, ordering, page, pageSize, search, userAgent, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listDeviceGroups2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Device Groups owned by your account.
-     * List Applications Device Groups
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [userAgent] Filter by user agent (case-insensitive, partial match).
-     */
-    public listDeviceGroups2(applicationId: number, versionId: string, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, userAgent?: string, _options?: ConfigurationOptions): Observable<PaginatedDeviceGroupList> {
-        return this.listDeviceGroups2WithHttpInfo(applicationId, versionId, fields, id, name, ordering, page, pageSize, search, userAgent, _options).pipe(map((apiResponse: HttpInfo<PaginatedDeviceGroupList>) => apiResponse.data));
-    }
-
-    /**
      * Update one or more fields of an existing Device Group without affecting other fields.
      * Partially update an Applications Device Group
      * @param applicationId A unique integer value identifying the application.
@@ -4009,46 +1165,6 @@ export class ObservableApplicationsDeviceGroupsApi {
      */
     public partialUpdateDeviceGroup(applicationId: number, deviceGroupId: number, patchedDeviceGroupRequest?: PatchedDeviceGroupRequest, _options?: ConfigurationOptions): Observable<DeviceGroupResponse> {
         return this.partialUpdateDeviceGroupWithHttpInfo(applicationId, deviceGroupId, patchedDeviceGroupRequest, _options).pipe(map((apiResponse: HttpInfo<DeviceGroupResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Device Group without affecting other fields.
-     * Partially update an Applications Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param deviceGroupId A unique integer value identifying the device group.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedDeviceGroupRequest]
-     */
-    public partialUpdateDeviceGroup2WithHttpInfo(applicationId: number, deviceGroupId: number, versionId: string, patchedDeviceGroupRequest?: PatchedDeviceGroupRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DeviceGroupResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateDeviceGroup2(applicationId, deviceGroupId, versionId, patchedDeviceGroupRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDeviceGroup2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Device Group without affecting other fields.
-     * Partially update an Applications Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param deviceGroupId A unique integer value identifying the device group.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedDeviceGroupRequest]
-     */
-    public partialUpdateDeviceGroup2(applicationId: number, deviceGroupId: number, versionId: string, patchedDeviceGroupRequest?: PatchedDeviceGroupRequest, _options?: ConfigurationOptions): Observable<DeviceGroupResponse> {
-        return this.partialUpdateDeviceGroup2WithHttpInfo(applicationId, deviceGroupId, versionId, patchedDeviceGroupRequest, _options).pipe(map((apiResponse: HttpInfo<DeviceGroupResponse>) => apiResponse.data));
     }
 
     /**
@@ -4090,46 +1206,6 @@ export class ObservableApplicationsDeviceGroupsApi {
     }
 
     /**
-     * Retrieve details of a specific Device Group in your account.
-     * Retrieve details of a Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param deviceGroupId A unique integer value identifying the device group.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDeviceGroup2WithHttpInfo(applicationId: number, deviceGroupId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeviceGroupResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveDeviceGroup2(applicationId, deviceGroupId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDeviceGroup2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Device Group in your account.
-     * Retrieve details of a Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param deviceGroupId A unique integer value identifying the device group.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDeviceGroup2(applicationId: number, deviceGroupId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<DeviceGroupResponse> {
-        return this.retrieveDeviceGroup2WithHttpInfo(applicationId, deviceGroupId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<DeviceGroupResponse>) => apiResponse.data));
-    }
-
-    /**
      * Update an existing Device Group. This replaces the entire Device Group with the new data provided.
      * Update an Applications Device Group
      * @param applicationId A unique integer value identifying the application.
@@ -4165,46 +1241,6 @@ export class ObservableApplicationsDeviceGroupsApi {
      */
     public updateDeviceGroup(applicationId: number, deviceGroupId: number, deviceGroupRequest: DeviceGroupRequest, _options?: ConfigurationOptions): Observable<DeviceGroupResponse> {
         return this.updateDeviceGroupWithHttpInfo(applicationId, deviceGroupId, deviceGroupRequest, _options).pipe(map((apiResponse: HttpInfo<DeviceGroupResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Device Group. This replaces the entire Device Group with the new data provided.
-     * Update an Applications Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param deviceGroupId A unique integer value identifying the device group.
-     * @param versionId The ULID identifier of the version.
-     * @param deviceGroupRequest
-     */
-    public updateDeviceGroup2WithHttpInfo(applicationId: number, deviceGroupId: number, versionId: string, deviceGroupRequest: DeviceGroupRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DeviceGroupResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateDeviceGroup2(applicationId, deviceGroupId, versionId, deviceGroupRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDeviceGroup2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Device Group. This replaces the entire Device Group with the new data provided.
-     * Update an Applications Device Group
-     * @param applicationId A unique integer value identifying the application.
-     * @param deviceGroupId A unique integer value identifying the device group.
-     * @param versionId The ULID identifier of the version.
-     * @param deviceGroupRequest
-     */
-    public updateDeviceGroup2(applicationId: number, deviceGroupId: number, versionId: string, deviceGroupRequest: DeviceGroupRequest, _options?: ConfigurationOptions): Observable<DeviceGroupResponse> {
-        return this.updateDeviceGroup2WithHttpInfo(applicationId, deviceGroupId, versionId, deviceGroupRequest, _options).pipe(map((apiResponse: HttpInfo<DeviceGroupResponse>) => apiResponse.data));
     }
 
 }
@@ -4262,50 +1298,12 @@ export class ObservableApplicationsFunctionApi {
     }
 
     /**
-     * Create a new Function Instance for a specific Application in your account.
-     * Create an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param functionInstanceRequest
-     */
-    public createApplicationFunctionInstance2WithHttpInfo(applicationId: number, versionId: string, functionInstanceRequest: FunctionInstanceRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FunctionInstanceResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createApplicationFunctionInstance2(applicationId, versionId, functionInstanceRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createApplicationFunctionInstance2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Function Instance for a specific Application in your account.
-     * Create an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param functionInstanceRequest
-     */
-    public createApplicationFunctionInstance2(applicationId: number, versionId: string, functionInstanceRequest: FunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FunctionInstanceResponse> {
-        return this.createApplicationFunctionInstance2WithHttpInfo(applicationId, versionId, functionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FunctionInstanceResponse>) => apiResponse.data));
-    }
-
-    /**
      * Delete a specific Application Function Instance in your account.
      * Delete an Application Function Instance
      * @param applicationId A unique integer value identifying the application.
      * @param functionId A unique integer value identifying the function instance.
      */
-    public deleteApplicationFunctionInstanceWithHttpInfo(applicationId: number, functionId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteApplicationFunctionInstanceWithHttpInfo(applicationId: number, functionId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteApplicationFunctionInstance(applicationId, functionId, _config);
@@ -4331,46 +1329,8 @@ export class ObservableApplicationsFunctionApi {
      * @param applicationId A unique integer value identifying the application.
      * @param functionId A unique integer value identifying the function instance.
      */
-    public deleteApplicationFunctionInstance(applicationId: number, functionId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteApplicationFunctionInstanceWithHttpInfo(applicationId, functionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific Application Function Instance in your account.
-     * Delete an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteApplicationFunctionInstance2WithHttpInfo(applicationId: number, functionId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteApplicationFunctionInstance2(applicationId, functionId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteApplicationFunctionInstance2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific Application Function Instance in your account.
-     * Delete an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteApplicationFunctionInstance2(applicationId: number, functionId: number, versionId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteApplicationFunctionInstance2WithHttpInfo(applicationId, functionId, versionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteApplicationFunctionInstance(applicationId: number, functionId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteApplicationFunctionInstanceWithHttpInfo(applicationId, functionId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -4428,62 +1388,6 @@ export class ObservableApplicationsFunctionApi {
     }
 
     /**
-     * List all Function Instances for a specific Application owned by your account.
-     * List Function Instances
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listApplicationFunctionInstances2WithHttpInfo(applicationId: number, versionId: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedFunctionInstanceList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listApplicationFunctionInstances2(applicationId, versionId, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listApplicationFunctionInstances2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Function Instances for a specific Application owned by your account.
-     * List Function Instances
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listApplicationFunctionInstances2(applicationId: number, versionId: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedFunctionInstanceList> {
-        return this.listApplicationFunctionInstances2WithHttpInfo(applicationId, versionId, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedFunctionInstanceList>) => apiResponse.data));
-    }
-
-    /**
      * Update one or more fields of an existing Application Function Instance without affecting other fields.
      * Partially update an Application Function Instance
      * @param applicationId A unique integer value identifying the application.
@@ -4519,46 +1423,6 @@ export class ObservableApplicationsFunctionApi {
      */
     public partialUpdateApplicationFunctionInstance(applicationId: number, functionId: number, patchedFunctionInstanceRequest?: PatchedFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FunctionInstanceResponse> {
         return this.partialUpdateApplicationFunctionInstanceWithHttpInfo(applicationId, functionId, patchedFunctionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FunctionInstanceResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Application Function Instance without affecting other fields.
-     * Partially update an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedFunctionInstanceRequest]
-     */
-    public partialUpdateApplicationFunctionInstance2WithHttpInfo(applicationId: number, functionId: number, versionId: string, patchedFunctionInstanceRequest?: PatchedFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FunctionInstanceResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateApplicationFunctionInstance2(applicationId, functionId, versionId, patchedFunctionInstanceRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateApplicationFunctionInstance2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Application Function Instance without affecting other fields.
-     * Partially update an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedFunctionInstanceRequest]
-     */
-    public partialUpdateApplicationFunctionInstance2(applicationId: number, functionId: number, versionId: string, patchedFunctionInstanceRequest?: PatchedFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FunctionInstanceResponse> {
-        return this.partialUpdateApplicationFunctionInstance2WithHttpInfo(applicationId, functionId, versionId, patchedFunctionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FunctionInstanceResponse>) => apiResponse.data));
     }
 
     /**
@@ -4600,46 +1464,6 @@ export class ObservableApplicationsFunctionApi {
     }
 
     /**
-     * Retrieve details of a specific Application Function Instance in your account.
-     * Retrieve details of an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveApplicationFunctionInstance2WithHttpInfo(applicationId: number, functionId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<FunctionInstanceResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveApplicationFunctionInstance2(applicationId, functionId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveApplicationFunctionInstance2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Application Function Instance in your account.
-     * Retrieve details of an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveApplicationFunctionInstance2(applicationId: number, functionId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<FunctionInstanceResponse> {
-        return this.retrieveApplicationFunctionInstance2WithHttpInfo(applicationId, functionId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<FunctionInstanceResponse>) => apiResponse.data));
-    }
-
-    /**
      * Update an existing Application Function Instance. This replaces the entire Function Instance with the new data provided.
      * Update an Application Function Instance
      * @param applicationId A unique integer value identifying the application.
@@ -4675,46 +1499,6 @@ export class ObservableApplicationsFunctionApi {
      */
     public updateApplicationFunctionInstance(applicationId: number, functionId: number, functionInstanceRequest: FunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FunctionInstanceResponse> {
         return this.updateApplicationFunctionInstanceWithHttpInfo(applicationId, functionId, functionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FunctionInstanceResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Application Function Instance. This replaces the entire Function Instance with the new data provided.
-     * Update an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param functionInstanceRequest
-     */
-    public updateApplicationFunctionInstance2WithHttpInfo(applicationId: number, functionId: number, versionId: string, functionInstanceRequest: FunctionInstanceRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FunctionInstanceResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateApplicationFunctionInstance2(applicationId, functionId, versionId, functionInstanceRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateApplicationFunctionInstance2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Application Function Instance. This replaces the entire Function Instance with the new data provided.
-     * Update an Application Function Instance
-     * @param applicationId A unique integer value identifying the application.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param functionInstanceRequest
-     */
-    public updateApplicationFunctionInstance2(applicationId: number, functionId: number, versionId: string, functionInstanceRequest: FunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FunctionInstanceResponse> {
-        return this.updateApplicationFunctionInstance2WithHttpInfo(applicationId, functionId, versionId, functionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FunctionInstanceResponse>) => apiResponse.data));
     }
 
 }
@@ -4772,50 +1556,12 @@ export class ObservableApplicationsRequestRulesApi {
     }
 
     /**
-     * Create a new Rule for a specific Application in your account.
-     * Create an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param requestPhaseRuleRequest
-     */
-    public createApplicationRequestRule2WithHttpInfo(applicationId: number, versionId: string, requestPhaseRuleRequest: RequestPhaseRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RequestPhaseRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createApplicationRequestRule2(applicationId, versionId, requestPhaseRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createApplicationRequestRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Rule for a specific Application in your account.
-     * Create an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param requestPhaseRuleRequest
-     */
-    public createApplicationRequestRule2(applicationId: number, versionId: string, requestPhaseRuleRequest: RequestPhaseRuleRequest, _options?: ConfigurationOptions): Observable<RequestPhaseRuleResponse> {
-        return this.createApplicationRequestRule2WithHttpInfo(applicationId, versionId, requestPhaseRuleRequest, _options).pipe(map((apiResponse: HttpInfo<RequestPhaseRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Delete a specific Rule in your account.
      * Delete an Application Request Rule
      * @param applicationId A unique integer value identifying the application.
      * @param requestRuleId A unique integer value identifying the request rule.
      */
-    public deleteApplicationRequestRuleWithHttpInfo(applicationId: number, requestRuleId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteApplicationRequestRuleWithHttpInfo(applicationId: number, requestRuleId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteApplicationRequestRule(applicationId, requestRuleId, _config);
@@ -4841,46 +1587,8 @@ export class ObservableApplicationsRequestRulesApi {
      * @param applicationId A unique integer value identifying the application.
      * @param requestRuleId A unique integer value identifying the request rule.
      */
-    public deleteApplicationRequestRule(applicationId: number, requestRuleId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteApplicationRequestRuleWithHttpInfo(applicationId, requestRuleId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific Rule in your account.
-     * Delete an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteApplicationRequestRule2WithHttpInfo(applicationId: number, requestRuleId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteApplicationRequestRule2(applicationId, requestRuleId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteApplicationRequestRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific Rule in your account.
-     * Delete an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteApplicationRequestRule2(applicationId: number, requestRuleId: number, versionId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteApplicationRequestRule2WithHttpInfo(applicationId, requestRuleId, versionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteApplicationRequestRule(applicationId: number, requestRuleId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteApplicationRequestRuleWithHttpInfo(applicationId, requestRuleId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -4944,68 +1652,6 @@ export class ObservableApplicationsRequestRulesApi {
     }
 
     /**
-     * List all Rules for a specific Application owned by your account.
-     * List Application Request Rules
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [description] Filter by description (case-insensitive, partial match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [orderGte] Filter by order (greater than or equal).
-     * @param [orderLte] Filter by order (less than or equal).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listApplicationRequestRules2WithHttpInfo(applicationId: number, versionId: string, description?: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, orderGte?: number, orderLte?: number, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedRequestPhaseRuleList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listApplicationRequestRules2(applicationId, versionId, description, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, orderGte, orderLte, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listApplicationRequestRules2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Rules for a specific Application owned by your account.
-     * List Application Request Rules
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [description] Filter by description (case-insensitive, partial match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [orderGte] Filter by order (greater than or equal).
-     * @param [orderLte] Filter by order (less than or equal).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listApplicationRequestRules2(applicationId: number, versionId: string, description?: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, orderGte?: number, orderLte?: number, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedRequestPhaseRuleList> {
-        return this.listApplicationRequestRules2WithHttpInfo(applicationId, versionId, description, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, orderGte, orderLte, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedRequestPhaseRuleList>) => apiResponse.data));
-    }
-
-    /**
      * Update one or more fields of an existing Application Rule  without affecting other fields.
      * Partially update an Application Request Rule
      * @param applicationId A unique integer value identifying the application.
@@ -5041,46 +1687,6 @@ export class ObservableApplicationsRequestRulesApi {
      */
     public partialUpdateApplicationRequestRule(applicationId: number, requestRuleId: number, patchedRequestPhaseRule?: PatchedRequestPhaseRule, _options?: ConfigurationOptions): Observable<RequestPhaseRuleResponse> {
         return this.partialUpdateApplicationRequestRuleWithHttpInfo(applicationId, requestRuleId, patchedRequestPhaseRule, _options).pipe(map((apiResponse: HttpInfo<RequestPhaseRuleResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Application Rule  without affecting other fields.
-     * Partially update an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedRequestPhaseRule]
-     */
-    public partialUpdateApplicationRequestRule2WithHttpInfo(applicationId: number, requestRuleId: number, versionId: string, patchedRequestPhaseRule?: PatchedRequestPhaseRule, _options?: ConfigurationOptions): Observable<HttpInfo<RequestPhaseRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateApplicationRequestRule2(applicationId, requestRuleId, versionId, patchedRequestPhaseRule, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateApplicationRequestRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Application Rule  without affecting other fields.
-     * Partially update an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedRequestPhaseRule]
-     */
-    public partialUpdateApplicationRequestRule2(applicationId: number, requestRuleId: number, versionId: string, patchedRequestPhaseRule?: PatchedRequestPhaseRule, _options?: ConfigurationOptions): Observable<RequestPhaseRuleResponse> {
-        return this.partialUpdateApplicationRequestRule2WithHttpInfo(applicationId, requestRuleId, versionId, patchedRequestPhaseRule, _options).pipe(map((apiResponse: HttpInfo<RequestPhaseRuleResponse>) => apiResponse.data));
     }
 
     /**
@@ -5122,46 +1728,6 @@ export class ObservableApplicationsRequestRulesApi {
     }
 
     /**
-     * Retrieve details of a specific Rule in your account.
-     * Retrieve details of an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveApplicationRequestRule2WithHttpInfo(applicationId: number, requestRuleId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponsePhaseRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveApplicationRequestRule2(applicationId, requestRuleId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveApplicationRequestRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Rule in your account.
-     * Retrieve details of an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveApplicationRequestRule2(applicationId: number, requestRuleId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<ResponsePhaseRuleResponse> {
-        return this.retrieveApplicationRequestRule2WithHttpInfo(applicationId, requestRuleId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponsePhaseRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Update an existing Rule. This replaces the entire Rule with the new data provided.
      * Update an Application Request Rule
      * @param applicationId A unique integer value identifying the application.
@@ -5200,46 +1766,6 @@ export class ObservableApplicationsRequestRulesApi {
     }
 
     /**
-     * Update an existing Rule. This replaces the entire Rule with the new data provided.
-     * Update an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param requestPhaseRuleRequest
-     */
-    public updateApplicationRequestRule2WithHttpInfo(applicationId: number, requestRuleId: number, versionId: string, requestPhaseRuleRequest: RequestPhaseRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RequestPhaseRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateApplicationRequestRule2(applicationId, requestRuleId, versionId, requestPhaseRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateApplicationRequestRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Rule. This replaces the entire Rule with the new data provided.
-     * Update an Application Request Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param requestPhaseRuleRequest
-     */
-    public updateApplicationRequestRule2(applicationId: number, requestRuleId: number, versionId: string, requestPhaseRuleRequest: RequestPhaseRuleRequest, _options?: ConfigurationOptions): Observable<RequestPhaseRuleResponse> {
-        return this.updateApplicationRequestRule2WithHttpInfo(applicationId, requestRuleId, versionId, requestPhaseRuleRequest, _options).pipe(map((apiResponse: HttpInfo<RequestPhaseRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Reorder all Rules for a specific Application owned by your account.
      * Ordering Application Request Rules
      * @param applicationId A unique integer value identifying the application.
@@ -5275,46 +1801,6 @@ export class ObservableApplicationsRequestRulesApi {
      */
     public updateApplicationRequestRulesOrder(applicationId: number, applicationRequestPhaseRuleEngineOrder: ApplicationRequestPhaseRuleEngineOrder, search?: string, _options?: ConfigurationOptions): Observable<PaginatedRequestPhaseRuleList> {
         return this.updateApplicationRequestRulesOrderWithHttpInfo(applicationId, applicationRequestPhaseRuleEngineOrder, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedRequestPhaseRuleList>) => apiResponse.data));
-    }
-
-    /**
-     * Reorder all Rules for a specific Application owned by your account.
-     * Ordering Application Request Rules
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param applicationRequestPhaseRuleEngineOrder
-     * @param [search] A search term.
-     */
-    public updateApplicationRequestRulesOrder2WithHttpInfo(applicationId: number, versionId: string, applicationRequestPhaseRuleEngineOrder: ApplicationRequestPhaseRuleEngineOrder, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedRequestPhaseRuleList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateApplicationRequestRulesOrder2(applicationId, versionId, applicationRequestPhaseRuleEngineOrder, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateApplicationRequestRulesOrder2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Reorder all Rules for a specific Application owned by your account.
-     * Ordering Application Request Rules
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param applicationRequestPhaseRuleEngineOrder
-     * @param [search] A search term.
-     */
-    public updateApplicationRequestRulesOrder2(applicationId: number, versionId: string, applicationRequestPhaseRuleEngineOrder: ApplicationRequestPhaseRuleEngineOrder, search?: string, _options?: ConfigurationOptions): Observable<PaginatedRequestPhaseRuleList> {
-        return this.updateApplicationRequestRulesOrder2WithHttpInfo(applicationId, versionId, applicationRequestPhaseRuleEngineOrder, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedRequestPhaseRuleList>) => apiResponse.data));
     }
 
 }
@@ -5372,50 +1858,12 @@ export class ObservableApplicationsResponseRulesApi {
     }
 
     /**
-     * Create a new Rule for a specific Application in your account.
-     * Create an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param responsePhaseRuleRequest
-     */
-    public createApplicationResponseRule2WithHttpInfo(applicationId: number, versionId: string, responsePhaseRuleRequest: ResponsePhaseRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponsePhaseRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createApplicationResponseRule2(applicationId, versionId, responsePhaseRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createApplicationResponseRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Rule for a specific Application in your account.
-     * Create an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param responsePhaseRuleRequest
-     */
-    public createApplicationResponseRule2(applicationId: number, versionId: string, responsePhaseRuleRequest: ResponsePhaseRuleRequest, _options?: ConfigurationOptions): Observable<ResponsePhaseRuleResponse> {
-        return this.createApplicationResponseRule2WithHttpInfo(applicationId, versionId, responsePhaseRuleRequest, _options).pipe(map((apiResponse: HttpInfo<ResponsePhaseRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Delete a specific Rule in your account.
      * Delete an Application Response Rule
      * @param applicationId A unique integer value identifying the application.
      * @param responseRuleId A unique integer value identifying the response rule.
      */
-    public deleteApplicationResponseRuleWithHttpInfo(applicationId: number, responseRuleId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteApplicationResponseRuleWithHttpInfo(applicationId: number, responseRuleId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteApplicationResponseRule(applicationId, responseRuleId, _config);
@@ -5441,46 +1889,8 @@ export class ObservableApplicationsResponseRulesApi {
      * @param applicationId A unique integer value identifying the application.
      * @param responseRuleId A unique integer value identifying the response rule.
      */
-    public deleteApplicationResponseRule(applicationId: number, responseRuleId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteApplicationResponseRuleWithHttpInfo(applicationId, responseRuleId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific Rule in your account.
-     * Delete an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param responseRuleId A unique integer value identifying the response rule.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteApplicationResponseRule2WithHttpInfo(applicationId: number, responseRuleId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteApplicationResponseRule2(applicationId, responseRuleId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteApplicationResponseRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific Rule in your account.
-     * Delete an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param responseRuleId A unique integer value identifying the response rule.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteApplicationResponseRule2(applicationId: number, responseRuleId: number, versionId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteApplicationResponseRule2WithHttpInfo(applicationId, responseRuleId, versionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteApplicationResponseRule(applicationId: number, responseRuleId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteApplicationResponseRuleWithHttpInfo(applicationId, responseRuleId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -5544,68 +1954,6 @@ export class ObservableApplicationsResponseRulesApi {
     }
 
     /**
-     * List all Rules for a specific Application owned by your account.
-     * List Application Response Rules
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [description] Filter by description (case-insensitive, partial match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [orderGte] Filter by order (greater than or equal).
-     * @param [orderLte] Filter by order (less than or equal).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listApplicationResponseRules2WithHttpInfo(applicationId: number, versionId: string, description?: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, orderGte?: number, orderLte?: number, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedResponsePhaseRuleList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listApplicationResponseRules2(applicationId, versionId, description, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, orderGte, orderLte, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listApplicationResponseRules2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Rules for a specific Application owned by your account.
-     * List Application Response Rules
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param [description] Filter by description (case-insensitive, partial match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [orderGte] Filter by order (greater than or equal).
-     * @param [orderLte] Filter by order (less than or equal).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listApplicationResponseRules2(applicationId: number, versionId: string, description?: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, orderGte?: number, orderLte?: number, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedResponsePhaseRuleList> {
-        return this.listApplicationResponseRules2WithHttpInfo(applicationId, versionId, description, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, orderGte, orderLte, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedResponsePhaseRuleList>) => apiResponse.data));
-    }
-
-    /**
      * Update one or more fields of an existing Application Rule  without affecting other fields.
      * Partially update an Application Response Rule
      * @param applicationId A unique integer value identifying the application.
@@ -5641,46 +1989,6 @@ export class ObservableApplicationsResponseRulesApi {
      */
     public partialUpdateApplicationResponseRule(applicationId: number, responseRuleId: number, patchedResponsePhaseRuleRequest?: PatchedResponsePhaseRuleRequest, _options?: ConfigurationOptions): Observable<ResponsePhaseRuleResponse> {
         return this.partialUpdateApplicationResponseRuleWithHttpInfo(applicationId, responseRuleId, patchedResponsePhaseRuleRequest, _options).pipe(map((apiResponse: HttpInfo<ResponsePhaseRuleResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Application Rule  without affecting other fields.
-     * Partially update an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param responseRuleId A unique integer value identifying the response rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedResponsePhaseRuleRequest]
-     */
-    public partialUpdateApplicationResponseRule2WithHttpInfo(applicationId: number, responseRuleId: number, versionId: string, patchedResponsePhaseRuleRequest?: PatchedResponsePhaseRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponsePhaseRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateApplicationResponseRule2(applicationId, responseRuleId, versionId, patchedResponsePhaseRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateApplicationResponseRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Application Rule  without affecting other fields.
-     * Partially update an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param responseRuleId A unique integer value identifying the response rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedResponsePhaseRuleRequest]
-     */
-    public partialUpdateApplicationResponseRule2(applicationId: number, responseRuleId: number, versionId: string, patchedResponsePhaseRuleRequest?: PatchedResponsePhaseRuleRequest, _options?: ConfigurationOptions): Observable<ResponsePhaseRuleResponse> {
-        return this.partialUpdateApplicationResponseRule2WithHttpInfo(applicationId, responseRuleId, versionId, patchedResponsePhaseRuleRequest, _options).pipe(map((apiResponse: HttpInfo<ResponsePhaseRuleResponse>) => apiResponse.data));
     }
 
     /**
@@ -5722,46 +2030,6 @@ export class ObservableApplicationsResponseRulesApi {
     }
 
     /**
-     * Retrieve details of a specific Rule in your account.
-     * Retrieve details of an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param responseRuleId A unique integer value identifying the response rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveApplicationResponseRule2WithHttpInfo(applicationId: number, responseRuleId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponsePhaseRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveApplicationResponseRule2(applicationId, responseRuleId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveApplicationResponseRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Rule in your account.
-     * Retrieve details of an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param responseRuleId A unique integer value identifying the response rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveApplicationResponseRule2(applicationId: number, responseRuleId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<ResponsePhaseRuleResponse> {
-        return this.retrieveApplicationResponseRule2WithHttpInfo(applicationId, responseRuleId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponsePhaseRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Update an existing Rule. This replaces the entire Rule with the new data provided.
      * Update an Application Response Rule
      * @param applicationId A unique integer value identifying the application.
@@ -5800,46 +2068,6 @@ export class ObservableApplicationsResponseRulesApi {
     }
 
     /**
-     * Update an existing Rule. This replaces the entire Rule with the new data provided.
-     * Update an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param responseRuleId A unique integer value identifying the response rule.
-     * @param versionId The ULID identifier of the version.
-     * @param responsePhaseRuleRequest
-     */
-    public updateApplicationResponseRule2WithHttpInfo(applicationId: number, responseRuleId: number, versionId: string, responsePhaseRuleRequest: ResponsePhaseRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponsePhaseRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateApplicationResponseRule2(applicationId, responseRuleId, versionId, responsePhaseRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateApplicationResponseRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Rule. This replaces the entire Rule with the new data provided.
-     * Update an Application Response Rule
-     * @param applicationId A unique integer value identifying the application.
-     * @param responseRuleId A unique integer value identifying the response rule.
-     * @param versionId The ULID identifier of the version.
-     * @param responsePhaseRuleRequest
-     */
-    public updateApplicationResponseRule2(applicationId: number, responseRuleId: number, versionId: string, responsePhaseRuleRequest: ResponsePhaseRuleRequest, _options?: ConfigurationOptions): Observable<ResponsePhaseRuleResponse> {
-        return this.updateApplicationResponseRule2WithHttpInfo(applicationId, responseRuleId, versionId, responsePhaseRuleRequest, _options).pipe(map((apiResponse: HttpInfo<ResponsePhaseRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Reorder all Rules for a specific Application owned by your account.
      * Ordering Application Response Rules
      * @param applicationId A unique integer value identifying the application.
@@ -5875,46 +2103,6 @@ export class ObservableApplicationsResponseRulesApi {
      */
     public updateApplicationResponseRulesOrder(applicationId: number, applicationResponsePhaseRuleEngineOrderRequest: ApplicationResponsePhaseRuleEngineOrderRequest, search?: string, _options?: ConfigurationOptions): Observable<PaginatedResponsePhaseRuleList> {
         return this.updateApplicationResponseRulesOrderWithHttpInfo(applicationId, applicationResponsePhaseRuleEngineOrderRequest, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedResponsePhaseRuleList>) => apiResponse.data));
-    }
-
-    /**
-     * Reorder all Rules for a specific Application owned by your account.
-     * Ordering Application Response Rules
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param applicationResponsePhaseRuleEngineOrderRequest
-     * @param [search] A search term.
-     */
-    public updateApplicationResponseRulesOrder2WithHttpInfo(applicationId: number, versionId: string, applicationResponsePhaseRuleEngineOrderRequest: ApplicationResponsePhaseRuleEngineOrderRequest, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedResponsePhaseRuleList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateApplicationResponseRulesOrder2(applicationId, versionId, applicationResponsePhaseRuleEngineOrderRequest, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateApplicationResponseRulesOrder2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Reorder all Rules for a specific Application owned by your account.
-     * Ordering Application Response Rules
-     * @param applicationId A unique integer value identifying the application.
-     * @param versionId The ULID identifier of the version.
-     * @param applicationResponsePhaseRuleEngineOrderRequest
-     * @param [search] A search term.
-     */
-    public updateApplicationResponseRulesOrder2(applicationId: number, versionId: string, applicationResponsePhaseRuleEngineOrderRequest: ApplicationResponsePhaseRuleEngineOrderRequest, search?: string, _options?: ConfigurationOptions): Observable<PaginatedResponsePhaseRuleList> {
-        return this.updateApplicationResponseRulesOrder2WithHttpInfo(applicationId, versionId, applicationResponsePhaseRuleEngineOrderRequest, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedResponsePhaseRuleList>) => apiResponse.data));
     }
 
 }
@@ -6281,690 +2469,6 @@ export class ObservableAuthRevokeApi {
 
 }
 
-import { BillingInvoicesApiRequestFactory, BillingInvoicesApiResponseProcessor} from "../apis/BillingInvoicesApi";
-export class ObservableBillingInvoicesApi {
-    private requestFactory: BillingInvoicesApiRequestFactory;
-    private responseProcessor: BillingInvoicesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: BillingInvoicesApiRequestFactory,
-        responseProcessor?: BillingInvoicesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new BillingInvoicesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new BillingInvoicesApiResponseProcessor();
-    }
-
-    /**
-     * Retrieve invoice data for a specific period.
-     * Retrieve details of an invoice
-     * @param period Invoice period in MM-YYYY format (e.g., 01-2024 for January 2024)
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveInvoiceWithHttpInfo(period: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveInvoice(period, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveInvoiceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve invoice data for a specific period.
-     * Retrieve details of an invoice
-     * @param period Invoice period in MM-YYYY format (e.g., 01-2024 for January 2024)
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveInvoice(period: string, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.retrieveInvoiceWithHttpInfo(period, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-}
-
-import { BillingPaymentsApiRequestFactory, BillingPaymentsApiResponseProcessor} from "../apis/BillingPaymentsApi";
-export class ObservableBillingPaymentsApi {
-    private requestFactory: BillingPaymentsApiRequestFactory;
-    private responseProcessor: BillingPaymentsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: BillingPaymentsApiRequestFactory,
-        responseProcessor?: BillingPaymentsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new BillingPaymentsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new BillingPaymentsApiResponseProcessor();
-    }
-
-    /**
-     * Add credit into the default credit card in US Dollars.
-     * Add credits using the default credit card
-     * @param creditRequest
-     */
-    public addCreditsWithHttpInfo(creditRequest: CreditRequest, _options?: ConfigurationOptions): Observable<HttpInfo<CreditResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.addCredits(creditRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.addCreditsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Add credit into the default credit card in US Dollars.
-     * Add credits using the default credit card
-     * @param creditRequest
-     */
-    public addCredits(creditRequest: CreditRequest, _options?: ConfigurationOptions): Observable<CreditResponse> {
-        return this.addCreditsWithHttpInfo(creditRequest, _options).pipe(map((apiResponse: HttpInfo<CreditResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new credit card for your account.
-     * Create a new credit card
-     * @param paymentMethodRequest
-     */
-    public createCreditCardWithHttpInfo(paymentMethodRequest: PaymentMethodRequest, _options?: ConfigurationOptions): Observable<HttpInfo<PaymentMethodResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createCreditCard(paymentMethodRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createCreditCardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new credit card for your account.
-     * Create a new credit card
-     * @param paymentMethodRequest
-     */
-    public createCreditCard(paymentMethodRequest: PaymentMethodRequest, _options?: ConfigurationOptions): Observable<PaymentMethodResponse> {
-        return this.createCreditCardWithHttpInfo(paymentMethodRequest, _options).pipe(map((apiResponse: HttpInfo<PaymentMethodResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Destruction of a specific credit card in your account.
-     * Destroy a credit card
-     * @param id
-     */
-    public destroyCreditCardWithHttpInfo(id: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.destroyCreditCard(id, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.destroyCreditCardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Destruction of a specific credit card in your account.
-     * Destroy a credit card
-     * @param id
-     */
-    public destroyCreditCard(id: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.destroyCreditCardWithHttpInfo(id, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all credit cards owned by your account.
-     * List of the credit cards
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listCreditCardsWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedPaymentMethodResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listCreditCards(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listCreditCardsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all credit cards owned by your account.
-     * List of the credit cards
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listCreditCards(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedPaymentMethodResponseList> {
-        return this.listCreditCardsWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedPaymentMethodResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * List all details of the payment history.
-     * List of the payment history
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listPaymentHistoryWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedPaymentHistoryList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listPaymentHistory(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listPaymentHistoryWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all details of the payment history.
-     * List of the payment history
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listPaymentHistory(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedPaymentHistoryList> {
-        return this.listPaymentHistoryWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedPaymentHistoryList>) => apiResponse.data));
-    }
-
-    /**
-     * Update the field \'is_default\' to enable of an existing credit card. Only the field \'is_default\' is editable for an existing card.
-     * Partially update a credit card
-     * @param id
-     * @param [patchedPartialUpdateRequest]
-     */
-    public partialUpdateCreditCardWithHttpInfo(id: string, patchedPartialUpdateRequest?: PatchedPartialUpdateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<PaymentMethodResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateCreditCard(id, patchedPartialUpdateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateCreditCardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update the field \'is_default\' to enable of an existing credit card. Only the field \'is_default\' is editable for an existing card.
-     * Partially update a credit card
-     * @param id
-     * @param [patchedPartialUpdateRequest]
-     */
-    public partialUpdateCreditCard(id: string, patchedPartialUpdateRequest?: PatchedPartialUpdateRequest, _options?: ConfigurationOptions): Observable<PaymentMethodResponse> {
-        return this.partialUpdateCreditCardWithHttpInfo(id, patchedPartialUpdateRequest, _options).pipe(map((apiResponse: HttpInfo<PaymentMethodResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific credit card in your account.
-     * Retrieve details from a credit card
-     * @param id
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveCreditCardWithHttpInfo(id: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaymentMethodResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveCreditCard(id, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveCreditCardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific credit card in your account.
-     * Retrieve details from a credit card
-     * @param id
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveCreditCard(id: string, fields?: string, _options?: ConfigurationOptions): Observable<PaymentMethodResponse> {
-        return this.retrieveCreditCardWithHttpInfo(id, fields, _options).pipe(map((apiResponse: HttpInfo<PaymentMethodResponse>) => apiResponse.data));
-    }
-
-}
-
-import { ConnectorVersionsApiRequestFactory, ConnectorVersionsApiResponseProcessor} from "../apis/ConnectorVersionsApi";
-export class ObservableConnectorVersionsApi {
-    private requestFactory: ConnectorVersionsApiRequestFactory;
-    private responseProcessor: ConnectorVersionsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: ConnectorVersionsApiRequestFactory,
-        responseProcessor?: ConnectorVersionsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new ConnectorVersionsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new ConnectorVersionsApiResponseProcessor();
-    }
-
-    /**
-     * Archive a ready version (soft-delete).
-     * Archive a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveConnectorVersionWithHttpInfo(connectorId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.archiveConnectorVersion(connectorId, versionId, versionArchiveRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.archiveConnectorVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Archive a ready version (soft-delete).
-     * Archive a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveConnectorVersion(connectorId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.archiveConnectorVersionWithHttpInfo(connectorId, versionId, versionArchiveRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildConnectorVersionWithHttpInfo(connectorId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.buildConnectorVersion(connectorId, versionId, versionBuildRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.buildConnectorVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildConnectorVersion(connectorId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.buildConnectorVersionWithHttpInfo(connectorId, versionId, versionBuildRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a Connector version build
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
-     */
-    public cancelConnectorVersionBuildWithHttpInfo(connectorId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.cancelConnectorVersionBuild(connectorId, versionId, versionCancelRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.cancelConnectorVersionBuildWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a Connector version build
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
-     */
-    public cancelConnectorVersionBuild(connectorId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.cancelConnectorVersionBuildWithHttpInfo(connectorId, versionId, versionCancelRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new version by cloning an existing one.
-     * Create a new Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param [versionCreateRequest]
-     */
-    public createConnectorVersionWithHttpInfo(connectorId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createConnectorVersion(connectorId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createConnectorVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new version by cloning an existing one.
-     * Create a new Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param [versionCreateRequest]
-     */
-    public createConnectorVersion(connectorId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.createConnectorVersionWithHttpInfo(connectorId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific version of a Connector.
-     * Delete a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteConnectorVersionWithHttpInfo(connectorId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteConnectorVersion(connectorId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteConnectorVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific version of a Connector.
-     * Delete a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteConnectorVersion(connectorId: number, versionId: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.deleteConnectorVersionWithHttpInfo(connectorId, versionId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * List all versions of a specific Connector.
-     * List Connector versions
-     * @param connectorId The ID of the Connector resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listConnectorVersionsWithHttpInfo(connectorId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listConnectorVersions(connectorId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listConnectorVersionsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all versions of a specific Connector.
-     * List Connector versions
-     * @param connectorId The ID of the Connector resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listConnectorVersions(connectorId: number, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.listConnectorVersionsWithHttpInfo(connectorId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Partially update a draft version of a Connector.
-     * Partially update a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateConnectorVersionWithHttpInfo(connectorId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateConnectorVersion(connectorId, versionId, patchedVersionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateConnectorVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Partially update a draft version of a Connector.
-     * Partially update a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateConnectorVersion(connectorId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.partialUpdateConnectorVersionWithHttpInfo(connectorId, versionId, patchedVersionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific version of a Connector.
-     * Retrieve a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveConnectorVersionWithHttpInfo(connectorId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveConnectorVersion(connectorId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveConnectorVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific version of a Connector.
-     * Retrieve a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveConnectorVersion(connectorId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.retrieveConnectorVersionWithHttpInfo(connectorId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Update a draft version of a Connector.
-     * Update a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateConnectorVersionWithHttpInfo(connectorId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateConnectorVersion(connectorId, versionId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateConnectorVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update a draft version of a Connector.
-     * Update a Connector version
-     * @param connectorId The ID of the Connector resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateConnectorVersion(connectorId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.updateConnectorVersionWithHttpInfo(connectorId, versionId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-}
-
 import { ConnectorsApiRequestFactory, ConnectorsApiResponseProcessor} from "../apis/ConnectorsApi";
 export class ObservableConnectorsApi {
     private requestFactory: ConnectorsApiRequestFactory;
@@ -7020,7 +2524,7 @@ export class ObservableConnectorsApi {
      * Delete a Connector
      * @param connectorId A unique integer value identifying the connector.
      */
-    public deleteConnectorWithHttpInfo(connectorId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteConnectorWithHttpInfo(connectorId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteConnector(connectorId, _config);
@@ -7045,8 +2549,8 @@ export class ObservableConnectorsApi {
      * Delete a Connector
      * @param connectorId A unique integer value identifying the connector.
      */
-    public deleteConnector(connectorId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteConnectorWithHttpInfo(connectorId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteConnector(connectorId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteConnectorWithHttpInfo(connectorId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -7215,360 +2719,6 @@ export class ObservableConnectorsApi {
 
 }
 
-import { CustomPageVersionsApiRequestFactory, CustomPageVersionsApiResponseProcessor} from "../apis/CustomPageVersionsApi";
-export class ObservableCustomPageVersionsApi {
-    private requestFactory: CustomPageVersionsApiRequestFactory;
-    private responseProcessor: CustomPageVersionsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: CustomPageVersionsApiRequestFactory,
-        responseProcessor?: CustomPageVersionsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new CustomPageVersionsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new CustomPageVersionsApiResponseProcessor();
-    }
-
-    /**
-     * Archive a ready version.
-     * Archive a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveCustomPageVersionWithHttpInfo(customPageId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.archiveCustomPageVersion(customPageId, versionId, versionArchiveRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.archiveCustomPageVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Archive a ready version.
-     * Archive a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveCustomPageVersion(customPageId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.archiveCustomPageVersionWithHttpInfo(customPageId, versionId, versionArchiveRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildCustomPageVersionWithHttpInfo(customPageId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.buildCustomPageVersion(customPageId, versionId, versionBuildRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.buildCustomPageVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildCustomPageVersion(customPageId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.buildCustomPageVersionWithHttpInfo(customPageId, versionId, versionBuildRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a Custom Page version build
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
-     */
-    public cancelCustomPageVersionBuildWithHttpInfo(customPageId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.cancelCustomPageVersionBuild(customPageId, versionId, versionCancelRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.cancelCustomPageVersionBuildWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a Custom Page version build
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
-     */
-    public cancelCustomPageVersionBuild(customPageId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.cancelCustomPageVersionBuildWithHttpInfo(customPageId, versionId, versionCancelRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new version by cloning.
-     * Create a new Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param [versionCreateRequest]
-     */
-    public createCustomPageVersionWithHttpInfo(customPageId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createCustomPageVersion(customPageId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createCustomPageVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new version by cloning.
-     * Create a new Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param [versionCreateRequest]
-     */
-    public createCustomPageVersion(customPageId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.createCustomPageVersionWithHttpInfo(customPageId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteCustomPageVersionWithHttpInfo(customPageId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteCustomPageVersion(customPageId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteCustomPageVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteCustomPageVersion(customPageId: number, versionId: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.deleteCustomPageVersionWithHttpInfo(customPageId, versionId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * List all versions of a specific Custom Page.
-     * List Custom Page versions
-     * @param customPageId The ID of the Custom Page resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listCustomPageVersionsWithHttpInfo(customPageId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listCustomPageVersions(customPageId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listCustomPageVersionsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all versions of a specific Custom Page.
-     * List Custom Page versions
-     * @param customPageId The ID of the Custom Page resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listCustomPageVersions(customPageId: number, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.listCustomPageVersionsWithHttpInfo(customPageId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Partially update a draft version.
-     * Partially update a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateCustomPageVersionWithHttpInfo(customPageId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateCustomPageVersion(customPageId, versionId, patchedVersionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateCustomPageVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Partially update a draft version.
-     * Partially update a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateCustomPageVersion(customPageId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.partialUpdateCustomPageVersionWithHttpInfo(customPageId, versionId, patchedVersionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific version.
-     * Retrieve a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveCustomPageVersionWithHttpInfo(customPageId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveCustomPageVersion(customPageId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveCustomPageVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific version.
-     * Retrieve a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveCustomPageVersion(customPageId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.retrieveCustomPageVersionWithHttpInfo(customPageId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Update a draft version.
-     * Update a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateCustomPageVersionWithHttpInfo(customPageId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateCustomPageVersion(customPageId, versionId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateCustomPageVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update a draft version.
-     * Update a Custom Page version
-     * @param customPageId The ID of the Custom Page resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateCustomPageVersion(customPageId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.updateCustomPageVersionWithHttpInfo(customPageId, versionId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-}
-
 import { CustomPagesApiRequestFactory, CustomPagesApiResponseProcessor} from "../apis/CustomPagesApi";
 export class ObservableCustomPagesApi {
     private requestFactory: CustomPagesApiRequestFactory;
@@ -7624,7 +2774,7 @@ export class ObservableCustomPagesApi {
      * Delete a Custom Page
      * @param customPageId A unique integer value identifying the custom page.
      */
-    public deleteCustomPageWithHttpInfo(customPageId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteCustomPageWithHttpInfo(customPageId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteCustomPage(customPageId, _config);
@@ -7649,8 +2799,8 @@ export class ObservableCustomPagesApi {
      * Delete a Custom Page
      * @param customPageId A unique integer value identifying the custom page.
      */
-    public deleteCustomPage(customPageId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteCustomPageWithHttpInfo(customPageId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteCustomPage(customPageId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteCustomPageWithHttpInfo(customPageId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -7813,622 +2963,6 @@ export class ObservableCustomPagesApi {
      */
     public updateCustomPage(customPageId: number, customPageRequest: CustomPageRequest, _options?: ConfigurationOptions): Observable<CustomPageResponse> {
         return this.updateCustomPageWithHttpInfo(customPageId, customPageRequest, _options).pipe(map((apiResponse: HttpInfo<CustomPageResponse>) => apiResponse.data));
-    }
-
-}
-
-import { DNSDNSSECApiRequestFactory, DNSDNSSECApiResponseProcessor} from "../apis/DNSDNSSECApi";
-export class ObservableDNSDNSSECApi {
-    private requestFactory: DNSDNSSECApiRequestFactory;
-    private responseProcessor: DNSDNSSECApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: DNSDNSSECApiRequestFactory,
-        responseProcessor?: DNSDNSSECApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new DNSDNSSECApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new DNSDNSSECApiResponseProcessor();
-    }
-
-    /**
-     * Update one or more fields of an existing DNSSEC without affecting other fields.
-     * Partially update a DNSSEC
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [patchedDNSSECRequest]
-     */
-    public partialUpdateDnssecWithHttpInfo(zoneId: number, patchedDNSSECRequest?: PatchedDNSSECRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DNSSECResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateDnssec(zoneId, patchedDNSSECRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDnssecWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing DNSSEC without affecting other fields.
-     * Partially update a DNSSEC
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [patchedDNSSECRequest]
-     */
-    public partialUpdateDnssec(zoneId: number, patchedDNSSECRequest?: PatchedDNSSECRequest, _options?: ConfigurationOptions): Observable<DNSSECResponse> {
-        return this.partialUpdateDnssecWithHttpInfo(zoneId, patchedDNSSECRequest, _options).pipe(map((apiResponse: HttpInfo<DNSSECResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific DNSSEC from a DNS Zone in your account.
-     * Retrieve details of a DNSSEC
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDnssecWithHttpInfo(zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<DNSSECResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveDnssec(zoneId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDnssecWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific DNSSEC from a DNS Zone in your account.
-     * Retrieve details of a DNSSEC
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDnssec(zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<DNSSECResponse> {
-        return this.retrieveDnssecWithHttpInfo(zoneId, fields, _options).pipe(map((apiResponse: HttpInfo<DNSSECResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing a DNSSEC. This replaces the entire DNSSEC with the new data provided.
-     * Update a DNSSEC
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param dNSSECRequest
-     */
-    public updateDnssecWithHttpInfo(zoneId: number, dNSSECRequest: DNSSECRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DNSSECResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateDnssec(zoneId, dNSSECRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDnssecWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing a DNSSEC. This replaces the entire DNSSEC with the new data provided.
-     * Update a DNSSEC
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param dNSSECRequest
-     */
-    public updateDnssec(zoneId: number, dNSSECRequest: DNSSECRequest, _options?: ConfigurationOptions): Observable<DNSSECResponse> {
-        return this.updateDnssecWithHttpInfo(zoneId, dNSSECRequest, _options).pipe(map((apiResponse: HttpInfo<DNSSECResponse>) => apiResponse.data));
-    }
-
-}
-
-import { DNSRecordsApiRequestFactory, DNSRecordsApiResponseProcessor} from "../apis/DNSRecordsApi";
-export class ObservableDNSRecordsApi {
-    private requestFactory: DNSRecordsApiRequestFactory;
-    private responseProcessor: DNSRecordsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: DNSRecordsApiRequestFactory,
-        responseProcessor?: DNSRecordsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new DNSRecordsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new DNSRecordsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new DNS Record in a DNS Zone for your account.
-     * Create a DNS Record
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param recordRequest
-     */
-    public createDnsRecordWithHttpInfo(zoneId: number, recordRequest: RecordRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RecordResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createDnsRecord(zoneId, recordRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createDnsRecordWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new DNS Record in a DNS Zone for your account.
-     * Create a DNS Record
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param recordRequest
-     */
-    public createDnsRecord(zoneId: number, recordRequest: RecordRequest, _options?: ConfigurationOptions): Observable<RecordResponse> {
-        return this.createDnsRecordWithHttpInfo(zoneId, recordRequest, _options).pipe(map((apiResponse: HttpInfo<RecordResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific DNS Record from a DNS Zone in your account.
-     * Delete a DNS Record
-     * @param recordId A unique integer value identifying the DNS Record.
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     */
-    public deleteDnsRecordWithHttpInfo(recordId: number, zoneId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteDnsRecord(recordId, zoneId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteDnsRecordWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific DNS Record from a DNS Zone in your account.
-     * Delete a DNS Record
-     * @param recordId A unique integer value identifying the DNS Record.
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     */
-    public deleteDnsRecord(recordId: number, zoneId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteDnsRecordWithHttpInfo(recordId, zoneId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all DNS Records from a DNS Zone owned by your account.
-     * List DNS Records
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listDnsRecordsWithHttpInfo(zoneId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedRecordList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listDnsRecords(zoneId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listDnsRecordsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all DNS Records from a DNS Zone owned by your account.
-     * List DNS Records
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listDnsRecords(zoneId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedRecordList> {
-        return this.listDnsRecordsWithHttpInfo(zoneId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedRecordList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing DNS Record without affecting other fields.
-     * Partially update a DNS Record
-     * @param recordId A unique integer value identifying the DNS Record.
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [patchedRecordRequest]
-     */
-    public partialUpdateDnsRecordWithHttpInfo(recordId: number, zoneId: number, patchedRecordRequest?: PatchedRecordRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RecordResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateDnsRecord(recordId, zoneId, patchedRecordRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDnsRecordWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing DNS Record without affecting other fields.
-     * Partially update a DNS Record
-     * @param recordId A unique integer value identifying the DNS Record.
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [patchedRecordRequest]
-     */
-    public partialUpdateDnsRecord(recordId: number, zoneId: number, patchedRecordRequest?: PatchedRecordRequest, _options?: ConfigurationOptions): Observable<RecordResponse> {
-        return this.partialUpdateDnsRecordWithHttpInfo(recordId, zoneId, patchedRecordRequest, _options).pipe(map((apiResponse: HttpInfo<RecordResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific DNS Record from a DNS Zone in your account.
-     * Retrieve details of a DNS Record
-     * @param recordId A unique integer value identifying the DNS Record.
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDnsRecordWithHttpInfo(recordId: number, zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<RecordResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveDnsRecord(recordId, zoneId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDnsRecordWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific DNS Record from a DNS Zone in your account.
-     * Retrieve details of a DNS Record
-     * @param recordId A unique integer value identifying the DNS Record.
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDnsRecord(recordId: number, zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<RecordResponse> {
-        return this.retrieveDnsRecordWithHttpInfo(recordId, zoneId, fields, _options).pipe(map((apiResponse: HttpInfo<RecordResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing a DNS Record. This replaces the entire DNS Record with the new data provided.
-     * Update a DNS Record
-     * @param recordId A unique integer value identifying the DNS Record.
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param recordRequest
-     */
-    public updateDnsRecordWithHttpInfo(recordId: number, zoneId: number, recordRequest: RecordRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RecordResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateDnsRecord(recordId, zoneId, recordRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDnsRecordWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing a DNS Record. This replaces the entire DNS Record with the new data provided.
-     * Update a DNS Record
-     * @param recordId A unique integer value identifying the DNS Record.
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param recordRequest
-     */
-    public updateDnsRecord(recordId: number, zoneId: number, recordRequest: RecordRequest, _options?: ConfigurationOptions): Observable<RecordResponse> {
-        return this.updateDnsRecordWithHttpInfo(recordId, zoneId, recordRequest, _options).pipe(map((apiResponse: HttpInfo<RecordResponse>) => apiResponse.data));
-    }
-
-}
-
-import { DNSZonesApiRequestFactory, DNSZonesApiResponseProcessor} from "../apis/DNSZonesApi";
-export class ObservableDNSZonesApi {
-    private requestFactory: DNSZonesApiRequestFactory;
-    private responseProcessor: DNSZonesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: DNSZonesApiRequestFactory,
-        responseProcessor?: DNSZonesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new DNSZonesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new DNSZonesApiResponseProcessor();
-    }
-
-    /**
-     * Create a new DNS Zone for your account.
-     * Create a DNS Zone
-     * @param zoneRequest
-     */
-    public createDnsZoneWithHttpInfo(zoneRequest: ZoneRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ZoneResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createDnsZone(zoneRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createDnsZoneWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new DNS Zone for your account.
-     * Create a DNS Zone
-     * @param zoneRequest
-     */
-    public createDnsZone(zoneRequest: ZoneRequest, _options?: ConfigurationOptions): Observable<ZoneResponse> {
-        return this.createDnsZoneWithHttpInfo(zoneRequest, _options).pipe(map((apiResponse: HttpInfo<ZoneResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific DNS Zone in your account.
-     * Delete a DNS Zone
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     */
-    public deleteDnsZoneWithHttpInfo(zoneId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteDnsZone(zoneId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteDnsZoneWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific DNS Zone in your account.
-     * Delete a DNS Zone
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     */
-    public deleteDnsZone(zoneId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteDnsZoneWithHttpInfo(zoneId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all DNS Zones owned by your account.
-     * List DNS Zones
-     * @param [active] Filter by active status.
-     * @param [domain] Filter by domain (exact match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [name] Filter by name (exact match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listDnsZonesWithHttpInfo(active?: boolean, domain?: string, fields?: string, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedZoneList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listDnsZones(active, domain, fields, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listDnsZonesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all DNS Zones owned by your account.
-     * List DNS Zones
-     * @param [active] Filter by active status.
-     * @param [domain] Filter by domain (exact match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [name] Filter by name (exact match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listDnsZones(active?: boolean, domain?: string, fields?: string, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedZoneList> {
-        return this.listDnsZonesWithHttpInfo(active, domain, fields, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedZoneList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing DNS Zone without affecting other fields.
-     * Partially update a DNS Zone
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [patchedUpdateZoneRequest]
-     */
-    public partialUpdateDnsZoneWithHttpInfo(zoneId: number, patchedUpdateZoneRequest?: PatchedUpdateZoneRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ZoneResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateDnsZone(zoneId, patchedUpdateZoneRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDnsZoneWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing DNS Zone without affecting other fields.
-     * Partially update a DNS Zone
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [patchedUpdateZoneRequest]
-     */
-    public partialUpdateDnsZone(zoneId: number, patchedUpdateZoneRequest?: PatchedUpdateZoneRequest, _options?: ConfigurationOptions): Observable<ZoneResponse> {
-        return this.partialUpdateDnsZoneWithHttpInfo(zoneId, patchedUpdateZoneRequest, _options).pipe(map((apiResponse: HttpInfo<ZoneResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific DNS Zone in your account.
-     * Retrieve details of a DNS Zone
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDnsZoneWithHttpInfo(zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ZoneResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveDnsZone(zoneId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDnsZoneWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific DNS Zone in your account.
-     * Retrieve details of a DNS Zone
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDnsZone(zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<ZoneResponse> {
-        return this.retrieveDnsZoneWithHttpInfo(zoneId, fields, _options).pipe(map((apiResponse: HttpInfo<ZoneResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing a DNS Zone. This replaces the entire DNS Zone with the new data provided.
-     * Update a DNS Zone
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param updateZoneRequest
-     */
-    public updateDnsZoneWithHttpInfo(zoneId: number, updateZoneRequest: UpdateZoneRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ZoneResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateDnsZone(zoneId, updateZoneRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDnsZoneWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing a DNS Zone. This replaces the entire DNS Zone with the new data provided.
-     * Update a DNS Zone
-     * @param zoneId A unique integer value identifying the DNS Zone.
-     * @param updateZoneRequest
-     */
-    public updateDnsZone(zoneId: number, updateZoneRequest: UpdateZoneRequest, _options?: ConfigurationOptions): Observable<ZoneResponse> {
-        return this.updateDnsZoneWithHttpInfo(zoneId, updateZoneRequest, _options).pipe(map((apiResponse: HttpInfo<ZoneResponse>) => apiResponse.data));
     }
 
 }
@@ -9163,7 +3697,7 @@ export class ObservableDigitalCertificatesCertificateRevocationListsApi {
 
     /**
      * Update one or more fields of an existing certificate revocation lists (CRL) without affecting other fields.
-     * Update a certificate revocation lists (CRL)
+     * Partially update a certificate revocation lists (CRL)
      * @param crlId The unique identifier of the certificate revocation list
      * @param [patchedCertificateRevocationList]
      */
@@ -9189,7 +3723,7 @@ export class ObservableDigitalCertificatesCertificateRevocationListsApi {
 
     /**
      * Update one or more fields of an existing certificate revocation lists (CRL) without affecting other fields.
-     * Update a certificate revocation lists (CRL)
+     * Partially update a certificate revocation lists (CRL)
      * @param crlId The unique identifier of the certificate revocation list
      * @param [patchedCertificateRevocationList]
      */
@@ -9633,31 +4167,32 @@ export class ObservableDigitalCertificatesRequestACertificateApi {
 
 }
 
-import { FavoritesApiRequestFactory, FavoritesApiResponseProcessor} from "../apis/FavoritesApi";
-export class ObservableFavoritesApi {
-    private requestFactory: FavoritesApiRequestFactory;
-    private responseProcessor: FavoritesApiResponseProcessor;
+import { EdgeDNSDNSSECApiRequestFactory, EdgeDNSDNSSECApiResponseProcessor} from "../apis/EdgeDNSDNSSECApi";
+export class ObservableEdgeDNSDNSSECApi {
+    private requestFactory: EdgeDNSDNSSECApiRequestFactory;
+    private responseProcessor: EdgeDNSDNSSECApiResponseProcessor;
     private configuration: Configuration;
 
     public constructor(
         configuration: Configuration,
-        requestFactory?: FavoritesApiRequestFactory,
-        responseProcessor?: FavoritesApiResponseProcessor
+        requestFactory?: EdgeDNSDNSSECApiRequestFactory,
+        responseProcessor?: EdgeDNSDNSSECApiResponseProcessor
     ) {
         this.configuration = configuration;
-        this.requestFactory = requestFactory || new FavoritesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new FavoritesApiResponseProcessor();
+        this.requestFactory = requestFactory || new EdgeDNSDNSSECApiRequestFactory(configuration);
+        this.responseProcessor = responseProcessor || new EdgeDNSDNSSECApiResponseProcessor();
     }
 
     /**
-     * Create a new favorite for your account.
-     * Create a new favorite
-     * @param favoriteRequest
+     * Update one or more fields of an existing DNSSEC without affecting other fields.
+     * Partially update a DNSSEC
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param [patchedDNSSECRequest]
      */
-    public createFavoriteWithHttpInfo(favoriteRequest: FavoriteRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseFavorite>> {
+    public partialUpdateDnssecWithHttpInfo(zoneId: number, patchedDNSSECRequest?: PatchedDNSSECRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DNSSECResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.createFavorite(favoriteRequest, _config);
+        const requestContextPromise = this.requestFactory.partialUpdateDnssec(zoneId, patchedDNSSECRequest, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -9670,69 +4205,30 @@ export class ObservableFavoritesApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createFavoriteWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDnssecWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * Create a new favorite for your account.
-     * Create a new favorite
-     * @param favoriteRequest
+     * Update one or more fields of an existing DNSSEC without affecting other fields.
+     * Partially update a DNSSEC
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param [patchedDNSSECRequest]
      */
-    public createFavorite(favoriteRequest: FavoriteRequest, _options?: ConfigurationOptions): Observable<ResponseFavorite> {
-        return this.createFavoriteWithHttpInfo(favoriteRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseFavorite>) => apiResponse.data));
+    public partialUpdateDnssec(zoneId: number, patchedDNSSECRequest?: PatchedDNSSECRequest, _options?: ConfigurationOptions): Observable<DNSSECResponse> {
+        return this.partialUpdateDnssecWithHttpInfo(zoneId, patchedDNSSECRequest, _options).pipe(map((apiResponse: HttpInfo<DNSSECResponse>) => apiResponse.data));
     }
 
     /**
-     * Delete a specific favorite in your account.
-     * Delete a favorite
-     * @param favoriteId A unique integer value identifying this Favorite.
-     */
-    public deleteFavoriteWithHttpInfo(favoriteId: number, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDeleteFavorite>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteFavorite(favoriteId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteFavoriteWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific favorite in your account.
-     * Delete a favorite
-     * @param favoriteId A unique integer value identifying this Favorite.
-     */
-    public deleteFavorite(favoriteId: number, _options?: ConfigurationOptions): Observable<ResponseDeleteFavorite> {
-        return this.deleteFavoriteWithHttpInfo(favoriteId, _options).pipe(map((apiResponse: HttpInfo<ResponseDeleteFavorite>) => apiResponse.data));
-    }
-
-    /**
-     * List all favorites by your account.
-     * List of the favorites
+     * Retrieve details of a specific DNSSEC from a DNS Zone in your account.
+     * Retrieve details of a DNSSEC
+     * @param zoneId A unique integer value identifying the DNS Zone.
      * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id]
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [type]
-     * @param [uri]
      */
-    public listFavoritesWithHttpInfo(fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, search?: string, type?: string, uri?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedFavoriteList>> {
+    public retrieveDnssecWithHttpInfo(zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<DNSSECResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.listFavorites(fields, id, ordering, page, pageSize, search, type, uri, _config);
+        const requestContextPromise = this.requestFactory.retrieveDnssec(zoneId, fields, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -9745,55 +4241,84 @@ export class ObservableFavoritesApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listFavoritesWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDnssecWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * List all favorites by your account.
-     * List of the favorites
+     * Retrieve details of a specific DNSSEC from a DNS Zone in your account.
+     * Retrieve details of a DNSSEC
+     * @param zoneId A unique integer value identifying the DNS Zone.
      * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id]
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [type]
-     * @param [uri]
      */
-    public listFavorites(fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, search?: string, type?: string, uri?: string, _options?: ConfigurationOptions): Observable<PaginatedFavoriteList> {
-        return this.listFavoritesWithHttpInfo(fields, id, ordering, page, pageSize, search, type, uri, _options).pipe(map((apiResponse: HttpInfo<PaginatedFavoriteList>) => apiResponse.data));
+    public retrieveDnssec(zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<DNSSECResponse> {
+        return this.retrieveDnssecWithHttpInfo(zoneId, fields, _options).pipe(map((apiResponse: HttpInfo<DNSSECResponse>) => apiResponse.data));
+    }
+
+    /**
+     * Update an existing a DNSSEC. This replaces the entire DNSSEC with the new data provided.
+     * Update a DNSSEC
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param dNSSECRequest
+     */
+    public updateDnssecWithHttpInfo(zoneId: number, dNSSECRequest: DNSSECRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DNSSECResponse>> {
+        const _config = mergeConfiguration(this.configuration, _options);
+
+        const requestContextPromise = this.requestFactory.updateDnssec(zoneId, dNSSECRequest, _config);
+        // build promise chain
+        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
+        for (const middleware of _config.middleware) {
+            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
+        }
+
+        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
+            pipe(mergeMap((response: ResponseContext) => {
+                let middlewarePostObservable = of(response);
+                for (const middleware of _config.middleware.reverse()) {
+                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
+                }
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDnssecWithHttpInfo(rsp)));
+            }));
+    }
+
+    /**
+     * Update an existing a DNSSEC. This replaces the entire DNSSEC with the new data provided.
+     * Update a DNSSEC
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param dNSSECRequest
+     */
+    public updateDnssec(zoneId: number, dNSSECRequest: DNSSECRequest, _options?: ConfigurationOptions): Observable<DNSSECResponse> {
+        return this.updateDnssecWithHttpInfo(zoneId, dNSSECRequest, _options).pipe(map((apiResponse: HttpInfo<DNSSECResponse>) => apiResponse.data));
     }
 
 }
 
-import { FirewallVersionsApiRequestFactory, FirewallVersionsApiResponseProcessor} from "../apis/FirewallVersionsApi";
-export class ObservableFirewallVersionsApi {
-    private requestFactory: FirewallVersionsApiRequestFactory;
-    private responseProcessor: FirewallVersionsApiResponseProcessor;
+import { EdgeDNSRecordsApiRequestFactory, EdgeDNSRecordsApiResponseProcessor} from "../apis/EdgeDNSRecordsApi";
+export class ObservableEdgeDNSRecordsApi {
+    private requestFactory: EdgeDNSRecordsApiRequestFactory;
+    private responseProcessor: EdgeDNSRecordsApiResponseProcessor;
     private configuration: Configuration;
 
     public constructor(
         configuration: Configuration,
-        requestFactory?: FirewallVersionsApiRequestFactory,
-        responseProcessor?: FirewallVersionsApiResponseProcessor
+        requestFactory?: EdgeDNSRecordsApiRequestFactory,
+        responseProcessor?: EdgeDNSRecordsApiResponseProcessor
     ) {
         this.configuration = configuration;
-        this.requestFactory = requestFactory || new FirewallVersionsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new FirewallVersionsApiResponseProcessor();
+        this.requestFactory = requestFactory || new EdgeDNSRecordsApiRequestFactory(configuration);
+        this.responseProcessor = responseProcessor || new EdgeDNSRecordsApiResponseProcessor();
     }
 
     /**
-     * Archive a ready version.
-     * Archive a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
+     * Create a new DNS Record in a DNS Zone for your account.
+     * Create a DNS Record
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param recordRequest
      */
-    public archiveFirewallVersionWithHttpInfo(firewallId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
+    public createDnsRecordWithHttpInfo(zoneId: number, recordRequest: RecordRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RecordResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.archiveFirewallVersion(firewallId, versionId, versionArchiveRequest, _config);
+        const requestContextPromise = this.requestFactory.createDnsRecord(zoneId, recordRequest, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -9806,32 +4331,30 @@ export class ObservableFirewallVersionsApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.archiveFirewallVersionWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createDnsRecordWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * Archive a ready version.
-     * Archive a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
+     * Create a new DNS Record in a DNS Zone for your account.
+     * Create a DNS Record
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param recordRequest
      */
-    public archiveFirewallVersion(firewallId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.archiveFirewallVersionWithHttpInfo(firewallId, versionId, versionArchiveRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
+    public createDnsRecord(zoneId: number, recordRequest: RecordRequest, _options?: ConfigurationOptions): Observable<RecordResponse> {
+        return this.createDnsRecordWithHttpInfo(zoneId, recordRequest, _options).pipe(map((apiResponse: HttpInfo<RecordResponse>) => apiResponse.data));
     }
 
     /**
-     * Trigger a build for a draft version.
-     * Build a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
+     * Delete a specific DNS Record from a DNS Zone in your account.
+     * Delete a DNS Record
+     * @param recordId A unique integer value identifying the DNS Record.
+     * @param zoneId A unique integer value identifying the DNS Zone.
      */
-    public buildFirewallVersionWithHttpInfo(firewallId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
+    public deleteDnsRecordWithHttpInfo(recordId: number, zoneId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.buildFirewallVersion(firewallId, versionId, versionBuildRequest, _config);
+        const requestContextPromise = this.requestFactory.deleteDnsRecord(recordId, zoneId, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -9844,32 +4367,34 @@ export class ObservableFirewallVersionsApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.buildFirewallVersionWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteDnsRecordWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * Trigger a build for a draft version.
-     * Build a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
+     * Delete a specific DNS Record from a DNS Zone in your account.
+     * Delete a DNS Record
+     * @param recordId A unique integer value identifying the DNS Record.
+     * @param zoneId A unique integer value identifying the DNS Zone.
      */
-    public buildFirewallVersion(firewallId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.buildFirewallVersionWithHttpInfo(firewallId, versionId, versionBuildRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
+    public deleteDnsRecord(recordId: number, zoneId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
+        return this.deleteDnsRecordWithHttpInfo(recordId, zoneId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
     }
 
     /**
-     * Cancel a queued or building version.
-     * Cancel a Firewall version build
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
+     * List all DNS Records from a DNS Zone owned by your account.
+     * List DNS Records
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
+     * @param [ordering] Which field to use when ordering the results.
+     * @param [page] A page number within the paginated result set.
+     * @param [pageSize] A numeric value that indicates the number of items per page.
+     * @param [search] A search term.
      */
-    public cancelFirewallVersionBuildWithHttpInfo(firewallId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
+    public listDnsRecordsWithHttpInfo(zoneId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedRecordList>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.cancelFirewallVersionBuild(firewallId, versionId, versionCancelRequest, _config);
+        const requestContextPromise = this.requestFactory.listDnsRecords(zoneId, fields, ordering, page, pageSize, search, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -9882,31 +4407,35 @@ export class ObservableFirewallVersionsApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.cancelFirewallVersionBuildWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listDnsRecordsWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * Cancel a queued or building version.
-     * Cancel a Firewall version build
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
+     * List all DNS Records from a DNS Zone owned by your account.
+     * List DNS Records
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
+     * @param [ordering] Which field to use when ordering the results.
+     * @param [page] A page number within the paginated result set.
+     * @param [pageSize] A numeric value that indicates the number of items per page.
+     * @param [search] A search term.
      */
-    public cancelFirewallVersionBuild(firewallId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.cancelFirewallVersionBuildWithHttpInfo(firewallId, versionId, versionCancelRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
+    public listDnsRecords(zoneId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedRecordList> {
+        return this.listDnsRecordsWithHttpInfo(zoneId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedRecordList>) => apiResponse.data));
     }
 
     /**
-     * Create a new version by cloning.
-     * Create a new Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param [versionCreateRequest]
+     * Update one or more fields of an existing DNS Record without affecting other fields.
+     * Partially update a DNS Record
+     * @param recordId A unique integer value identifying the DNS Record.
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param [patchedRecordRequest]
      */
-    public createFirewallVersionWithHttpInfo(firewallId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
+    public partialUpdateDnsRecordWithHttpInfo(recordId: number, zoneId: number, patchedRecordRequest?: PatchedRecordRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RecordResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.createFirewallVersion(firewallId, versionCreateRequest, _config);
+        const requestContextPromise = this.requestFactory.partialUpdateDnsRecord(recordId, zoneId, patchedRecordRequest, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -9919,66 +4448,32 @@ export class ObservableFirewallVersionsApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createFirewallVersionWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDnsRecordWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * Create a new version by cloning.
-     * Create a new Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param [versionCreateRequest]
+     * Update one or more fields of an existing DNS Record without affecting other fields.
+     * Partially update a DNS Record
+     * @param recordId A unique integer value identifying the DNS Record.
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param [patchedRecordRequest]
      */
-    public createFirewallVersion(firewallId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.createFirewallVersionWithHttpInfo(firewallId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
+    public partialUpdateDnsRecord(recordId: number, zoneId: number, patchedRecordRequest?: PatchedRecordRequest, _options?: ConfigurationOptions): Observable<RecordResponse> {
+        return this.partialUpdateDnsRecordWithHttpInfo(recordId, zoneId, patchedRecordRequest, _options).pipe(map((apiResponse: HttpInfo<RecordResponse>) => apiResponse.data));
     }
 
     /**
-     * Delete a specific version.
-     * Delete a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteFirewallVersionWithHttpInfo(firewallId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteFirewallVersion(firewallId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteFirewallVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteFirewallVersion(firewallId: number, versionId: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.deleteFirewallVersionWithHttpInfo(firewallId, versionId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * List all versions of a specific Firewall.
-     * List Firewall versions
-     * @param firewallId The ID of the Firewall resource.
+     * Retrieve details of a specific DNS Record from a DNS Zone in your account.
+     * Retrieve details of a DNS Record
+     * @param recordId A unique integer value identifying the DNS Record.
+     * @param zoneId A unique integer value identifying the DNS Zone.
      * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
      */
-    public listFirewallVersionsWithHttpInfo(firewallId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
+    public retrieveDnsRecordWithHttpInfo(recordId: number, zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<RecordResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.listFirewallVersions(firewallId, fields, _config);
+        const requestContextPromise = this.requestFactory.retrieveDnsRecord(recordId, zoneId, fields, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -9991,31 +4486,32 @@ export class ObservableFirewallVersionsApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listFirewallVersionsWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDnsRecordWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * List all versions of a specific Firewall.
-     * List Firewall versions
-     * @param firewallId The ID of the Firewall resource.
+     * Retrieve details of a specific DNS Record from a DNS Zone in your account.
+     * Retrieve details of a DNS Record
+     * @param recordId A unique integer value identifying the DNS Record.
+     * @param zoneId A unique integer value identifying the DNS Zone.
      * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
      */
-    public listFirewallVersions(firewallId: number, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.listFirewallVersionsWithHttpInfo(firewallId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
+    public retrieveDnsRecord(recordId: number, zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<RecordResponse> {
+        return this.retrieveDnsRecordWithHttpInfo(recordId, zoneId, fields, _options).pipe(map((apiResponse: HttpInfo<RecordResponse>) => apiResponse.data));
     }
 
     /**
-     * Partially update a draft version.
-     * Partially update a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
+     * Update an existing a DNS Record. This replaces the entire DNS Record with the new data provided.
+     * Update a DNS Record
+     * @param recordId A unique integer value identifying the DNS Record.
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param recordRequest
      */
-    public partialUpdateFirewallVersionWithHttpInfo(firewallId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
+    public updateDnsRecordWithHttpInfo(recordId: number, zoneId: number, recordRequest: RecordRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RecordResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.partialUpdateFirewallVersion(firewallId, versionId, patchedVersionCreateRequest, _config);
+        const requestContextPromise = this.requestFactory.updateDnsRecord(recordId, zoneId, recordRequest, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -10028,32 +4524,201 @@ export class ObservableFirewallVersionsApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateFirewallVersionWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDnsRecordWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * Partially update a draft version.
-     * Partially update a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
+     * Update an existing a DNS Record. This replaces the entire DNS Record with the new data provided.
+     * Update a DNS Record
+     * @param recordId A unique integer value identifying the DNS Record.
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param recordRequest
      */
-    public partialUpdateFirewallVersion(firewallId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.partialUpdateFirewallVersionWithHttpInfo(firewallId, versionId, patchedVersionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
+    public updateDnsRecord(recordId: number, zoneId: number, recordRequest: RecordRequest, _options?: ConfigurationOptions): Observable<RecordResponse> {
+        return this.updateDnsRecordWithHttpInfo(recordId, zoneId, recordRequest, _options).pipe(map((apiResponse: HttpInfo<RecordResponse>) => apiResponse.data));
+    }
+
+}
+
+import { EdgeDNSZonesApiRequestFactory, EdgeDNSZonesApiResponseProcessor} from "../apis/EdgeDNSZonesApi";
+export class ObservableEdgeDNSZonesApi {
+    private requestFactory: EdgeDNSZonesApiRequestFactory;
+    private responseProcessor: EdgeDNSZonesApiResponseProcessor;
+    private configuration: Configuration;
+
+    public constructor(
+        configuration: Configuration,
+        requestFactory?: EdgeDNSZonesApiRequestFactory,
+        responseProcessor?: EdgeDNSZonesApiResponseProcessor
+    ) {
+        this.configuration = configuration;
+        this.requestFactory = requestFactory || new EdgeDNSZonesApiRequestFactory(configuration);
+        this.responseProcessor = responseProcessor || new EdgeDNSZonesApiResponseProcessor();
     }
 
     /**
-     * Retrieve details of a specific version.
-     * Retrieve a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
+     * Create a new DNS Zone for your account.
+     * Create a DNS Zone
+     * @param zoneRequest
+     */
+    public createDnsZoneWithHttpInfo(zoneRequest: ZoneRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ZoneResponse>> {
+        const _config = mergeConfiguration(this.configuration, _options);
+
+        const requestContextPromise = this.requestFactory.createDnsZone(zoneRequest, _config);
+        // build promise chain
+        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
+        for (const middleware of _config.middleware) {
+            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
+        }
+
+        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
+            pipe(mergeMap((response: ResponseContext) => {
+                let middlewarePostObservable = of(response);
+                for (const middleware of _config.middleware.reverse()) {
+                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
+                }
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createDnsZoneWithHttpInfo(rsp)));
+            }));
+    }
+
+    /**
+     * Create a new DNS Zone for your account.
+     * Create a DNS Zone
+     * @param zoneRequest
+     */
+    public createDnsZone(zoneRequest: ZoneRequest, _options?: ConfigurationOptions): Observable<ZoneResponse> {
+        return this.createDnsZoneWithHttpInfo(zoneRequest, _options).pipe(map((apiResponse: HttpInfo<ZoneResponse>) => apiResponse.data));
+    }
+
+    /**
+     * Delete a specific DNS Zone in your account.
+     * Delete a DNS Zone
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     */
+    public deleteDnsZoneWithHttpInfo(zoneId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+        const _config = mergeConfiguration(this.configuration, _options);
+
+        const requestContextPromise = this.requestFactory.deleteDnsZone(zoneId, _config);
+        // build promise chain
+        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
+        for (const middleware of _config.middleware) {
+            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
+        }
+
+        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
+            pipe(mergeMap((response: ResponseContext) => {
+                let middlewarePostObservable = of(response);
+                for (const middleware of _config.middleware.reverse()) {
+                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
+                }
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteDnsZoneWithHttpInfo(rsp)));
+            }));
+    }
+
+    /**
+     * Delete a specific DNS Zone in your account.
+     * Delete a DNS Zone
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     */
+    public deleteDnsZone(zoneId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
+        return this.deleteDnsZoneWithHttpInfo(zoneId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    }
+
+    /**
+     * List all DNS Zones owned by your account.
+     * List DNS Zones
+     * @param [active] Filter by active status.
+     * @param [domain] Filter by domain (exact match).
+     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
+     * @param [name] Filter by name (exact match).
+     * @param [ordering] Which field to use when ordering the results.
+     * @param [page] A page number within the paginated result set.
+     * @param [pageSize] A numeric value that indicates the number of items per page.
+     * @param [search] A search term.
+     */
+    public listDnsZonesWithHttpInfo(active?: boolean, domain?: string, fields?: string, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedZoneList>> {
+        const _config = mergeConfiguration(this.configuration, _options);
+
+        const requestContextPromise = this.requestFactory.listDnsZones(active, domain, fields, name, ordering, page, pageSize, search, _config);
+        // build promise chain
+        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
+        for (const middleware of _config.middleware) {
+            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
+        }
+
+        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
+            pipe(mergeMap((response: ResponseContext) => {
+                let middlewarePostObservable = of(response);
+                for (const middleware of _config.middleware.reverse()) {
+                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
+                }
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listDnsZonesWithHttpInfo(rsp)));
+            }));
+    }
+
+    /**
+     * List all DNS Zones owned by your account.
+     * List DNS Zones
+     * @param [active] Filter by active status.
+     * @param [domain] Filter by domain (exact match).
+     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
+     * @param [name] Filter by name (exact match).
+     * @param [ordering] Which field to use when ordering the results.
+     * @param [page] A page number within the paginated result set.
+     * @param [pageSize] A numeric value that indicates the number of items per page.
+     * @param [search] A search term.
+     */
+    public listDnsZones(active?: boolean, domain?: string, fields?: string, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedZoneList> {
+        return this.listDnsZonesWithHttpInfo(active, domain, fields, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedZoneList>) => apiResponse.data));
+    }
+
+    /**
+     * Update one or more fields of an existing DNS Zone without affecting other fields.
+     * Partially update a DNS Zone
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param [patchedUpdateZoneRequest]
+     */
+    public partialUpdateDnsZoneWithHttpInfo(zoneId: number, patchedUpdateZoneRequest?: PatchedUpdateZoneRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ZoneResponse>> {
+        const _config = mergeConfiguration(this.configuration, _options);
+
+        const requestContextPromise = this.requestFactory.partialUpdateDnsZone(zoneId, patchedUpdateZoneRequest, _config);
+        // build promise chain
+        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
+        for (const middleware of _config.middleware) {
+            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
+        }
+
+        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
+            pipe(mergeMap((response: ResponseContext) => {
+                let middlewarePostObservable = of(response);
+                for (const middleware of _config.middleware.reverse()) {
+                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
+                }
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDnsZoneWithHttpInfo(rsp)));
+            }));
+    }
+
+    /**
+     * Update one or more fields of an existing DNS Zone without affecting other fields.
+     * Partially update a DNS Zone
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param [patchedUpdateZoneRequest]
+     */
+    public partialUpdateDnsZone(zoneId: number, patchedUpdateZoneRequest?: PatchedUpdateZoneRequest, _options?: ConfigurationOptions): Observable<ZoneResponse> {
+        return this.partialUpdateDnsZoneWithHttpInfo(zoneId, patchedUpdateZoneRequest, _options).pipe(map((apiResponse: HttpInfo<ZoneResponse>) => apiResponse.data));
+    }
+
+    /**
+     * Retrieve details of a specific DNS Zone in your account.
+     * Retrieve details of a DNS Zone
+     * @param zoneId A unique integer value identifying the DNS Zone.
      * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
      */
-    public retrieveFirewallVersionWithHttpInfo(firewallId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
+    public retrieveDnsZoneWithHttpInfo(zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ZoneResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.retrieveFirewallVersion(firewallId, versionId, fields, _config);
+        const requestContextPromise = this.requestFactory.retrieveDnsZone(zoneId, fields, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -10066,32 +4731,30 @@ export class ObservableFirewallVersionsApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveFirewallVersionWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDnsZoneWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * Retrieve details of a specific version.
-     * Retrieve a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
+     * Retrieve details of a specific DNS Zone in your account.
+     * Retrieve details of a DNS Zone
+     * @param zoneId A unique integer value identifying the DNS Zone.
      * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
      */
-    public retrieveFirewallVersion(firewallId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.retrieveFirewallVersionWithHttpInfo(firewallId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
+    public retrieveDnsZone(zoneId: number, fields?: string, _options?: ConfigurationOptions): Observable<ZoneResponse> {
+        return this.retrieveDnsZoneWithHttpInfo(zoneId, fields, _options).pipe(map((apiResponse: HttpInfo<ZoneResponse>) => apiResponse.data));
     }
 
     /**
-     * Update a draft version.
-     * Update a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
+     * Update an existing a DNS Zone. This replaces the entire DNS Zone with the new data provided.
+     * Update a DNS Zone
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param updateZoneRequest
      */
-    public updateFirewallVersionWithHttpInfo(firewallId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
+    public updateDnsZoneWithHttpInfo(zoneId: number, updateZoneRequest: UpdateZoneRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ZoneResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
-        const requestContextPromise = this.requestFactory.updateFirewallVersion(firewallId, versionId, versionCreateRequest, _config);
+        const requestContextPromise = this.requestFactory.updateDnsZone(zoneId, updateZoneRequest, _config);
         // build promise chain
         let middlewarePreObservable = from<RequestContext>(requestContextPromise);
         for (const middleware of _config.middleware) {
@@ -10104,19 +4767,18 @@ export class ObservableFirewallVersionsApi {
                 for (const middleware of _config.middleware.reverse()) {
                     middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
                 }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateFirewallVersionWithHttpInfo(rsp)));
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDnsZoneWithHttpInfo(rsp)));
             }));
     }
 
     /**
-     * Update a draft version.
-     * Update a Firewall version
-     * @param firewallId The ID of the Firewall resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
+     * Update an existing a DNS Zone. This replaces the entire DNS Zone with the new data provided.
+     * Update a DNS Zone
+     * @param zoneId A unique integer value identifying the DNS Zone.
+     * @param updateZoneRequest
      */
-    public updateFirewallVersion(firewallId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.updateFirewallVersionWithHttpInfo(firewallId, versionId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
+    public updateDnsZone(zoneId: number, updateZoneRequest: UpdateZoneRequest, _options?: ConfigurationOptions): Observable<ZoneResponse> {
+        return this.updateDnsZoneWithHttpInfo(zoneId, updateZoneRequest, _options).pipe(map((apiResponse: HttpInfo<ZoneResponse>) => apiResponse.data));
     }
 
 }
@@ -10212,7 +4874,7 @@ export class ObservableFirewallsApi {
      * Delete a Firewall
      * @param firewallId A unique integer value identifying the firewall.
      */
-    public deleteFirewallWithHttpInfo(firewallId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteFirewallWithHttpInfo(firewallId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteFirewall(firewallId, _config);
@@ -10237,8 +4899,8 @@ export class ObservableFirewallsApi {
      * Delete a Firewall
      * @param firewallId A unique integer value identifying the firewall.
      */
-    public deleteFirewall(firewallId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteFirewallWithHttpInfo(firewallId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteFirewall(firewallId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteFirewallWithHttpInfo(firewallId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -10460,50 +5122,12 @@ export class ObservableFirewallsFunctionApi {
     }
 
     /**
-     * Create a new Function Instance for a specific Firewall in your account.
-     * Create an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallFunctionInstanceRequest
-     */
-    public createFirewallFunction2WithHttpInfo(firewallId: number, versionId: string, firewallFunctionInstanceRequest: FirewallFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FirewallFunctionInstanceResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createFirewallFunction2(firewallId, versionId, firewallFunctionInstanceRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createFirewallFunction2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Function Instance for a specific Firewall in your account.
-     * Create an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallFunctionInstanceRequest
-     */
-    public createFirewallFunction2(firewallId: number, versionId: string, firewallFunctionInstanceRequest: FirewallFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FirewallFunctionInstanceResponse> {
-        return this.createFirewallFunction2WithHttpInfo(firewallId, versionId, firewallFunctionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallFunctionInstanceResponse>) => apiResponse.data));
-    }
-
-    /**
      * Delete a specific Firewall Function Instance in your account.
      * Delete an Firewall Function
      * @param firewallId A unique integer value identifying the firewall.
      * @param functionId A unique integer value identifying the function instance.
      */
-    public deleteFirewallFunctionWithHttpInfo(firewallId: number, functionId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteFirewallFunctionWithHttpInfo(firewallId: number, functionId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteFirewallFunction(firewallId, functionId, _config);
@@ -10529,46 +5153,8 @@ export class ObservableFirewallsFunctionApi {
      * @param firewallId A unique integer value identifying the firewall.
      * @param functionId A unique integer value identifying the function instance.
      */
-    public deleteFirewallFunction(firewallId: number, functionId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteFirewallFunctionWithHttpInfo(firewallId, functionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific Firewall Function Instance in your account.
-     * Delete an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteFirewallFunction2WithHttpInfo(firewallId: number, functionId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteFirewallFunction2(firewallId, functionId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteFirewallFunction2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific Firewall Function Instance in your account.
-     * Delete an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteFirewallFunction2(firewallId: number, functionId: number, versionId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteFirewallFunction2WithHttpInfo(firewallId, functionId, versionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteFirewallFunction(firewallId: number, functionId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteFirewallFunctionWithHttpInfo(firewallId, functionId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -10626,62 +5212,6 @@ export class ObservableFirewallsFunctionApi {
     }
 
     /**
-     * List all Function Instances for a specific Firewall owned by your account.
-     * List Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listFirewallFunction2WithHttpInfo(firewallId: number, versionId: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedFirewallFunctionInstanceList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listFirewallFunction2(firewallId, versionId, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listFirewallFunction2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Function Instances for a specific Firewall owned by your account.
-     * List Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listFirewallFunction2(firewallId: number, versionId: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedFirewallFunctionInstanceList> {
-        return this.listFirewallFunction2WithHttpInfo(firewallId, versionId, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedFirewallFunctionInstanceList>) => apiResponse.data));
-    }
-
-    /**
      * Update one or more fields of an existing Firewall Function Instance without affecting other fields.
      * Partially update an Firewall Function
      * @param firewallId A unique integer value identifying the firewall.
@@ -10717,46 +5247,6 @@ export class ObservableFirewallsFunctionApi {
      */
     public partialUpdateFirewallFunction(firewallId: number, functionId: number, patchedFirewallFunctionInstanceRequest?: PatchedFirewallFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FirewallFunctionInstanceResponse> {
         return this.partialUpdateFirewallFunctionWithHttpInfo(firewallId, functionId, patchedFirewallFunctionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallFunctionInstanceResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Firewall Function Instance without affecting other fields.
-     * Partially update an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedFirewallFunctionInstanceRequest]
-     */
-    public partialUpdateFirewallFunction2WithHttpInfo(firewallId: number, functionId: number, versionId: string, patchedFirewallFunctionInstanceRequest?: PatchedFirewallFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FirewallFunctionInstanceResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateFirewallFunction2(firewallId, functionId, versionId, patchedFirewallFunctionInstanceRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateFirewallFunction2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Firewall Function Instance without affecting other fields.
-     * Partially update an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedFirewallFunctionInstanceRequest]
-     */
-    public partialUpdateFirewallFunction2(firewallId: number, functionId: number, versionId: string, patchedFirewallFunctionInstanceRequest?: PatchedFirewallFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FirewallFunctionInstanceResponse> {
-        return this.partialUpdateFirewallFunction2WithHttpInfo(firewallId, functionId, versionId, patchedFirewallFunctionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallFunctionInstanceResponse>) => apiResponse.data));
     }
 
     /**
@@ -10798,46 +5288,6 @@ export class ObservableFirewallsFunctionApi {
     }
 
     /**
-     * Retrieve details of a specific Firewall Function Instance in your account.
-     * Retrieve details of an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveFirewallFunction2WithHttpInfo(firewallId: number, functionId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<FirewallFunctionInstanceResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveFirewallFunction2(firewallId, functionId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveFirewallFunction2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Firewall Function Instance in your account.
-     * Retrieve details of an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveFirewallFunction2(firewallId: number, functionId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<FirewallFunctionInstanceResponse> {
-        return this.retrieveFirewallFunction2WithHttpInfo(firewallId, functionId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<FirewallFunctionInstanceResponse>) => apiResponse.data));
-    }
-
-    /**
      * Update an existing Firewall Function Instance. This replaces the entire Function Instance with the new data provided.
      * Update an Firewall Function
      * @param firewallId A unique integer value identifying the firewall.
@@ -10873,46 +5323,6 @@ export class ObservableFirewallsFunctionApi {
      */
     public updateFirewallFunction(firewallId: number, functionId: number, firewallFunctionInstanceRequest: FirewallFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FirewallFunctionInstanceResponse> {
         return this.updateFirewallFunctionWithHttpInfo(firewallId, functionId, firewallFunctionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallFunctionInstanceResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Firewall Function Instance. This replaces the entire Function Instance with the new data provided.
-     * Update an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallFunctionInstanceRequest
-     */
-    public updateFirewallFunction2WithHttpInfo(firewallId: number, functionId: number, versionId: string, firewallFunctionInstanceRequest: FirewallFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FirewallFunctionInstanceResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateFirewallFunction2(firewallId, functionId, versionId, firewallFunctionInstanceRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateFirewallFunction2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Firewall Function Instance. This replaces the entire Function Instance with the new data provided.
-     * Update an Firewall Function
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param functionId A unique integer value identifying the function instance.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallFunctionInstanceRequest
-     */
-    public updateFirewallFunction2(firewallId: number, functionId: number, versionId: string, firewallFunctionInstanceRequest: FirewallFunctionInstanceRequest, _options?: ConfigurationOptions): Observable<FirewallFunctionInstanceResponse> {
-        return this.updateFirewallFunction2WithHttpInfo(firewallId, functionId, versionId, firewallFunctionInstanceRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallFunctionInstanceResponse>) => apiResponse.data));
     }
 
 }
@@ -10970,50 +5380,12 @@ export class ObservableFirewallsRulesEngineApi {
     }
 
     /**
-     * Create a new Rule for a specific Firewall in your account.
-     * Create an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallRuleRequest
-     */
-    public createFirewallRule2WithHttpInfo(firewallId: number, versionId: string, firewallRuleRequest: FirewallRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FirewallRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createFirewallRule2(firewallId, versionId, firewallRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createFirewallRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Rule for a specific Firewall in your account.
-     * Create an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallRuleRequest
-     */
-    public createFirewallRule2(firewallId: number, versionId: string, firewallRuleRequest: FirewallRuleRequest, _options?: ConfigurationOptions): Observable<FirewallRuleResponse> {
-        return this.createFirewallRule2WithHttpInfo(firewallId, versionId, firewallRuleRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Delete a specific Rule in your account.
      * Delete an Firewall Rule
      * @param firewallId A unique integer value identifying the firewall.
      * @param requestRuleId A unique integer value identifying the request rule.
      */
-    public deleteFirewallRuleWithHttpInfo(firewallId: number, requestRuleId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteFirewallRuleWithHttpInfo(firewallId: number, requestRuleId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteFirewallRule(firewallId, requestRuleId, _config);
@@ -11039,46 +5411,8 @@ export class ObservableFirewallsRulesEngineApi {
      * @param firewallId A unique integer value identifying the firewall.
      * @param requestRuleId A unique integer value identifying the request rule.
      */
-    public deleteFirewallRule(firewallId: number, requestRuleId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteFirewallRuleWithHttpInfo(firewallId, requestRuleId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific Rule in your account.
-     * Delete an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteFirewallRule2WithHttpInfo(firewallId: number, requestRuleId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteFirewallRule2(firewallId, requestRuleId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteFirewallRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific Rule in your account.
-     * Delete an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     */
-    public deleteFirewallRule2(firewallId: number, requestRuleId: number, versionId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteFirewallRule2WithHttpInfo(firewallId, requestRuleId, versionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteFirewallRule(firewallId: number, requestRuleId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteFirewallRuleWithHttpInfo(firewallId, requestRuleId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -11142,68 +5476,6 @@ export class ObservableFirewallsRulesEngineApi {
     }
 
     /**
-     * List all Rules for a specific Firewall owned by your account.
-     * List Firewall Rules
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param [description] Filter by description (case-insensitive, partial match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [orderGte] Filter by order (greater than or equal).
-     * @param [orderLte] Filter by order (less than or equal).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listFirewallRules2WithHttpInfo(firewallId: number, versionId: string, description?: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, orderGte?: number, orderLte?: number, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedFirewallRuleList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listFirewallRules2(firewallId, versionId, description, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, orderGte, orderLte, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listFirewallRules2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Rules for a specific Firewall owned by your account.
-     * List Firewall Rules
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param [description] Filter by description (case-insensitive, partial match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [orderGte] Filter by order (greater than or equal).
-     * @param [orderLte] Filter by order (less than or equal).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listFirewallRules2(firewallId: number, versionId: string, description?: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, orderGte?: number, orderLte?: number, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedFirewallRuleList> {
-        return this.listFirewallRules2WithHttpInfo(firewallId, versionId, description, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, orderGte, orderLte, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedFirewallRuleList>) => apiResponse.data));
-    }
-
-    /**
      * Reorder all Rules for a specific Firewall owned by your account.
      * Ordering Firewall Rules
      * @param firewallId A unique integer value identifying the firewall.
@@ -11239,46 +5511,6 @@ export class ObservableFirewallsRulesEngineApi {
      */
     public orderFirewallRules(firewallId: number, firewallRuleEngineOrderRequest: FirewallRuleEngineOrderRequest, search?: string, _options?: ConfigurationOptions): Observable<PaginatedFirewallRuleList> {
         return this.orderFirewallRulesWithHttpInfo(firewallId, firewallRuleEngineOrderRequest, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedFirewallRuleList>) => apiResponse.data));
-    }
-
-    /**
-     * Reorder all Rules for a specific Firewall owned by your account.
-     * Ordering Firewall Rules
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallRuleEngineOrderRequest
-     * @param [search] A search term.
-     */
-    public orderFirewallRules2WithHttpInfo(firewallId: number, versionId: string, firewallRuleEngineOrderRequest: FirewallRuleEngineOrderRequest, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedFirewallRuleList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.orderFirewallRules2(firewallId, versionId, firewallRuleEngineOrderRequest, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.orderFirewallRules2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Reorder all Rules for a specific Firewall owned by your account.
-     * Ordering Firewall Rules
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallRuleEngineOrderRequest
-     * @param [search] A search term.
-     */
-    public orderFirewallRules2(firewallId: number, versionId: string, firewallRuleEngineOrderRequest: FirewallRuleEngineOrderRequest, search?: string, _options?: ConfigurationOptions): Observable<PaginatedFirewallRuleList> {
-        return this.orderFirewallRules2WithHttpInfo(firewallId, versionId, firewallRuleEngineOrderRequest, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedFirewallRuleList>) => apiResponse.data));
     }
 
     /**
@@ -11320,46 +5552,6 @@ export class ObservableFirewallsRulesEngineApi {
     }
 
     /**
-     * Update one or more fields of an existing Firewall Rule without affecting other fields.
-     * Partially update an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedFirewallRuleRequest]
-     */
-    public partialUpdateFirewallRule2WithHttpInfo(firewallId: number, requestRuleId: number, versionId: string, patchedFirewallRuleRequest?: PatchedFirewallRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FirewallRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateFirewallRule2(firewallId, requestRuleId, versionId, patchedFirewallRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateFirewallRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Firewall Rule without affecting other fields.
-     * Partially update an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [patchedFirewallRuleRequest]
-     */
-    public partialUpdateFirewallRule2(firewallId: number, requestRuleId: number, versionId: string, patchedFirewallRuleRequest?: PatchedFirewallRuleRequest, _options?: ConfigurationOptions): Observable<FirewallRuleResponse> {
-        return this.partialUpdateFirewallRule2WithHttpInfo(firewallId, requestRuleId, versionId, patchedFirewallRuleRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Retrieve details of a specific Rule in your account.
      * Retrieve details of an Firewall Rule
      * @param firewallId A unique integer value identifying the firewall.
@@ -11398,46 +5590,6 @@ export class ObservableFirewallsRulesEngineApi {
     }
 
     /**
-     * Retrieve details of a specific Rule in your account.
-     * Retrieve details of an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveFirewallRule2WithHttpInfo(firewallId: number, requestRuleId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<FirewallRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveFirewallRule2(firewallId, requestRuleId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveFirewallRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Rule in your account.
-     * Retrieve details of an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveFirewallRule2(firewallId: number, requestRuleId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<FirewallRuleResponse> {
-        return this.retrieveFirewallRule2WithHttpInfo(firewallId, requestRuleId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<FirewallRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Update an existing Rule. This replaces the entire Rule with the new data provided.
      * Update an Firewall Rule
      * @param firewallId A unique integer value identifying the firewall.
@@ -11473,400 +5625,6 @@ export class ObservableFirewallsRulesEngineApi {
      */
     public updateFirewallRule(firewallId: number, requestRuleId: number, firewallRuleRequest: FirewallRuleRequest, _options?: ConfigurationOptions): Observable<FirewallRuleResponse> {
         return this.updateFirewallRuleWithHttpInfo(firewallId, requestRuleId, firewallRuleRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallRuleResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Rule. This replaces the entire Rule with the new data provided.
-     * Update an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallRuleRequest
-     */
-    public updateFirewallRule2WithHttpInfo(firewallId: number, requestRuleId: number, versionId: string, firewallRuleRequest: FirewallRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FirewallRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateFirewallRule2(firewallId, requestRuleId, versionId, firewallRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateFirewallRule2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Rule. This replaces the entire Rule with the new data provided.
-     * Update an Firewall Rule
-     * @param firewallId A unique integer value identifying the firewall.
-     * @param requestRuleId A unique integer value identifying the request rule.
-     * @param versionId The ULID identifier of the version.
-     * @param firewallRuleRequest
-     */
-    public updateFirewallRule2(firewallId: number, requestRuleId: number, versionId: string, firewallRuleRequest: FirewallRuleRequest, _options?: ConfigurationOptions): Observable<FirewallRuleResponse> {
-        return this.updateFirewallRule2WithHttpInfo(firewallId, requestRuleId, versionId, firewallRuleRequest, _options).pipe(map((apiResponse: HttpInfo<FirewallRuleResponse>) => apiResponse.data));
-    }
-
-}
-
-import { FunctionVersionsApiRequestFactory, FunctionVersionsApiResponseProcessor} from "../apis/FunctionVersionsApi";
-export class ObservableFunctionVersionsApi {
-    private requestFactory: FunctionVersionsApiRequestFactory;
-    private responseProcessor: FunctionVersionsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: FunctionVersionsApiRequestFactory,
-        responseProcessor?: FunctionVersionsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new FunctionVersionsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new FunctionVersionsApiResponseProcessor();
-    }
-
-    /**
-     * Archive a ready version.
-     * Archive a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveFunctionVersionWithHttpInfo(functionId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.archiveFunctionVersion(functionId, versionId, versionArchiveRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.archiveFunctionVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Archive a ready version.
-     * Archive a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveFunctionVersion(functionId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.archiveFunctionVersionWithHttpInfo(functionId, versionId, versionArchiveRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildFunctionVersionWithHttpInfo(functionId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.buildFunctionVersion(functionId, versionId, versionBuildRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.buildFunctionVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildFunctionVersion(functionId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.buildFunctionVersionWithHttpInfo(functionId, versionId, versionBuildRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a Function version build
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
-     */
-    public cancelFunctionVersionBuildWithHttpInfo(functionId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.cancelFunctionVersionBuild(functionId, versionId, versionCancelRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.cancelFunctionVersionBuildWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a Function version build
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
-     */
-    public cancelFunctionVersionBuild(functionId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.cancelFunctionVersionBuildWithHttpInfo(functionId, versionId, versionCancelRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new version by cloning.
-     * Create a new Function version
-     * @param functionId The ID of the Function resource.
-     * @param [versionCreateRequest]
-     */
-    public createFunctionVersionWithHttpInfo(functionId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createFunctionVersion(functionId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createFunctionVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new version by cloning.
-     * Create a new Function version
-     * @param functionId The ID of the Function resource.
-     * @param [versionCreateRequest]
-     */
-    public createFunctionVersion(functionId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.createFunctionVersionWithHttpInfo(functionId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteFunctionVersionWithHttpInfo(functionId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteFunctionVersion(functionId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteFunctionVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteFunctionVersion(functionId: number, versionId: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.deleteFunctionVersionWithHttpInfo(functionId, versionId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * List all versions of a specific Function.
-     * List Function versions
-     * @param functionId The ID of the Function resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listFunctionVersionsWithHttpInfo(functionId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listFunctionVersions(functionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listFunctionVersionsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all versions of a specific Function.
-     * List Function versions
-     * @param functionId The ID of the Function resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listFunctionVersions(functionId: number, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.listFunctionVersionsWithHttpInfo(functionId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Partially update a draft version.
-     * Partially update a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateFunctionVersionWithHttpInfo(functionId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateFunctionVersion(functionId, versionId, patchedVersionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateFunctionVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Partially update a draft version.
-     * Partially update a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateFunctionVersion(functionId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.partialUpdateFunctionVersionWithHttpInfo(functionId, versionId, patchedVersionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific version.
-     * Retrieve a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveFunctionVersionWithHttpInfo(functionId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveFunctionVersion(functionId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveFunctionVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific version.
-     * Retrieve a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveFunctionVersion(functionId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.retrieveFunctionVersionWithHttpInfo(functionId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Update a draft version.
-     * Update a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateFunctionVersionWithHttpInfo(functionId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateFunctionVersion(functionId, versionId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateFunctionVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update a draft version.
-     * Update a Function version
-     * @param functionId The ID of the Function resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateFunctionVersion(functionId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.updateFunctionVersionWithHttpInfo(functionId, versionId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
     }
 
 }
@@ -11926,7 +5684,7 @@ export class ObservableFunctionsApi {
      * Delete an Function
      * @param functionId A unique integer value identifying the function.
      */
-    public deleteFunctionWithHttpInfo(functionId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteFunctionWithHttpInfo(functionId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteFunction(functionId, _config);
@@ -11951,8 +5709,8 @@ export class ObservableFunctionsApi {
      * Delete an Function
      * @param functionId A unique integer value identifying the function.
      */
-    public deleteFunction(functionId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteFunctionWithHttpInfo(functionId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteFunction(functionId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteFunctionWithHttpInfo(functionId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -12123,3158 +5881,6 @@ export class ObservableFunctionsApi {
 
 }
 
-import { IdentityGrantsApiRequestFactory, IdentityGrantsApiResponseProcessor} from "../apis/IdentityGrantsApi";
-export class ObservableIdentityGrantsApi {
-    private requestFactory: IdentityGrantsApiRequestFactory;
-    private responseProcessor: IdentityGrantsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: IdentityGrantsApiRequestFactory,
-        responseProcessor?: IdentityGrantsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new IdentityGrantsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new IdentityGrantsApiResponseProcessor();
-    }
-
-    /**
-     * Creates a new grant, optionally linked to an identity, for the logged-in account or its descendant accounts.
-     * Create a new grant
-     * @param grantRequest
-     */
-    public createGrantWithHttpInfo(grantRequest: GrantRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseGrant>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createGrant(grantRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createGrantWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Creates a new grant, optionally linked to an identity, for the logged-in account or its descendant accounts.
-     * Create a new grant
-     * @param grantRequest
-     */
-    public createGrant(grantRequest: GrantRequest, _options?: ConfigurationOptions): Observable<ResponseGrant> {
-        return this.createGrantWithHttpInfo(grantRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseGrant>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific grant from the logged-in account or its descendant accounts.
-     * Delete a grant
-     * @param grantId
-     */
-    public deleteGrantWithHttpInfo(grantId: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDeleteGrant>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteGrant(grantId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteGrantWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific grant from the logged-in account or its descendant accounts.
-     * Delete a grant
-     * @param grantId
-     */
-    public deleteGrant(grantId: string, _options?: ConfigurationOptions): Observable<ResponseDeleteGrant> {
-        return this.deleteGrantWithHttpInfo(grantId, _options).pipe(map((apiResponse: HttpInfo<ResponseDeleteGrant>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieves a list of all grants associated with the logged-in account or its descendant accounts.
-     * List grants for the account
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listGrantsWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedGrantList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listGrants(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listGrantsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieves a list of all grants associated with the logged-in account or its descendant accounts.
-     * List grants for the account
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listGrants(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedGrantList> {
-        return this.listGrantsWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedGrantList>) => apiResponse.data));
-    }
-
-    /**
-     * Updates specific fields of an existing grant within the logged-in account or its descendant accounts, leaving other fields unchanged.
-     * Partially update a grant
-     * @param grantId
-     * @param [patchedGrantRequest]
-     */
-    public partialUpdateGrantWithHttpInfo(grantId: string, patchedGrantRequest?: PatchedGrantRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseGrant>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateGrant(grantId, patchedGrantRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateGrantWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Updates specific fields of an existing grant within the logged-in account or its descendant accounts, leaving other fields unchanged.
-     * Partially update a grant
-     * @param grantId
-     * @param [patchedGrantRequest]
-     */
-    public partialUpdateGrant(grantId: string, patchedGrantRequest?: PatchedGrantRequest, _options?: ConfigurationOptions): Observable<ResponseGrant> {
-        return this.partialUpdateGrantWithHttpInfo(grantId, patchedGrantRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseGrant>) => apiResponse.data));
-    }
-
-    /**
-     * Fetches detailed information about a specific grant within the logged-in account or its descendant accounts.
-     * Retrieve grant details
-     * @param grantId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveGrantWithHttpInfo(grantId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveGrant>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveGrant(grantId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveGrantWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Fetches detailed information about a specific grant within the logged-in account or its descendant accounts.
-     * Retrieve grant details
-     * @param grantId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveGrant(grantId: string, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveGrant> {
-        return this.retrieveGrantWithHttpInfo(grantId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveGrant>) => apiResponse.data));
-    }
-
-    /**
-     * Updates an existing grant within the logged-in account or its descendant accounts. This operation replaces the entire grant with the provided data.
-     * Update a grant
-     * @param grantId
-     * @param grantRequest
-     */
-    public updateGrantWithHttpInfo(grantId: string, grantRequest: GrantRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseGrant>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateGrant(grantId, grantRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateGrantWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Updates an existing grant within the logged-in account or its descendant accounts. This operation replaces the entire grant with the provided data.
-     * Update a grant
-     * @param grantId
-     * @param grantRequest
-     */
-    public updateGrant(grantId: string, grantRequest: GrantRequest, _options?: ConfigurationOptions): Observable<ResponseGrant> {
-        return this.updateGrantWithHttpInfo(grantId, grantRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseGrant>) => apiResponse.data));
-    }
-
-}
-
-import { IdentityGroupMembersApiRequestFactory, IdentityGroupMembersApiResponseProcessor} from "../apis/IdentityGroupMembersApi";
-export class ObservableIdentityGroupMembersApi {
-    private requestFactory: IdentityGroupMembersApiRequestFactory;
-    private responseProcessor: IdentityGroupMembersApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: IdentityGroupMembersApiRequestFactory,
-        responseProcessor?: IdentityGroupMembersApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new IdentityGroupMembersApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new IdentityGroupMembersApiResponseProcessor();
-    }
-
-    /**
-     * Retrieve members from a specific group in your account.
-     * Retrieve members from a group
-     * @param id
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveMembersGroupWithHttpInfo(id: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveGroupMembers>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveMembersGroup(id, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveMembersGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve members from a specific group in your account.
-     * Retrieve members from a group
-     * @param id
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveMembersGroup(id: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveGroupMembers> {
-        return this.retrieveMembersGroupWithHttpInfo(id, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveGroupMembers>) => apiResponse.data));
-    }
-
-    /**
-     * Update all members from a group. This replaces the entire group members with the new data provided.
-     * Update members from a group
-     * @param id
-     * @param groupMembersRequest
-     */
-    public updateMembersGroupWithHttpInfo(id: number, groupMembersRequest: GroupMembersRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseGroupMembers>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateMembersGroup(id, groupMembersRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateMembersGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update all members from a group. This replaces the entire group members with the new data provided.
-     * Update members from a group
-     * @param id
-     * @param groupMembersRequest
-     */
-    public updateMembersGroup(id: number, groupMembersRequest: GroupMembersRequest, _options?: ConfigurationOptions): Observable<ResponseGroupMembers> {
-        return this.updateMembersGroupWithHttpInfo(id, groupMembersRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseGroupMembers>) => apiResponse.data));
-    }
-
-}
-
-import { IdentityGroupsApiRequestFactory, IdentityGroupsApiResponseProcessor} from "../apis/IdentityGroupsApi";
-export class ObservableIdentityGroupsApi {
-    private requestFactory: IdentityGroupsApiRequestFactory;
-    private responseProcessor: IdentityGroupsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: IdentityGroupsApiRequestFactory,
-        responseProcessor?: IdentityGroupsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new IdentityGroupsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new IdentityGroupsApiResponseProcessor();
-    }
-
-    /**
-     * Create a group for your account.
-     * Create a new group
-     * @param groupRequest
-     */
-    public createGroupWithHttpInfo(groupRequest: GroupRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseGroup>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createGroup(groupRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a group for your account.
-     * Create a new group
-     * @param groupRequest
-     */
-    public createGroup(groupRequest: GroupRequest, _options?: ConfigurationOptions): Observable<ResponseGroup> {
-        return this.createGroupWithHttpInfo(groupRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseGroup>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific group in your account.
-     * Delete a group
-     * @param groupId
-     */
-    public deleteGroupWithHttpInfo(groupId: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDeleteGroup>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteGroup(groupId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific group in your account.
-     * Delete a group
-     * @param groupId
-     */
-    public deleteGroup(groupId: string, _options?: ConfigurationOptions): Observable<ResponseDeleteGroup> {
-        return this.deleteGroupWithHttpInfo(groupId, _options).pipe(map((apiResponse: HttpInfo<ResponseDeleteGroup>) => apiResponse.data));
-    }
-
-    /**
-     * List all groups owned by your account.
-     * List of the account groups
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listGroupWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedGroupList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listGroup(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all groups owned by your account.
-     * List of the account groups
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listGroup(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedGroupList> {
-        return this.listGroupWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedGroupList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing group without affecting other fields.
-     * Partially update a group
-     * @param groupId
-     * @param [patchedGroupRequest]
-     */
-    public partialUpdateGroupWithHttpInfo(groupId: string, patchedGroupRequest?: PatchedGroupRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseGroup>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateGroup(groupId, patchedGroupRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing group without affecting other fields.
-     * Partially update a group
-     * @param groupId
-     * @param [patchedGroupRequest]
-     */
-    public partialUpdateGroup(groupId: string, patchedGroupRequest?: PatchedGroupRequest, _options?: ConfigurationOptions): Observable<ResponseGroup> {
-        return this.partialUpdateGroupWithHttpInfo(groupId, patchedGroupRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseGroup>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific group in your account.
-     * Retrieve details from a group
-     * @param groupId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveGroupWithHttpInfo(groupId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveGroup>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveGroup(groupId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific group in your account.
-     * Retrieve details from a group
-     * @param groupId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveGroup(groupId: string, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveGroup> {
-        return this.retrieveGroupWithHttpInfo(groupId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveGroup>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing group. This replaces the entire group with the new data provided.
-     * Update a group
-     * @param groupId
-     * @param groupRequest
-     */
-    public updateGroupWithHttpInfo(groupId: string, groupRequest: GroupRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseGroup>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateGroup(groupId, groupRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing group. This replaces the entire group with the new data provided.
-     * Update a group
-     * @param groupId
-     * @param groupRequest
-     */
-    public updateGroup(groupId: string, groupRequest: GroupRequest, _options?: ConfigurationOptions): Observable<ResponseGroup> {
-        return this.updateGroupWithHttpInfo(groupId, groupRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseGroup>) => apiResponse.data));
-    }
-
-}
-
-import { IdentityLoggedInUserApiRequestFactory, IdentityLoggedInUserApiResponseProcessor} from "../apis/IdentityLoggedInUserApi";
-export class ObservableIdentityLoggedInUserApi {
-    private requestFactory: IdentityLoggedInUserApiRequestFactory;
-    private responseProcessor: IdentityLoggedInUserApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: IdentityLoggedInUserApiRequestFactory,
-        responseProcessor?: IdentityLoggedInUserApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new IdentityLoggedInUserApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new IdentityLoggedInUserApiResponseProcessor();
-    }
-
-    /**
-     * Retrieve details from the logged user.
-     * Retrieve details from the currently logged-in user
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listLoggedUserWithHttpInfo(fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveUser>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listLoggedUser(fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listLoggedUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from the logged user.
-     * Retrieve details from the currently logged-in user
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listLoggedUser(fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveUser> {
-        return this.listLoggedUserWithHttpInfo(fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveUser>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of the logged user without affecting other fields.
-     * Partially update the currently logged-in user
-     * @param [patchedUserRequest]
-     */
-    public partialUpdateLoggedUserWithHttpInfo(patchedUserRequest?: PatchedUserRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseUser>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateLoggedUser(patchedUserRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateLoggedUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of the logged user without affecting other fields.
-     * Partially update the currently logged-in user
-     * @param [patchedUserRequest]
-     */
-    public partialUpdateLoggedUser(patchedUserRequest?: PatchedUserRequest, _options?: ConfigurationOptions): Observable<ResponseUser> {
-        return this.partialUpdateLoggedUserWithHttpInfo(patchedUserRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseUser>) => apiResponse.data));
-    }
-
-    /**
-     * Update the logged user. This replaces the entire user with the new data provided.
-     * Update the currently logged-in user
-     * @param userRequest
-     */
-    public updateLoggedUserWithHttpInfo(userRequest: UserRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseUser>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateLoggedUser(userRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateLoggedUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update the logged user. This replaces the entire user with the new data provided.
-     * Update the currently logged-in user
-     * @param userRequest
-     */
-    public updateLoggedUser(userRequest: UserRequest, _options?: ConfigurationOptions): Observable<ResponseUser> {
-        return this.updateLoggedUserWithHttpInfo(userRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseUser>) => apiResponse.data));
-    }
-
-}
-
-import { IdentityServiceTokenRenewApiRequestFactory, IdentityServiceTokenRenewApiResponseProcessor} from "../apis/IdentityServiceTokenRenewApi";
-export class ObservableIdentityServiceTokenRenewApi {
-    private requestFactory: IdentityServiceTokenRenewApiRequestFactory;
-    private responseProcessor: IdentityServiceTokenRenewApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: IdentityServiceTokenRenewApiRequestFactory,
-        responseProcessor?: IdentityServiceTokenRenewApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new IdentityServiceTokenRenewApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new IdentityServiceTokenRenewApiResponseProcessor();
-    }
-
-    /**
-     * Renews a service token for your account.
-     * Renews a service token
-     * @param id
-     * @param serviceTokenRenewRequest
-     */
-    public renewServiceTokenWithHttpInfo(id: number, serviceTokenRenewRequest: ServiceTokenRenewRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseServiceTokenRenew>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.renewServiceToken(id, serviceTokenRenewRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.renewServiceTokenWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Renews a service token for your account.
-     * Renews a service token
-     * @param id
-     * @param serviceTokenRenewRequest
-     */
-    public renewServiceToken(id: number, serviceTokenRenewRequest: ServiceTokenRenewRequest, _options?: ConfigurationOptions): Observable<ResponseServiceTokenRenew> {
-        return this.renewServiceTokenWithHttpInfo(id, serviceTokenRenewRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseServiceTokenRenew>) => apiResponse.data));
-    }
-
-}
-
-import { IdentityServiceTokensApiRequestFactory, IdentityServiceTokensApiResponseProcessor} from "../apis/IdentityServiceTokensApi";
-export class ObservableIdentityServiceTokensApi {
-    private requestFactory: IdentityServiceTokensApiRequestFactory;
-    private responseProcessor: IdentityServiceTokensApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: IdentityServiceTokensApiRequestFactory,
-        responseProcessor?: IdentityServiceTokensApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new IdentityServiceTokensApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new IdentityServiceTokensApiResponseProcessor();
-    }
-
-    /**
-     * Create a new service token for your account.
-     * Create a new service token
-     * @param serviceTokenCreateRequest
-     */
-    public createServiceTokenWithHttpInfo(serviceTokenCreateRequest: ServiceTokenCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseServiceTokenCreate>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createServiceToken(serviceTokenCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createServiceTokenWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new service token for your account.
-     * Create a new service token
-     * @param serviceTokenCreateRequest
-     */
-    public createServiceToken(serviceTokenCreateRequest: ServiceTokenCreateRequest, _options?: ConfigurationOptions): Observable<ResponseServiceTokenCreate> {
-        return this.createServiceTokenWithHttpInfo(serviceTokenCreateRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseServiceTokenCreate>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific service token in your account.
-     * Delete a service token
-     * @param tokenId
-     */
-    public deleteServiceTokenWithHttpInfo(tokenId: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDeleteServiceToken>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteServiceToken(tokenId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteServiceTokenWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific service token in your account.
-     * Delete a service token
-     * @param tokenId
-     */
-    public deleteServiceToken(tokenId: string, _options?: ConfigurationOptions): Observable<ResponseDeleteServiceToken> {
-        return this.deleteServiceTokenWithHttpInfo(tokenId, _options).pipe(map((apiResponse: HttpInfo<ResponseDeleteServiceToken>) => apiResponse.data));
-    }
-
-    /**
-     * List all services tokens owned by your account.
-     * List of the account service tokens
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listServiceTokenWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedServiceTokenList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listServiceToken(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listServiceTokenWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all services tokens owned by your account.
-     * List of the account service tokens
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listServiceToken(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedServiceTokenList> {
-        return this.listServiceTokenWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedServiceTokenList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing service token without affecting other fields.
-     * Partially update a service token
-     * @param tokenId
-     * @param [patchedServiceTokenUpdateRequest]
-     */
-    public partialUpdateServiceTokenWithHttpInfo(tokenId: string, patchedServiceTokenUpdateRequest?: PatchedServiceTokenUpdateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseServiceToken>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateServiceToken(tokenId, patchedServiceTokenUpdateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateServiceTokenWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing service token without affecting other fields.
-     * Partially update a service token
-     * @param tokenId
-     * @param [patchedServiceTokenUpdateRequest]
-     */
-    public partialUpdateServiceToken(tokenId: string, patchedServiceTokenUpdateRequest?: PatchedServiceTokenUpdateRequest, _options?: ConfigurationOptions): Observable<ResponseServiceToken> {
-        return this.partialUpdateServiceTokenWithHttpInfo(tokenId, patchedServiceTokenUpdateRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseServiceToken>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific service token in your account.
-     * Retrieve details from a service token
-     * @param tokenId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveServiceTokenWithHttpInfo(tokenId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveServiceToken>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveServiceToken(tokenId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveServiceTokenWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific service token in your account.
-     * Retrieve details from a service token
-     * @param tokenId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveServiceToken(tokenId: string, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveServiceToken> {
-        return this.retrieveServiceTokenWithHttpInfo(tokenId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveServiceToken>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing service token. This replaces the entire service token with the new data provided.
-     * Update a service token
-     * @param tokenId
-     * @param serviceTokenUpdateRequest
-     */
-    public updateServiceTokenWithHttpInfo(tokenId: string, serviceTokenUpdateRequest: ServiceTokenUpdateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseServiceToken>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateServiceToken(tokenId, serviceTokenUpdateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateServiceTokenWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing service token. This replaces the entire service token with the new data provided.
-     * Update a service token
-     * @param tokenId
-     * @param serviceTokenUpdateRequest
-     */
-    public updateServiceToken(tokenId: string, serviceTokenUpdateRequest: ServiceTokenUpdateRequest, _options?: ConfigurationOptions): Observable<ResponseServiceToken> {
-        return this.updateServiceTokenWithHttpInfo(tokenId, serviceTokenUpdateRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseServiceToken>) => apiResponse.data));
-    }
-
-}
-
-import { IdentityUserInfoApiRequestFactory, IdentityUserInfoApiResponseProcessor} from "../apis/IdentityUserInfoApi";
-export class ObservableIdentityUserInfoApi {
-    private requestFactory: IdentityUserInfoApiRequestFactory;
-    private responseProcessor: IdentityUserInfoApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: IdentityUserInfoApiRequestFactory,
-        responseProcessor?: IdentityUserInfoApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new IdentityUserInfoApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new IdentityUserInfoApiResponseProcessor();
-    }
-
-    /**
-     * Retrieve info from a specific user in your account.
-     * Retrieve user info
-     * @param id
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveUserInfoWithHttpInfo(id: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveUserInfo>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveUserInfo(id, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveUserInfoWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve info from a specific user in your account.
-     * Retrieve user info
-     * @param id
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveUserInfo(id: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveUserInfo> {
-        return this.retrieveUserInfoWithHttpInfo(id, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveUserInfo>) => apiResponse.data));
-    }
-
-    /**
-     * Update info from an existing user. This replaces the entire user info with the new data provided.
-     * Update an user info
-     * @param id
-     * @param [updateUserInfoRequest]
-     */
-    public updateUserInfoWithHttpInfo(id: number, updateUserInfoRequest?: UpdateUserInfoRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseUserInfo>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateUserInfo(id, updateUserInfoRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateUserInfoWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update info from an existing user. This replaces the entire user info with the new data provided.
-     * Update an user info
-     * @param id
-     * @param [updateUserInfoRequest]
-     */
-    public updateUserInfo(id: number, updateUserInfoRequest?: UpdateUserInfoRequest, _options?: ConfigurationOptions): Observable<ResponseUserInfo> {
-        return this.updateUserInfoWithHttpInfo(id, updateUserInfoRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseUserInfo>) => apiResponse.data));
-    }
-
-}
-
-import { IdentityUsersApiRequestFactory, IdentityUsersApiResponseProcessor} from "../apis/IdentityUsersApi";
-export class ObservableIdentityUsersApi {
-    private requestFactory: IdentityUsersApiRequestFactory;
-    private responseProcessor: IdentityUsersApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: IdentityUsersApiRequestFactory,
-        responseProcessor?: IdentityUsersApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new IdentityUsersApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new IdentityUsersApiResponseProcessor();
-    }
-
-    /**
-     * Create a new user for your account.
-     * Create a new user
-     * @param userRequest
-     */
-    public createUserWithHttpInfo(userRequest: UserRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseUser>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createUser(userRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new user for your account.
-     * Create a new user
-     * @param userRequest
-     */
-    public createUser(userRequest: UserRequest, _options?: ConfigurationOptions): Observable<ResponseUser> {
-        return this.createUserWithHttpInfo(userRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseUser>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific user in your account.
-     * Delete an user
-     * @param userId
-     */
-    public deleteUserWithHttpInfo(userId: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseDeleteUser>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteUser(userId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific user in your account.
-     * Delete an user
-     * @param userId
-     */
-    public deleteUser(userId: string, _options?: ConfigurationOptions): Observable<ResponseDeleteUser> {
-        return this.deleteUserWithHttpInfo(userId, _options).pipe(map((apiResponse: HttpInfo<ResponseDeleteUser>) => apiResponse.data));
-    }
-
-    /**
-     * List all users owned by your account.
-     * List of the account users
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [locked] Filters users by locked status.  - &#x60;true&#x60;: Returns only locked users.  - &#x60;false&#x60;: Returns only unlocked users.  - (not provided): Returns all users.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listUsersWithHttpInfo(fields?: string, locked?: boolean, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedUserList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listUsers(fields, locked, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listUsersWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all users owned by your account.
-     * List of the account users
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [locked] Filters users by locked status.  - &#x60;true&#x60;: Returns only locked users.  - &#x60;false&#x60;: Returns only unlocked users.  - (not provided): Returns all users.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listUsers(fields?: string, locked?: boolean, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedUserList> {
-        return this.listUsersWithHttpInfo(fields, locked, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedUserList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing user without affecting other fields.
-     * Partially update an user
-     * @param userId
-     * @param [patchedUserRequest]
-     */
-    public partialUpdateUserWithHttpInfo(userId: string, patchedUserRequest?: PatchedUserRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseUser>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateUser(userId, patchedUserRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing user without affecting other fields.
-     * Partially update an user
-     * @param userId
-     * @param [patchedUserRequest]
-     */
-    public partialUpdateUser(userId: string, patchedUserRequest?: PatchedUserRequest, _options?: ConfigurationOptions): Observable<ResponseUser> {
-        return this.partialUpdateUserWithHttpInfo(userId, patchedUserRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseUser>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific user in your account.
-     * Retrieve details from an user
-     * @param userId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveUserWithHttpInfo(userId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveUser>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveUser(userId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific user in your account.
-     * Retrieve details from an user
-     * @param userId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveUser(userId: string, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveUser> {
-        return this.retrieveUserWithHttpInfo(userId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveUser>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing user. This replaces the entire user with the new data provided.
-     * Update an user
-     * @param userId
-     * @param userRequest
-     */
-    public updateUserWithHttpInfo(userId: string, userRequest: UserRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseUser>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateUser(userId, userRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing user. This replaces the entire user with the new data provided.
-     * Update an user
-     * @param userId
-     * @param userRequest
-     */
-    public updateUser(userId: string, userRequest: UserRequest, _options?: ConfigurationOptions): Observable<ResponseUser> {
-        return this.updateUserWithHttpInfo(userId, userRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseUser>) => apiResponse.data));
-    }
-
-}
-
-import { KVNamespacesApiRequestFactory, KVNamespacesApiResponseProcessor} from "../apis/KVNamespacesApi";
-export class ObservableKVNamespacesApi {
-    private requestFactory: KVNamespacesApiRequestFactory;
-    private responseProcessor: KVNamespacesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: KVNamespacesApiRequestFactory,
-        responseProcessor?: KVNamespacesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new KVNamespacesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new KVNamespacesApiResponseProcessor();
-    }
-
-    /**
-     * Creates a new namespace in the authenticated account.
-     * Create namespace
-     * @param namespaceCreateRequest
-     */
-    public createNamespaceWithHttpInfo(namespaceCreateRequest: NamespaceCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<Namespace>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createNamespace(namespaceCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createNamespaceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Creates a new namespace in the authenticated account.
-     * Create namespace
-     * @param namespaceCreateRequest
-     */
-    public createNamespace(namespaceCreateRequest: NamespaceCreateRequest, _options?: ConfigurationOptions): Observable<Namespace> {
-        return this.createNamespaceWithHttpInfo(namespaceCreateRequest, _options).pipe(map((apiResponse: HttpInfo<Namespace>) => apiResponse.data));
-    }
-
-    /**
-     * Returns a paginated list of namespaces for the authenticated account.
-     * List namespaces
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     */
-    public listNamespacesWithHttpInfo(fields?: string, page?: number, pageSize?: number, _options?: ConfigurationOptions): Observable<HttpInfo<NamespaceList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listNamespaces(fields, page, pageSize, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listNamespacesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Returns a paginated list of namespaces for the authenticated account.
-     * List namespaces
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     */
-    public listNamespaces(fields?: string, page?: number, pageSize?: number, _options?: ConfigurationOptions): Observable<NamespaceList> {
-        return this.listNamespacesWithHttpInfo(fields, page, pageSize, _options).pipe(map((apiResponse: HttpInfo<NamespaceList>) => apiResponse.data));
-    }
-
-    /**
-     * Returns a specific namespace by name, if it belongs to the authenticated account.
-     * Retrieve namespace
-     * @param namespace The unique identifier (name) of the namespace
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNamespaceWithHttpInfo(namespace: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<Namespace>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveNamespace(namespace, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveNamespaceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Returns a specific namespace by name, if it belongs to the authenticated account.
-     * Retrieve namespace
-     * @param namespace The unique identifier (name) of the namespace
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNamespace(namespace: string, fields?: string, _options?: ConfigurationOptions): Observable<Namespace> {
-        return this.retrieveNamespaceWithHttpInfo(namespace, fields, _options).pipe(map((apiResponse: HttpInfo<Namespace>) => apiResponse.data));
-    }
-
-}
-
-import { MetricsDashboardApiRequestFactory, MetricsDashboardApiResponseProcessor} from "../apis/MetricsDashboardApi";
-export class ObservableMetricsDashboardApi {
-    private requestFactory: MetricsDashboardApiRequestFactory;
-    private responseProcessor: MetricsDashboardApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: MetricsDashboardApiRequestFactory,
-        responseProcessor?: MetricsDashboardApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new MetricsDashboardApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new MetricsDashboardApiResponseProcessor();
-    }
-
-    /**
-     * Create a new dashboard in a given scope.
-     * Create a new dashboard
-     * @param folderId The unique identifier of the folder
-     * @param dashboardRequest
-     */
-    public createDashboardWithHttpInfo(folderId: number, dashboardRequest: DashboardRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DashboardResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createDashboard(folderId, dashboardRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createDashboardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new dashboard in a given scope.
-     * Create a new dashboard
-     * @param folderId The unique identifier of the folder
-     * @param dashboardRequest
-     */
-    public createDashboard(folderId: number, dashboardRequest: DashboardRequest, _options?: ConfigurationOptions): Observable<DashboardResponse> {
-        return this.createDashboardWithHttpInfo(folderId, dashboardRequest, _options).pipe(map((apiResponse: HttpInfo<DashboardResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific dashboard.
-     * Delete a dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     */
-    public deleteDashboardWithHttpInfo(dashboardId: number, folderId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteDashboard(dashboardId, folderId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteDashboardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific dashboard.
-     * Delete a dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     */
-    public deleteDashboard(dashboardId: number, folderId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteDashboardWithHttpInfo(dashboardId, folderId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all dashboards for your user.
-     * List of the dashboards
-     * @param folderId The unique identifier of the folder
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listDashboardsWithHttpInfo(folderId: number, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedDashboardListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listDashboards(folderId, fields, id, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listDashboardsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all dashboards for your user.
-     * List of the dashboards
-     * @param folderId The unique identifier of the folder
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listDashboards(folderId: number, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedDashboardListResponseList> {
-        return this.listDashboardsWithHttpInfo(folderId, fields, id, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedDashboardListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing dashboard without affecting other fields.
-     * Partially update a dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param [patchedDashboardRequest]
-     */
-    public partialUpdateDashboardWithHttpInfo(dashboardId: number, folderId: number, patchedDashboardRequest?: PatchedDashboardRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DashboardResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateDashboard(dashboardId, folderId, patchedDashboardRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateDashboardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing dashboard without affecting other fields.
-     * Partially update a dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param [patchedDashboardRequest]
-     */
-    public partialUpdateDashboard(dashboardId: number, folderId: number, patchedDashboardRequest?: PatchedDashboardRequest, _options?: ConfigurationOptions): Observable<DashboardResponse> {
-        return this.partialUpdateDashboardWithHttpInfo(dashboardId, folderId, patchedDashboardRequest, _options).pipe(map((apiResponse: HttpInfo<DashboardResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific dashboard.
-     * Retrieve details from a dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDashboardWithHttpInfo(dashboardId: number, folderId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<DashboardResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveDashboard(dashboardId, folderId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveDashboardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific dashboard.
-     * Retrieve details from a dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveDashboard(dashboardId: number, folderId: number, fields?: string, _options?: ConfigurationOptions): Observable<DashboardResponse> {
-        return this.retrieveDashboardWithHttpInfo(dashboardId, folderId, fields, _options).pipe(map((apiResponse: HttpInfo<DashboardResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing dashboard. This replaces the entire dashboard with the new data provided.
-     * Update a dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param dashboardRequest
-     */
-    public updateDashboardWithHttpInfo(dashboardId: number, folderId: number, dashboardRequest: DashboardRequest, _options?: ConfigurationOptions): Observable<HttpInfo<DashboardResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateDashboard(dashboardId, folderId, dashboardRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateDashboardWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing dashboard. This replaces the entire dashboard with the new data provided.
-     * Update a dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param dashboardRequest
-     */
-    public updateDashboard(dashboardId: number, folderId: number, dashboardRequest: DashboardRequest, _options?: ConfigurationOptions): Observable<DashboardResponse> {
-        return this.updateDashboardWithHttpInfo(dashboardId, folderId, dashboardRequest, _options).pipe(map((apiResponse: HttpInfo<DashboardResponse>) => apiResponse.data));
-    }
-
-}
-
-import { MetricsFoldersApiRequestFactory, MetricsFoldersApiResponseProcessor} from "../apis/MetricsFoldersApi";
-export class ObservableMetricsFoldersApi {
-    private requestFactory: MetricsFoldersApiRequestFactory;
-    private responseProcessor: MetricsFoldersApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: MetricsFoldersApiRequestFactory,
-        responseProcessor?: MetricsFoldersApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new MetricsFoldersApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new MetricsFoldersApiResponseProcessor();
-    }
-
-    /**
-     * Create a new folder in a given scope.
-     * Create a new folder
-     * @param folderRequest
-     */
-    public createFolderWithHttpInfo(folderRequest: FolderRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FolderResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createFolder(folderRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createFolderWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new folder in a given scope.
-     * Create a new folder
-     * @param folderRequest
-     */
-    public createFolder(folderRequest: FolderRequest, _options?: ConfigurationOptions): Observable<FolderResponse> {
-        return this.createFolderWithHttpInfo(folderRequest, _options).pipe(map((apiResponse: HttpInfo<FolderResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific folder.
-     * Delete a folder
-     * @param folderId The unique identifier of the folder
-     */
-    public deleteFolderWithHttpInfo(folderId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteFolder(folderId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteFolderWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific folder.
-     * Delete a folder
-     * @param folderId The unique identifier of the folder
-     */
-    public deleteFolder(folderId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteFolderWithHttpInfo(folderId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all folders for your user.
-     * List of the folders
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listFoldersWithHttpInfo(fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedFolderListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listFolders(fields, id, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listFoldersWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all folders for your user.
-     * List of the folders
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listFolders(fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedFolderListResponseList> {
-        return this.listFoldersWithHttpInfo(fields, id, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedFolderListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing folder without affecting other fields.
-     * Partially update a folder
-     * @param folderId The unique identifier of the folder
-     * @param [patchedFolderRequest]
-     */
-    public partialUpdateFolderWithHttpInfo(folderId: number, patchedFolderRequest?: PatchedFolderRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FolderResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateFolder(folderId, patchedFolderRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateFolderWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing folder without affecting other fields.
-     * Partially update a folder
-     * @param folderId The unique identifier of the folder
-     * @param [patchedFolderRequest]
-     */
-    public partialUpdateFolder(folderId: number, patchedFolderRequest?: PatchedFolderRequest, _options?: ConfigurationOptions): Observable<FolderResponse> {
-        return this.partialUpdateFolderWithHttpInfo(folderId, patchedFolderRequest, _options).pipe(map((apiResponse: HttpInfo<FolderResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific folder.
-     * Retrieve details from a folder
-     * @param folderId The unique identifier of the folder
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveFolderWithHttpInfo(folderId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<FolderResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveFolder(folderId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveFolderWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific folder.
-     * Retrieve details from a folder
-     * @param folderId The unique identifier of the folder
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveFolder(folderId: number, fields?: string, _options?: ConfigurationOptions): Observable<FolderResponse> {
-        return this.retrieveFolderWithHttpInfo(folderId, fields, _options).pipe(map((apiResponse: HttpInfo<FolderResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing folder. This replaces the entire folder with the new data provided.
-     * Update a folder
-     * @param folderId The unique identifier of the folder
-     * @param folderRequest
-     */
-    public updateFolderWithHttpInfo(folderId: number, folderRequest: FolderRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FolderResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateFolder(folderId, folderRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateFolderWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing folder. This replaces the entire folder with the new data provided.
-     * Update a folder
-     * @param folderId The unique identifier of the folder
-     * @param folderRequest
-     */
-    public updateFolder(folderId: number, folderRequest: FolderRequest, _options?: ConfigurationOptions): Observable<FolderResponse> {
-        return this.updateFolderWithHttpInfo(folderId, folderRequest, _options).pipe(map((apiResponse: HttpInfo<FolderResponse>) => apiResponse.data));
-    }
-
-}
-
-import { MetricsLibraryReportsApiRequestFactory, MetricsLibraryReportsApiResponseProcessor} from "../apis/MetricsLibraryReportsApi";
-export class ObservableMetricsLibraryReportsApi {
-    private requestFactory: MetricsLibraryReportsApiRequestFactory;
-    private responseProcessor: MetricsLibraryReportsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: MetricsLibraryReportsApiRequestFactory,
-        responseProcessor?: MetricsLibraryReportsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new MetricsLibraryReportsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new MetricsLibraryReportsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new library report in a given scope.
-     * Create a new library report
-     * @param libraryReportRequest
-     */
-    public createLibraryReportWithHttpInfo(libraryReportRequest: LibraryReportRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ReportResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createLibraryReport(libraryReportRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createLibraryReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new library report in a given scope.
-     * Create a new library report
-     * @param libraryReportRequest
-     */
-    public createLibraryReport(libraryReportRequest: LibraryReportRequest, _options?: ConfigurationOptions): Observable<ReportResponse> {
-        return this.createLibraryReportWithHttpInfo(libraryReportRequest, _options).pipe(map((apiResponse: HttpInfo<ReportResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific library report.
-     * Delete a library report
-     * @param libraryReportId The unique identifier of the library report
-     */
-    public deleteLibraryReportWithHttpInfo(libraryReportId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteLibraryReport(libraryReportId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteLibraryReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific library report.
-     * Delete a library report
-     * @param libraryReportId The unique identifier of the library report
-     */
-    public deleteLibraryReport(libraryReportId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteLibraryReportWithHttpInfo(libraryReportId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all library reports for your user.
-     * List of library reports
-     * @param [aggregationType] Filter by aggregation type (accepts comma-separated values).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [type] Filter by type (accepts comma-separated values).
-     */
-    public listLibraryReportsWithHttpInfo(aggregationType?: string, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, type?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedReportListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listLibraryReports(aggregationType, fields, id, name, ordering, page, pageSize, search, type, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listLibraryReportsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all library reports for your user.
-     * List of library reports
-     * @param [aggregationType] Filter by aggregation type (accepts comma-separated values).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [type] Filter by type (accepts comma-separated values).
-     */
-    public listLibraryReports(aggregationType?: string, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, type?: string, _options?: ConfigurationOptions): Observable<PaginatedReportListResponseList> {
-        return this.listLibraryReportsWithHttpInfo(aggregationType, fields, id, name, ordering, page, pageSize, search, type, _options).pipe(map((apiResponse: HttpInfo<PaginatedReportListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific library report.
-     * Retrieve details from a library report
-     * @param libraryReportId The unique identifier of the library report
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveLibraryReportWithHttpInfo(libraryReportId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ReportResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveLibraryReport(libraryReportId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveLibraryReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific library report.
-     * Retrieve details from a library report
-     * @param libraryReportId The unique identifier of the library report
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveLibraryReport(libraryReportId: number, fields?: string, _options?: ConfigurationOptions): Observable<ReportResponse> {
-        return this.retrieveLibraryReportWithHttpInfo(libraryReportId, fields, _options).pipe(map((apiResponse: HttpInfo<ReportResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing library report. This replaces the entire report with the new data provided.
-     * Update a library report
-     * @param libraryReportId The unique identifier of the library report
-     * @param libraryReportRequest
-     */
-    public updateLibraryReportWithHttpInfo(libraryReportId: number, libraryReportRequest: LibraryReportRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ReportResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateLibraryReport(libraryReportId, libraryReportRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateLibraryReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing library report. This replaces the entire report with the new data provided.
-     * Update a library report
-     * @param libraryReportId The unique identifier of the library report
-     * @param libraryReportRequest
-     */
-    public updateLibraryReport(libraryReportId: number, libraryReportRequest: LibraryReportRequest, _options?: ConfigurationOptions): Observable<ReportResponse> {
-        return this.updateLibraryReportWithHttpInfo(libraryReportId, libraryReportRequest, _options).pipe(map((apiResponse: HttpInfo<ReportResponse>) => apiResponse.data));
-    }
-
-}
-
-import { MetricsRecommendationsApiRequestFactory, MetricsRecommendationsApiResponseProcessor} from "../apis/MetricsRecommendationsApi";
-export class ObservableMetricsRecommendationsApi {
-    private requestFactory: MetricsRecommendationsApiRequestFactory;
-    private responseProcessor: MetricsRecommendationsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: MetricsRecommendationsApiRequestFactory,
-        responseProcessor?: MetricsRecommendationsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new MetricsRecommendationsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new MetricsRecommendationsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new recommendation.
-     * Create a new recommendation
-     * @param recommendationRequest
-     */
-    public createRecommendationWithHttpInfo(recommendationRequest: RecommendationRequest, _options?: ConfigurationOptions): Observable<HttpInfo<FolderResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createRecommendation(recommendationRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createRecommendationWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new recommendation.
-     * Create a new recommendation
-     * @param recommendationRequest
-     */
-    public createRecommendation(recommendationRequest: RecommendationRequest, _options?: ConfigurationOptions): Observable<FolderResponse> {
-        return this.createRecommendationWithHttpInfo(recommendationRequest, _options).pipe(map((apiResponse: HttpInfo<FolderResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific recommendation.
-     * Delete a recommendation
-     * @param recommendationId The unique identifier of the recommendation
-     */
-    public deleteRecommendationWithHttpInfo(recommendationId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteRecommendation(recommendationId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteRecommendationWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific recommendation.
-     * Delete a recommendation
-     * @param recommendationId The unique identifier of the recommendation
-     */
-    public deleteRecommendation(recommendationId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteRecommendationWithHttpInfo(recommendationId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all recommendations for your user.
-     * List of the recommendations
-     * @param [dashboard] Filter by dashboard ID (accepts comma-separated values).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by recommendation ID (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listRecommendationsWithHttpInfo(dashboard?: string, fields?: string, id?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedFolderListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listRecommendations(dashboard, fields, id, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listRecommendationsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all recommendations for your user.
-     * List of the recommendations
-     * @param [dashboard] Filter by dashboard ID (accepts comma-separated values).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by recommendation ID (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listRecommendations(dashboard?: string, fields?: string, id?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedFolderListResponseList> {
-        return this.listRecommendationsWithHttpInfo(dashboard, fields, id, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedFolderListResponseList>) => apiResponse.data));
-    }
-
-}
-
-import { MetricsReportsApiRequestFactory, MetricsReportsApiResponseProcessor} from "../apis/MetricsReportsApi";
-export class ObservableMetricsReportsApi {
-    private requestFactory: MetricsReportsApiRequestFactory;
-    private responseProcessor: MetricsReportsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: MetricsReportsApiRequestFactory,
-        responseProcessor?: MetricsReportsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new MetricsReportsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new MetricsReportsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new report in a given scope.
-     * Create a new report
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param reportRequest
-     */
-    public createReportWithHttpInfo(dashboardId: number, folderId: number, rowId: number, reportRequest: ReportRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ReportResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createReport(dashboardId, folderId, rowId, reportRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new report in a given scope.
-     * Create a new report
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param reportRequest
-     */
-    public createReport(dashboardId: number, folderId: number, rowId: number, reportRequest: ReportRequest, _options?: ConfigurationOptions): Observable<ReportResponse> {
-        return this.createReportWithHttpInfo(dashboardId, folderId, rowId, reportRequest, _options).pipe(map((apiResponse: HttpInfo<ReportResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific report.
-     * Delete a report
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param reportId The unique identifier of the report
-     * @param rowId The unique identifier of the row
-     */
-    public deleteReportWithHttpInfo(dashboardId: number, folderId: number, reportId: number, rowId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteReport(dashboardId, folderId, reportId, rowId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific report.
-     * Delete a report
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param reportId The unique identifier of the report
-     * @param rowId The unique identifier of the row
-     */
-    public deleteReport(dashboardId: number, folderId: number, reportId: number, rowId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteReportWithHttpInfo(dashboardId, folderId, reportId, rowId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all reports for your user.
-     * List of reports
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param [aggregationType] Filter by aggregation type (accepts comma-separated values).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [type] Filter by type (accepts comma-separated values).
-     */
-    public listReportsWithHttpInfo(dashboardId: number, folderId: number, rowId: number, aggregationType?: string, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, type?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedReportListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listReports(dashboardId, folderId, rowId, aggregationType, fields, id, name, ordering, page, pageSize, search, type, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listReportsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all reports for your user.
-     * List of reports
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param [aggregationType] Filter by aggregation type (accepts comma-separated values).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [type] Filter by type (accepts comma-separated values).
-     */
-    public listReports(dashboardId: number, folderId: number, rowId: number, aggregationType?: string, fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, type?: string, _options?: ConfigurationOptions): Observable<PaginatedReportListResponseList> {
-        return this.listReportsWithHttpInfo(dashboardId, folderId, rowId, aggregationType, fields, id, name, ordering, page, pageSize, search, type, _options).pipe(map((apiResponse: HttpInfo<PaginatedReportListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Reorder all reports for a specific Row.
-     * Ordering reports in row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param orderRequest
-     */
-    public orderingReportWithHttpInfo(dashboardId: number, folderId: number, rowId: number, orderRequest: OrderRequest, _options?: ConfigurationOptions): Observable<HttpInfo<OrderResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.orderingReport(dashboardId, folderId, rowId, orderRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.orderingReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Reorder all reports for a specific Row.
-     * Ordering reports in row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param orderRequest
-     */
-    public orderingReport(dashboardId: number, folderId: number, rowId: number, orderRequest: OrderRequest, _options?: ConfigurationOptions): Observable<OrderResponse> {
-        return this.orderingReportWithHttpInfo(dashboardId, folderId, rowId, orderRequest, _options).pipe(map((apiResponse: HttpInfo<OrderResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific report.
-     * Retrieve details from a report
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param reportId The unique identifier of the report
-     * @param rowId The unique identifier of the row
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveReportWithHttpInfo(dashboardId: number, folderId: number, reportId: number, rowId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ReportResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveReport(dashboardId, folderId, reportId, rowId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific report.
-     * Retrieve details from a report
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param reportId The unique identifier of the report
-     * @param rowId The unique identifier of the row
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveReport(dashboardId: number, folderId: number, reportId: number, rowId: number, fields?: string, _options?: ConfigurationOptions): Observable<ReportResponse> {
-        return this.retrieveReportWithHttpInfo(dashboardId, folderId, reportId, rowId, fields, _options).pipe(map((apiResponse: HttpInfo<ReportResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing report. This replaces the entire report with the new data provided.
-     * Update a report
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param reportId The unique identifier of the report
-     * @param rowId The unique identifier of the row
-     * @param reportRequest
-     */
-    public updateReportWithHttpInfo(dashboardId: number, folderId: number, reportId: number, rowId: number, reportRequest: ReportRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ReportResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateReport(dashboardId, folderId, reportId, rowId, reportRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateReportWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing report. This replaces the entire report with the new data provided.
-     * Update a report
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param reportId The unique identifier of the report
-     * @param rowId The unique identifier of the row
-     * @param reportRequest
-     */
-    public updateReport(dashboardId: number, folderId: number, reportId: number, rowId: number, reportRequest: ReportRequest, _options?: ConfigurationOptions): Observable<ReportResponse> {
-        return this.updateReportWithHttpInfo(dashboardId, folderId, reportId, rowId, reportRequest, _options).pipe(map((apiResponse: HttpInfo<ReportResponse>) => apiResponse.data));
-    }
-
-}
-
-import { MetricsRowsApiRequestFactory, MetricsRowsApiResponseProcessor} from "../apis/MetricsRowsApi";
-export class ObservableMetricsRowsApi {
-    private requestFactory: MetricsRowsApiRequestFactory;
-    private responseProcessor: MetricsRowsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: MetricsRowsApiRequestFactory,
-        responseProcessor?: MetricsRowsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new MetricsRowsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new MetricsRowsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new row in dashboard.
-     * Create a new row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowRequest
-     */
-    public createRowWithHttpInfo(dashboardId: number, folderId: number, rowRequest: RowRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RowResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createRow(dashboardId, folderId, rowRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createRowWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new row in dashboard.
-     * Create a new row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowRequest
-     */
-    public createRow(dashboardId: number, folderId: number, rowRequest: RowRequest, _options?: ConfigurationOptions): Observable<RowResponse> {
-        return this.createRowWithHttpInfo(dashboardId, folderId, rowRequest, _options).pipe(map((apiResponse: HttpInfo<RowResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific row.
-     * Delete a row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     */
-    public deleteRowWithHttpInfo(dashboardId: number, folderId: number, rowId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteRow(dashboardId, folderId, rowId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteRowWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific row.
-     * Delete a row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     */
-    public deleteRow(dashboardId: number, folderId: number, rowId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteRowWithHttpInfo(dashboardId, folderId, rowId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all rows in dashboards.
-     * List of the rows
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [title] Filter by title (case-insensitive, partial match).
-     */
-    public listRowsWithHttpInfo(dashboardId: number, folderId: number, fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, search?: string, title?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedRowListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listRows(dashboardId, folderId, fields, id, ordering, page, pageSize, search, title, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listRowsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all rows in dashboards.
-     * List of the rows
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [title] Filter by title (case-insensitive, partial match).
-     */
-    public listRows(dashboardId: number, folderId: number, fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, search?: string, title?: string, _options?: ConfigurationOptions): Observable<PaginatedRowListResponseList> {
-        return this.listRowsWithHttpInfo(dashboardId, folderId, fields, id, ordering, page, pageSize, search, title, _options).pipe(map((apiResponse: HttpInfo<PaginatedRowListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Reorder all rows for a specific Dahsboard.
-     * Ordering rows in dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param orderRequest
-     */
-    public orderingRowWithHttpInfo(dashboardId: number, folderId: number, orderRequest: OrderRequest, _options?: ConfigurationOptions): Observable<HttpInfo<OrderResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.orderingRow(dashboardId, folderId, orderRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.orderingRowWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Reorder all rows for a specific Dahsboard.
-     * Ordering rows in dashboard
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param orderRequest
-     */
-    public orderingRow(dashboardId: number, folderId: number, orderRequest: OrderRequest, _options?: ConfigurationOptions): Observable<OrderResponse> {
-        return this.orderingRowWithHttpInfo(dashboardId, folderId, orderRequest, _options).pipe(map((apiResponse: HttpInfo<OrderResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific row.
-     * Retrieve details from a row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveRowWithHttpInfo(dashboardId: number, folderId: number, rowId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<RowResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveRow(dashboardId, folderId, rowId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveRowWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific row.
-     * Retrieve details from a row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveRow(dashboardId: number, folderId: number, rowId: number, fields?: string, _options?: ConfigurationOptions): Observable<RowResponse> {
-        return this.retrieveRowWithHttpInfo(dashboardId, folderId, rowId, fields, _options).pipe(map((apiResponse: HttpInfo<RowResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing row. 
-     * Update a row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param rowRequest
-     */
-    public updateRowWithHttpInfo(dashboardId: number, folderId: number, rowId: number, rowRequest: RowRequest, _options?: ConfigurationOptions): Observable<HttpInfo<RowResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateRow(dashboardId, folderId, rowId, rowRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateRowWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing row. 
-     * Update a row
-     * @param dashboardId The unique identifier of the dashboard
-     * @param folderId The unique identifier of the folder
-     * @param rowId The unique identifier of the row
-     * @param rowRequest
-     */
-    public updateRow(dashboardId: number, folderId: number, rowId: number, rowRequest: RowRequest, _options?: ConfigurationOptions): Observable<RowResponse> {
-        return this.updateRowWithHttpInfo(dashboardId, folderId, rowId, rowRequest, _options).pipe(map((apiResponse: HttpInfo<RowResponse>) => apiResponse.data));
-    }
-
-}
-
-import { NetworkListVersionsApiRequestFactory, NetworkListVersionsApiResponseProcessor} from "../apis/NetworkListVersionsApi";
-export class ObservableNetworkListVersionsApi {
-    private requestFactory: NetworkListVersionsApiRequestFactory;
-    private responseProcessor: NetworkListVersionsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: NetworkListVersionsApiRequestFactory,
-        responseProcessor?: NetworkListVersionsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new NetworkListVersionsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new NetworkListVersionsApiResponseProcessor();
-    }
-
-    /**
-     * Archive a ready version.
-     * Archive a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveNetworkListVersionWithHttpInfo(networkListId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.archiveNetworkListVersion(networkListId, versionId, versionArchiveRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.archiveNetworkListVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Archive a ready version.
-     * Archive a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [versionArchiveRequest]
-     */
-    public archiveNetworkListVersion(networkListId: number, versionId: string, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.archiveNetworkListVersionWithHttpInfo(networkListId, versionId, versionArchiveRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildNetworkListVersionWithHttpInfo(networkListId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.buildNetworkListVersion(networkListId, versionId, versionBuildRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.buildNetworkListVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [versionBuildRequest]
-     */
-    public buildNetworkListVersion(networkListId: number, versionId: string, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.buildNetworkListVersionWithHttpInfo(networkListId, versionId, versionBuildRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a Network List version build
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
-     */
-    public cancelNetworkListVersionBuildWithHttpInfo(networkListId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.cancelNetworkListVersionBuild(networkListId, versionId, versionCancelRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.cancelNetworkListVersionBuildWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a Network List version build
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCancelRequest]
-     */
-    public cancelNetworkListVersionBuild(networkListId: number, versionId: string, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.cancelNetworkListVersionBuildWithHttpInfo(networkListId, versionId, versionCancelRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new version by cloning.
-     * Create a new Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param [versionCreateRequest]
-     */
-    public createNetworkListVersionWithHttpInfo(networkListId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createNetworkListVersion(networkListId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createNetworkListVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new version by cloning.
-     * Create a new Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param [versionCreateRequest]
-     */
-    public createNetworkListVersion(networkListId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.createNetworkListVersionWithHttpInfo(networkListId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteNetworkListVersionWithHttpInfo(networkListId: number, versionId: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteNetworkListVersion(networkListId, versionId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteNetworkListVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     */
-    public deleteNetworkListVersion(networkListId: number, versionId: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.deleteNetworkListVersionWithHttpInfo(networkListId, versionId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * List all versions of a specific Network List.
-     * List Network List versions
-     * @param networkListId The ID of the Network List resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listNetworkListVersionsWithHttpInfo(networkListId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listNetworkListVersions(networkListId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listNetworkListVersionsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all versions of a specific Network List.
-     * List Network List versions
-     * @param networkListId The ID of the Network List resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listNetworkListVersions(networkListId: number, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.listNetworkListVersionsWithHttpInfo(networkListId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Partially update a draft version.
-     * Partially update a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateNetworkListVersionWithHttpInfo(networkListId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateNetworkListVersion(networkListId, versionId, patchedVersionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateNetworkListVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Partially update a draft version.
-     * Partially update a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateNetworkListVersion(networkListId: number, versionId: string, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.partialUpdateNetworkListVersionWithHttpInfo(networkListId, versionId, patchedVersionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific version.
-     * Retrieve a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNetworkListVersionWithHttpInfo(networkListId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveNetworkListVersion(networkListId, versionId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveNetworkListVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific version.
-     * Retrieve a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNetworkListVersion(networkListId: number, versionId: string, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.retrieveNetworkListVersionWithHttpInfo(networkListId, versionId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Update a draft version.
-     * Update a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateNetworkListVersionWithHttpInfo(networkListId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateNetworkListVersion(networkListId, versionId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateNetworkListVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update a draft version.
-     * Update a Network List version
-     * @param networkListId The ID of the Network List resource.
-     * @param versionId The identifier of the version.
-     * @param [versionCreateRequest]
-     */
-    public updateNetworkListVersion(networkListId: number, versionId: string, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.updateNetworkListVersionWithHttpInfo(networkListId, versionId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-}
-
 import { NetworkListsApiRequestFactory, NetworkListsApiResponseProcessor} from "../apis/NetworkListsApi";
 export class ObservableNetworkListsApi {
     private requestFactory: NetworkListsApiRequestFactory;
@@ -15414,6 +6020,40 @@ export class ObservableNetworkListsApi {
     }
 
     /**
+     * List all IP addresses of the Azion Origin Shield Network List.
+     * List Origin Shield IPs
+     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
+     */
+    public listOriginShieldIpsWithHttpInfo(fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<NetworkListOriginShieldIPsResponse>> {
+        const _config = mergeConfiguration(this.configuration, _options);
+
+        const requestContextPromise = this.requestFactory.listOriginShieldIps(fields, _config);
+        // build promise chain
+        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
+        for (const middleware of _config.middleware) {
+            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
+        }
+
+        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
+            pipe(mergeMap((response: ResponseContext) => {
+                let middlewarePostObservable = of(response);
+                for (const middleware of _config.middleware.reverse()) {
+                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
+                }
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listOriginShieldIpsWithHttpInfo(rsp)));
+            }));
+    }
+
+    /**
+     * List all IP addresses of the Azion Origin Shield Network List.
+     * List Origin Shield IPs
+     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
+     */
+    public listOriginShieldIps(fields?: string, _options?: ConfigurationOptions): Observable<NetworkListOriginShieldIPsResponse> {
+        return this.listOriginShieldIpsWithHttpInfo(fields, _options).pipe(map((apiResponse: HttpInfo<NetworkListOriginShieldIPsResponse>) => apiResponse.data));
+    }
+
+    /**
      * Update one or more fields of an existing Network List without affecting other fields.
      * Partially update a Network List
      * @param networkListId A unique integer value identifying the network list.
@@ -15527,1716 +6167,6 @@ export class ObservableNetworkListsApi {
 
 }
 
-import { OrchestratorNodeGroupsApiRequestFactory, OrchestratorNodeGroupsApiResponseProcessor} from "../apis/OrchestratorNodeGroupsApi";
-export class ObservableOrchestratorNodeGroupsApi {
-    private requestFactory: OrchestratorNodeGroupsApiRequestFactory;
-    private responseProcessor: OrchestratorNodeGroupsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: OrchestratorNodeGroupsApiRequestFactory,
-        responseProcessor?: OrchestratorNodeGroupsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new OrchestratorNodeGroupsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new OrchestratorNodeGroupsApiResponseProcessor();
-    }
-
-    /**
-     * Create a bind between Node and Group.
-     * Bind Node Group
-     * @param nodeId
-     * @param [nodeGroupsByIdRequest]
-     */
-    public bindNodeGroupWithHttpInfo(nodeId: number, nodeGroupsByIdRequest?: NodeGroupsByIdRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncNodeGroupsById>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.bindNodeGroup(nodeId, nodeGroupsByIdRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.bindNodeGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a bind between Node and Group.
-     * Bind Node Group
-     * @param nodeId
-     * @param [nodeGroupsByIdRequest]
-     */
-    public bindNodeGroup(nodeId: number, nodeGroupsByIdRequest?: NodeGroupsByIdRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncNodeGroupsById> {
-        return this.bindNodeGroupWithHttpInfo(nodeId, nodeGroupsByIdRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncNodeGroupsById>) => apiResponse.data));
-    }
-
-    /**
-     * Create an Node Group.
-     * Create Node Group
-     * @param nodeGroupsRequest
-     */
-    public createNodeGroupWithHttpInfo(nodeGroupsRequest: NodeGroupsRequest, _options?: ConfigurationOptions): Observable<HttpInfo<NodeGroups>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createNodeGroup(nodeGroupsRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createNodeGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create an Node Group.
-     * Create Node Group
-     * @param nodeGroupsRequest
-     */
-    public createNodeGroup(nodeGroupsRequest: NodeGroupsRequest, _options?: ConfigurationOptions): Observable<NodeGroups> {
-        return this.createNodeGroupWithHttpInfo(nodeGroupsRequest, _options).pipe(map((apiResponse: HttpInfo<NodeGroups>) => apiResponse.data));
-    }
-
-    /**
-     * List all Groups of an Node.
-     * List Node Groups
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listNodeGroupsWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedNodeGroupsList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listNodeGroups(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listNodeGroupsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Groups of an Node.
-     * List Node Groups
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listNodeGroups(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedNodeGroupsList> {
-        return this.listNodeGroupsWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedNodeGroupsList>) => apiResponse.data));
-    }
-
-    /**
-     * List all Groups of an Node.
-     * List Node Groups by id
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listNodeGroupsByIDWithHttpInfo(nodeId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedNodeGroupsByIdList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listNodeGroupsByID(nodeId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listNodeGroupsByIDWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Groups of an Node.
-     * List Node Groups by id
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listNodeGroupsByID(nodeId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedNodeGroupsByIdList> {
-        return this.listNodeGroupsByIDWithHttpInfo(nodeId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedNodeGroupsByIdList>) => apiResponse.data));
-    }
-
-    /**
-     * Remove an Node Group.
-     * Remove Node Group
-     * @param groupId
-     */
-    public removeNodeGroupWithHttpInfo(groupId: number, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.removeNodeGroup(groupId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.removeNodeGroupWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Remove an Node Group.
-     * Remove Node Group
-     * @param groupId
-     */
-    public removeNodeGroup(groupId: number, _options?: ConfigurationOptions): Observable<void> {
-        return this.removeNodeGroupWithHttpInfo(groupId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-}
-
-import { OrchestratorNodeServicesApiRequestFactory, OrchestratorNodeServicesApiResponseProcessor} from "../apis/OrchestratorNodeServicesApi";
-export class ObservableOrchestratorNodeServicesApi {
-    private requestFactory: OrchestratorNodeServicesApiRequestFactory;
-    private responseProcessor: OrchestratorNodeServicesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: OrchestratorNodeServicesApiRequestFactory,
-        responseProcessor?: OrchestratorNodeServicesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new OrchestratorNodeServicesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new OrchestratorNodeServicesApiResponseProcessor();
-    }
-
-    /**
-     * Create a bind between Node and Service.
-     * Bind Node Service
-     * @param nodeId
-     * @param nodeServicesRequest
-     */
-    public bindNodeServicesWithHttpInfo(nodeId: number, nodeServicesRequest: NodeServicesRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncNodeServices>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.bindNodeServices(nodeId, nodeServicesRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.bindNodeServicesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a bind between Node and Service.
-     * Bind Node Service
-     * @param nodeId
-     * @param nodeServicesRequest
-     */
-    public bindNodeServices(nodeId: number, nodeServicesRequest: NodeServicesRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncNodeServices> {
-        return this.bindNodeServicesWithHttpInfo(nodeId, nodeServicesRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncNodeServices>) => apiResponse.data));
-    }
-
-    /**
-     * List all Services from an Node.
-     * List Node Services
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listNodeServicesWithHttpInfo(nodeId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedNodeServicesList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listNodeServices(nodeId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listNodeServicesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Services from an Node.
-     * List Node Services
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listNodeServices(nodeId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedNodeServicesList> {
-        return this.listNodeServicesWithHttpInfo(nodeId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedNodeServicesList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific Node Service Bind in your account.
-     * Retrieve details of an Node Service Bind
-     * @param bindId
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNodeServiceBindWithHttpInfo(bindId: number, nodeId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveNodeServiceBind>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveNodeServiceBind(bindId, nodeId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveNodeServiceBindWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Node Service Bind in your account.
-     * Retrieve details of an Node Service Bind
-     * @param bindId
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNodeServiceBind(bindId: number, nodeId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveNodeServiceBind> {
-        return this.retrieveNodeServiceBindWithHttpInfo(bindId, nodeId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveNodeServiceBind>) => apiResponse.data));
-    }
-
-    /**
-     * Remove the bind between Node and Service.
-     * Unbind Node Service
-     * @param bindId
-     * @param nodeId
-     */
-    public unbindNodeServiceWithHttpInfo(bindId: number, nodeId: number, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncDeleteNodeServiceBind>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.unbindNodeService(bindId, nodeId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.unbindNodeServiceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Remove the bind between Node and Service.
-     * Unbind Node Service
-     * @param bindId
-     * @param nodeId
-     */
-    public unbindNodeService(bindId: number, nodeId: number, _options?: ConfigurationOptions): Observable<ResponseAsyncDeleteNodeServiceBind> {
-        return this.unbindNodeServiceWithHttpInfo(bindId, nodeId, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncDeleteNodeServiceBind>) => apiResponse.data));
-    }
-
-}
-
-import { OrchestratorNodesApiRequestFactory, OrchestratorNodesApiResponseProcessor} from "../apis/OrchestratorNodesApi";
-export class ObservableOrchestratorNodesApi {
-    private requestFactory: OrchestratorNodesApiRequestFactory;
-    private responseProcessor: OrchestratorNodesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: OrchestratorNodesApiRequestFactory,
-        responseProcessor?: OrchestratorNodesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new OrchestratorNodesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new OrchestratorNodesApiResponseProcessor();
-    }
-
-    /**
-     * Delete an Node.
-     * Delete an Node
-     * @param nodeId
-     */
-    public deleteNodeWithHttpInfo(nodeId: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncDeleteNodes>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteNode(nodeId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteNodeWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete an Node.
-     * Delete an Node
-     * @param nodeId
-     */
-    public deleteNode(nodeId: string, _options?: ConfigurationOptions): Observable<ResponseAsyncDeleteNodes> {
-        return this.deleteNodeWithHttpInfo(nodeId, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncDeleteNodes>) => apiResponse.data));
-    }
-
-    /**
-     * List all Nodes of your account.
-     * List Nodes
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [hashId] Search by hash_id
-     * @param [name] Search by name
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listNodesWithHttpInfo(fields?: string, hashId?: string, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedNodesList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listNodes(fields, hashId, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listNodesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Nodes of your account.
-     * List Nodes
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [hashId] Search by hash_id
-     * @param [name] Search by name
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listNodes(fields?: string, hashId?: string, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedNodesList> {
-        return this.listNodesWithHttpInfo(fields, hashId, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedNodesList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Node without affecting other fields.
-     * Partially update an Node
-     * @param nodeId
-     * @param [patchedNodesRequest]
-     */
-    public partialUpdateNodeWithHttpInfo(nodeId: string, patchedNodesRequest?: PatchedNodesRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncNodes>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateNode(nodeId, patchedNodesRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateNodeWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Node without affecting other fields.
-     * Partially update an Node
-     * @param nodeId
-     * @param [patchedNodesRequest]
-     */
-    public partialUpdateNode(nodeId: string, patchedNodesRequest?: PatchedNodesRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncNodes> {
-        return this.partialUpdateNodeWithHttpInfo(nodeId, patchedNodesRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncNodes>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Node without affecting other fields.
-     * Partially update an Node
-     * @param nodeId
-     * @param [patchedNodesRequest]
-     */
-    public partialUpdateNode2WithHttpInfo(nodeId: number, patchedNodesRequest?: PatchedNodesRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncNodes>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateNode2(nodeId, patchedNodesRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateNode2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Node without affecting other fields.
-     * Partially update an Node
-     * @param nodeId
-     * @param [patchedNodesRequest]
-     */
-    public partialUpdateNode2(nodeId: number, patchedNodesRequest?: PatchedNodesRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncNodes> {
-        return this.partialUpdateNode2WithHttpInfo(nodeId, patchedNodesRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncNodes>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific Node in your account.
-     * Retrieve details of an Node
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNodeWithHttpInfo(nodeId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveNodes>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveNode(nodeId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveNodeWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Node in your account.
-     * Retrieve details of an Node
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNode(nodeId: string, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveNodes> {
-        return this.retrieveNodeWithHttpInfo(nodeId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveNodes>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific Node in your account.
-     * Retrieve details of an Node
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNode2WithHttpInfo(nodeId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveNodes>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveNode2(nodeId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveNode2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Node in your account.
-     * Retrieve details of an Node
-     * @param nodeId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveNode2(nodeId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveNodes> {
-        return this.retrieveNode2WithHttpInfo(nodeId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveNodes>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Node. This replaces the entire Node with the new data provided.
-     * Update an Node
-     * @param nodeId
-     * @param nodesRequest
-     */
-    public updateNodeWithHttpInfo(nodeId: string, nodesRequest: NodesRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncNodes>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateNode(nodeId, nodesRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateNodeWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Node. This replaces the entire Node with the new data provided.
-     * Update an Node
-     * @param nodeId
-     * @param nodesRequest
-     */
-    public updateNode(nodeId: string, nodesRequest: NodesRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncNodes> {
-        return this.updateNodeWithHttpInfo(nodeId, nodesRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncNodes>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Node. This replaces the entire Node with the new data provided.
-     * Update an Node
-     * @param nodeId
-     * @param nodesRequest
-     */
-    public updateNode2WithHttpInfo(nodeId: number, nodesRequest: NodesRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncNodes>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateNode2(nodeId, nodesRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateNode2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Node. This replaces the entire Node with the new data provided.
-     * Update an Node
-     * @param nodeId
-     * @param nodesRequest
-     */
-    public updateNode2(nodeId: number, nodesRequest: NodesRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncNodes> {
-        return this.updateNode2WithHttpInfo(nodeId, nodesRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncNodes>) => apiResponse.data));
-    }
-
-}
-
-import { OrchestratorServiceResourcesApiRequestFactory, OrchestratorServiceResourcesApiResponseProcessor} from "../apis/OrchestratorServiceResourcesApi";
-export class ObservableOrchestratorServiceResourcesApi {
-    private requestFactory: OrchestratorServiceResourcesApiRequestFactory;
-    private responseProcessor: OrchestratorServiceResourcesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: OrchestratorServiceResourcesApiRequestFactory,
-        responseProcessor?: OrchestratorServiceResourcesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new OrchestratorServiceResourcesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new OrchestratorServiceResourcesApiResponseProcessor();
-    }
-
-    /**
-     * Create a Resource on a Service.
-     * Create Service Resource
-     * @param serviceId
-     * @param serviceResourceRequest
-     */
-    public createResourceWithHttpInfo(serviceId: number, serviceResourceRequest: ServiceResourceRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ServiceResource>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createResource(serviceId, serviceResourceRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createResourceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a Resource on a Service.
-     * Create Service Resource
-     * @param serviceId
-     * @param serviceResourceRequest
-     */
-    public createResource(serviceId: number, serviceResourceRequest: ServiceResourceRequest, _options?: ConfigurationOptions): Observable<ServiceResource> {
-        return this.createResourceWithHttpInfo(serviceId, serviceResourceRequest, _options).pipe(map((apiResponse: HttpInfo<ServiceResource>) => apiResponse.data));
-    }
-
-    /**
-     * Delete Resource from your account.
-     * Delete Resource
-     * @param resourceId
-     * @param serviceId
-     */
-    public deleteResourceWithHttpInfo(resourceId: number, serviceId: number, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteResource(resourceId, serviceId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteResourceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete Resource from your account.
-     * Delete Resource
-     * @param resourceId
-     * @param serviceId
-     */
-    public deleteResource(resourceId: number, serviceId: number, _options?: ConfigurationOptions): Observable<void> {
-        return this.deleteResourceWithHttpInfo(resourceId, serviceId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * List all resources of a Service owned by your account.
-     * List Service Resources
-     * @param serviceId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listResourcesOfAServiceWithHttpInfo(serviceId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedServiceResourceList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listResourcesOfAService(serviceId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listResourcesOfAServiceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all resources of a Service owned by your account.
-     * List Service Resources
-     * @param serviceId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listResourcesOfAService(serviceId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedServiceResourceList> {
-        return this.listResourcesOfAServiceWithHttpInfo(serviceId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedServiceResourceList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific Resource in your account.
-     * Retrieve details of a Resource
-     * @param resourceId
-     * @param serviceId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveResourceWithHttpInfo(resourceId: number, serviceId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ServiceResourceId>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveResource(resourceId, serviceId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveResourceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Resource in your account.
-     * Retrieve details of a Resource
-     * @param resourceId
-     * @param serviceId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveResource(resourceId: number, serviceId: number, fields?: string, _options?: ConfigurationOptions): Observable<ServiceResourceId> {
-        return this.retrieveResourceWithHttpInfo(resourceId, serviceId, fields, _options).pipe(map((apiResponse: HttpInfo<ServiceResourceId>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve content of a resource.
-     * Retrieve content of a Resource
-     * @param resourceId
-     * @param serviceId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveResourceContentWithHttpInfo(resourceId: number, serviceId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<Content>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveResourceContent(resourceId, serviceId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveResourceContentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve content of a resource.
-     * Retrieve content of a Resource
-     * @param resourceId
-     * @param serviceId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveResourceContent(resourceId: number, serviceId: number, fields?: string, _options?: ConfigurationOptions): Observable<Content> {
-        return this.retrieveResourceContentWithHttpInfo(resourceId, serviceId, fields, _options).pipe(map((apiResponse: HttpInfo<Content>) => apiResponse.data));
-    }
-
-    /**
-     * Update Resource in your account.
-     * Update Resource
-     * @param resourceId
-     * @param serviceId
-     * @param serviceResourceIdRequest
-     */
-    public updateResourceWithHttpInfo(resourceId: number, serviceId: number, serviceResourceIdRequest: ServiceResourceIdRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ServiceResourceId>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateResource(resourceId, serviceId, serviceResourceIdRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateResourceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update Resource in your account.
-     * Update Resource
-     * @param resourceId
-     * @param serviceId
-     * @param serviceResourceIdRequest
-     */
-    public updateResource(resourceId: number, serviceId: number, serviceResourceIdRequest: ServiceResourceIdRequest, _options?: ConfigurationOptions): Observable<ServiceResourceId> {
-        return this.updateResourceWithHttpInfo(resourceId, serviceId, serviceResourceIdRequest, _options).pipe(map((apiResponse: HttpInfo<ServiceResourceId>) => apiResponse.data));
-    }
-
-    /**
-     * Upload content of a Resource.
-     * Upload content of a Resource
-     * @param resourceId
-     * @param serviceId
-     * @param contentRequest
-     */
-    public uploadResourceContentWithHttpInfo(resourceId: number, serviceId: number, contentRequest: ContentRequest, _options?: ConfigurationOptions): Observable<HttpInfo<Content>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.uploadResourceContent(resourceId, serviceId, contentRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.uploadResourceContentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Upload content of a Resource.
-     * Upload content of a Resource
-     * @param resourceId
-     * @param serviceId
-     * @param contentRequest
-     */
-    public uploadResourceContent(resourceId: number, serviceId: number, contentRequest: ContentRequest, _options?: ConfigurationOptions): Observable<Content> {
-        return this.uploadResourceContentWithHttpInfo(resourceId, serviceId, contentRequest, _options).pipe(map((apiResponse: HttpInfo<Content>) => apiResponse.data));
-    }
-
-}
-
-import { OrchestratorServicesApiRequestFactory, OrchestratorServicesApiResponseProcessor} from "../apis/OrchestratorServicesApi";
-export class ObservableOrchestratorServicesApi {
-    private requestFactory: OrchestratorServicesApiRequestFactory;
-    private responseProcessor: OrchestratorServicesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: OrchestratorServicesApiRequestFactory,
-        responseProcessor?: OrchestratorServicesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new OrchestratorServicesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new OrchestratorServicesApiResponseProcessor();
-    }
-
-    /**
-     * Create an Service.
-     * Create Service
-     * @param [servicesRequest]
-     */
-    public createServiceWithHttpInfo(servicesRequest?: ServicesRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncServices>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createService(servicesRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createServiceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create an Service.
-     * Create Service
-     * @param [servicesRequest]
-     */
-    public createService(servicesRequest?: ServicesRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncServices> {
-        return this.createServiceWithHttpInfo(servicesRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncServices>) => apiResponse.data));
-    }
-
-    /**
-     * Destruction of a specific Service in your account.
-     * Destroy an Service
-     * @param serviceId
-     */
-    public destroyServiceWithHttpInfo(serviceId: number, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncDeleteServices>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.destroyService(serviceId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.destroyServiceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Destruction of a specific Service in your account.
-     * Destroy an Service
-     * @param serviceId
-     */
-    public destroyService(serviceId: number, _options?: ConfigurationOptions): Observable<ResponseAsyncDeleteServices> {
-        return this.destroyServiceWithHttpInfo(serviceId, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncDeleteServices>) => apiResponse.data));
-    }
-
-    /**
-     * Get the list of Services of your account.
-     * List Services
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [name] Search by name
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     */
-    public listServicesWithHttpInfo(fields?: string, name?: string, ordering?: string, page?: number, pageSize?: number, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedServicesList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listServices(fields, name, ordering, page, pageSize, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listServicesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Get the list of Services of your account.
-     * List Services
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [name] Search by name
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     */
-    public listServices(fields?: string, name?: string, ordering?: string, page?: number, pageSize?: number, _options?: ConfigurationOptions): Observable<PaginatedServicesList> {
-        return this.listServicesWithHttpInfo(fields, name, ordering, page, pageSize, _options).pipe(map((apiResponse: HttpInfo<PaginatedServicesList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Service without affecting other fields.
-     * Partially update an Service
-     * @param serviceId
-     * @param [patchedServicesRequest]
-     */
-    public partialUpdateServiceWithHttpInfo(serviceId: number, patchedServicesRequest?: PatchedServicesRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncServices>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateService(serviceId, patchedServicesRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateServiceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Service without affecting other fields.
-     * Partially update an Service
-     * @param serviceId
-     * @param [patchedServicesRequest]
-     */
-    public partialUpdateService(serviceId: number, patchedServicesRequest?: PatchedServicesRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncServices> {
-        return this.partialUpdateServiceWithHttpInfo(serviceId, patchedServicesRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncServices>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific Service in your account.
-     * Retrieve details of an Service
-     * @param serviceId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveServiceWithHttpInfo(serviceId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrieveServices>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveService(serviceId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveServiceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Service in your account.
-     * Retrieve details of an Service
-     * @param serviceId
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveService(serviceId: number, fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrieveServices> {
-        return this.retrieveServiceWithHttpInfo(serviceId, fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrieveServices>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Service replacing all fields.
-     * Update an Service
-     * @param serviceId
-     * @param [servicesRequest]
-     */
-    public updateServiceWithHttpInfo(serviceId: string, servicesRequest?: ServicesRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseAsyncServices>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateService(serviceId, servicesRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateServiceWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Service replacing all fields.
-     * Update an Service
-     * @param serviceId
-     * @param [servicesRequest]
-     */
-    public updateService(serviceId: string, servicesRequest?: ServicesRequest, _options?: ConfigurationOptions): Observable<ResponseAsyncServices> {
-        return this.updateServiceWithHttpInfo(serviceId, servicesRequest, _options).pipe(map((apiResponse: HttpInfo<ResponseAsyncServices>) => apiResponse.data));
-    }
-
-}
-
-import { PolicyLockoutPolicyApiRequestFactory, PolicyLockoutPolicyApiResponseProcessor} from "../apis/PolicyLockoutPolicyApi";
-export class ObservablePolicyLockoutPolicyApi {
-    private requestFactory: PolicyLockoutPolicyApiRequestFactory;
-    private responseProcessor: PolicyLockoutPolicyApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: PolicyLockoutPolicyApiRequestFactory,
-        responseProcessor?: PolicyLockoutPolicyApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new PolicyLockoutPolicyApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new PolicyLockoutPolicyApiResponseProcessor();
-    }
-
-    /**
-     * Get Lockout Policy for the current account.
-     * Get Lockout Policy
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveLockoutPolicyWithHttpInfo(fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<LockoutPolicyResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveLockoutPolicy(fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveLockoutPolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Get Lockout Policy for the current account.
-     * Get Lockout Policy
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveLockoutPolicy(fields?: string, _options?: ConfigurationOptions): Observable<LockoutPolicyResponse> {
-        return this.retrieveLockoutPolicyWithHttpInfo(fields, _options).pipe(map((apiResponse: HttpInfo<LockoutPolicyResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Put Lockout Policy for the current account.
-     * Put Lockout Policy
-     * @param lockoutPolicyRequest
-     */
-    public updateLockoutPolicyWithHttpInfo(lockoutPolicyRequest: LockoutPolicyRequest, _options?: ConfigurationOptions): Observable<HttpInfo<LockoutPolicyResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateLockoutPolicy(lockoutPolicyRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateLockoutPolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Put Lockout Policy for the current account.
-     * Put Lockout Policy
-     * @param lockoutPolicyRequest
-     */
-    public updateLockoutPolicy(lockoutPolicyRequest: LockoutPolicyRequest, _options?: ConfigurationOptions): Observable<LockoutPolicyResponse> {
-        return this.updateLockoutPolicyWithHttpInfo(lockoutPolicyRequest, _options).pipe(map((apiResponse: HttpInfo<LockoutPolicyResponse>) => apiResponse.data));
-    }
-
-}
-
-import { PolicyPoliciesApiRequestFactory, PolicyPoliciesApiResponseProcessor} from "../apis/PolicyPoliciesApi";
-export class ObservablePolicyPoliciesApi {
-    private requestFactory: PolicyPoliciesApiRequestFactory;
-    private responseProcessor: PolicyPoliciesApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: PolicyPoliciesApiRequestFactory,
-        responseProcessor?: PolicyPoliciesApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new PolicyPoliciesApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new PolicyPoliciesApiResponseProcessor();
-    }
-
-    /**
-     * Create a new policy for your account.
-     * Create a new policy
-     * @param policyRequest
-     */
-    public createPolicyWithHttpInfo(policyRequest: PolicyRequest, _options?: ConfigurationOptions): Observable<HttpInfo<PolicyResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createPolicy(policyRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createPolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new policy for your account.
-     * Create a new policy
-     * @param policyRequest
-     */
-    public createPolicy(policyRequest: PolicyRequest, _options?: ConfigurationOptions): Observable<PolicyResponse> {
-        return this.createPolicyWithHttpInfo(policyRequest, _options).pipe(map((apiResponse: HttpInfo<PolicyResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific policy from your account.
-     * Delete a policy
-     * @param policyId A unique integer value identifying the policy.
-     */
-    public deletePolicyWithHttpInfo(policyId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deletePolicy(policyId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deletePolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific policy from your account.
-     * Delete a policy
-     * @param policyId A unique integer value identifying the policy.
-     */
-    public deletePolicy(policyId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deletePolicyWithHttpInfo(policyId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all your account policies.
-     * List of account policies
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listPolicyWithHttpInfo(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedPolicyList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listPolicy(fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listPolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all your account policies.
-     * List of account policies
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listPolicy(fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedPolicyList> {
-        return this.listPolicyWithHttpInfo(fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedPolicyList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing policy without affecting other fields.
-     * Partially update a policy
-     * @param policyId A unique integer value identifying the policy.
-     * @param [patchedPolicyRequest]
-     */
-    public partialUpdatePolicyWithHttpInfo(policyId: number, patchedPolicyRequest?: PatchedPolicyRequest, _options?: ConfigurationOptions): Observable<HttpInfo<PolicyResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdatePolicy(policyId, patchedPolicyRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdatePolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing policy without affecting other fields.
-     * Partially update a policy
-     * @param policyId A unique integer value identifying the policy.
-     * @param [patchedPolicyRequest]
-     */
-    public partialUpdatePolicy(policyId: number, patchedPolicyRequest?: PatchedPolicyRequest, _options?: ConfigurationOptions): Observable<PolicyResponse> {
-        return this.partialUpdatePolicyWithHttpInfo(policyId, patchedPolicyRequest, _options).pipe(map((apiResponse: HttpInfo<PolicyResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific policy from your account.
-     * Retrieve details from a policy
-     * @param policyId A unique integer value identifying the policy.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrievePolicyWithHttpInfo(policyId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PolicyResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrievePolicy(policyId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrievePolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific policy from your account.
-     * Retrieve details from a policy
-     * @param policyId A unique integer value identifying the policy.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrievePolicy(policyId: number, fields?: string, _options?: ConfigurationOptions): Observable<PolicyResponse> {
-        return this.retrievePolicyWithHttpInfo(policyId, fields, _options).pipe(map((apiResponse: HttpInfo<PolicyResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing policy. This replaces all policy rules with the new data provided.
-     * Update a policy
-     * @param policyId A unique integer value identifying the policy.
-     * @param policyRequest
-     */
-    public updatePolicyWithHttpInfo(policyId: number, policyRequest: PolicyRequest, _options?: ConfigurationOptions): Observable<HttpInfo<PolicyResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updatePolicy(policyId, policyRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updatePolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing policy. This replaces all policy rules with the new data provided.
-     * Update a policy
-     * @param policyId A unique integer value identifying the policy.
-     * @param policyRequest
-     */
-    public updatePolicy(policyId: number, policyRequest: PolicyRequest, _options?: ConfigurationOptions): Observable<PolicyResponse> {
-        return this.updatePolicyWithHttpInfo(policyId, policyRequest, _options).pipe(map((apiResponse: HttpInfo<PolicyResponse>) => apiResponse.data));
-    }
-
-}
-
-import { PolicySessionTimeoutPolicyApiRequestFactory, PolicySessionTimeoutPolicyApiResponseProcessor} from "../apis/PolicySessionTimeoutPolicyApi";
-export class ObservablePolicySessionTimeoutPolicyApi {
-    private requestFactory: PolicySessionTimeoutPolicyApiRequestFactory;
-    private responseProcessor: PolicySessionTimeoutPolicyApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: PolicySessionTimeoutPolicyApiRequestFactory,
-        responseProcessor?: PolicySessionTimeoutPolicyApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new PolicySessionTimeoutPolicyApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new PolicySessionTimeoutPolicyApiResponseProcessor();
-    }
-
-    /**
-     * Get Session Timeout Policy for the current account.
-     * Get Session Timeout Policy
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveSessionTimeoutPolicyWithHttpInfo(fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<SessionTimeoutPolicyResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveSessionTimeoutPolicy(fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveSessionTimeoutPolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Get Session Timeout Policy for the current account.
-     * Get Session Timeout Policy
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveSessionTimeoutPolicy(fields?: string, _options?: ConfigurationOptions): Observable<SessionTimeoutPolicyResponse> {
-        return this.retrieveSessionTimeoutPolicyWithHttpInfo(fields, _options).pipe(map((apiResponse: HttpInfo<SessionTimeoutPolicyResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Put Session Timeout Policy for the current account.
-     * Put Session Timeout Policy
-     * @param sessionTimeoutPolicyRequest
-     */
-    public updateSessionTimeoutPolicyWithHttpInfo(sessionTimeoutPolicyRequest: SessionTimeoutPolicyRequest, _options?: ConfigurationOptions): Observable<HttpInfo<SessionTimeoutPolicyResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateSessionTimeoutPolicy(sessionTimeoutPolicyRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateSessionTimeoutPolicyWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Put Session Timeout Policy for the current account.
-     * Put Session Timeout Policy
-     * @param sessionTimeoutPolicyRequest
-     */
-    public updateSessionTimeoutPolicy(sessionTimeoutPolicyRequest: SessionTimeoutPolicyRequest, _options?: ConfigurationOptions): Observable<SessionTimeoutPolicyResponse> {
-        return this.updateSessionTimeoutPolicyWithHttpInfo(sessionTimeoutPolicyRequest, _options).pipe(map((apiResponse: HttpInfo<SessionTimeoutPolicyResponse>) => apiResponse.data));
-    }
-
-}
-
-import { PublisherManagementApiRequestFactory, PublisherManagementApiResponseProcessor} from "../apis/PublisherManagementApi";
-export class ObservablePublisherManagementApi {
-    private requestFactory: PublisherManagementApiRequestFactory;
-    private responseProcessor: PublisherManagementApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: PublisherManagementApiRequestFactory,
-        responseProcessor?: PublisherManagementApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new PublisherManagementApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new PublisherManagementApiResponseProcessor();
-    }
-
-    /**
-     * Get details of the publisher associated with the authenticated user\'s organization
-     * Get publisher details
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public getPublisherDetailsWithHttpInfo(fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ResponseRetrievePublisher>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.getPublisherDetails(fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.getPublisherDetailsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Get details of the publisher associated with the authenticated user\'s organization
-     * Get publisher details
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public getPublisherDetails(fields?: string, _options?: ConfigurationOptions): Observable<ResponseRetrievePublisher> {
-        return this.getPublisherDetailsWithHttpInfo(fields, _options).pipe(map((apiResponse: HttpInfo<ResponseRetrievePublisher>) => apiResponse.data));
-    }
-
-    /**
-     * Update details of the publisher associated with the authenticated user\'s organization
-     * Update publisher details
-     * @param publisherRequest
-     */
-    public updatePublisherDetailsWithHttpInfo(publisherRequest: PublisherRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ResponsePublisher>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updatePublisherDetails(publisherRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updatePublisherDetailsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update details of the publisher associated with the authenticated user\'s organization
-     * Update publisher details
-     * @param publisherRequest
-     */
-    public updatePublisherDetails(publisherRequest: PublisherRequest, _options?: ConfigurationOptions): Observable<ResponsePublisher> {
-        return this.updatePublisherDetailsWithHttpInfo(publisherRequest, _options).pipe(map((apiResponse: HttpInfo<ResponsePublisher>) => apiResponse.data));
-    }
-
-}
-
 import { PurgeApiRequestFactory, PurgeApiResponseProcessor} from "../apis/PurgeApi";
 export class ObservablePurgeApi {
     private requestFactory: PurgeApiRequestFactory;
@@ -17291,20 +6221,20 @@ export class ObservablePurgeApi {
 
 }
 
-import { SQLApiRequestFactory, SQLApiResponseProcessor} from "../apis/SQLApi";
-export class ObservableSQLApi {
-    private requestFactory: SQLApiRequestFactory;
-    private responseProcessor: SQLApiResponseProcessor;
+import { SQLDatabaseApiRequestFactory, SQLDatabaseApiResponseProcessor} from "../apis/SQLDatabaseApi";
+export class ObservableSQLDatabaseApi {
+    private requestFactory: SQLDatabaseApiRequestFactory;
+    private responseProcessor: SQLDatabaseApiResponseProcessor;
     private configuration: Configuration;
 
     public constructor(
         configuration: Configuration,
-        requestFactory?: SQLApiRequestFactory,
-        responseProcessor?: SQLApiResponseProcessor
+        requestFactory?: SQLDatabaseApiRequestFactory,
+        responseProcessor?: SQLDatabaseApiResponseProcessor
     ) {
         this.configuration = configuration;
-        this.requestFactory = requestFactory || new SQLApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new SQLApiResponseProcessor();
+        this.requestFactory = requestFactory || new SQLDatabaseApiRequestFactory(configuration);
+        this.responseProcessor = responseProcessor || new SQLDatabaseApiResponseProcessor();
     }
 
     /**
@@ -17733,188 +6663,6 @@ export class ObservableStorageBucketsApi {
 
 }
 
-import { StorageCredentialsApiRequestFactory, StorageCredentialsApiResponseProcessor} from "../apis/StorageCredentialsApi";
-export class ObservableStorageCredentialsApi {
-    private requestFactory: StorageCredentialsApiRequestFactory;
-    private responseProcessor: StorageCredentialsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: StorageCredentialsApiRequestFactory,
-        responseProcessor?: StorageCredentialsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new StorageCredentialsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new StorageCredentialsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new credential.
-     * Create a new credential
-     * @param credentialCreateRequest
-     */
-    public createCredentialWithHttpInfo(credentialCreateRequest: CredentialCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<CredentialResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createCredential(credentialCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createCredentialWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new credential.
-     * Create a new credential
-     * @param credentialCreateRequest
-     */
-    public createCredential(credentialCreateRequest: CredentialCreateRequest, _options?: ConfigurationOptions): Observable<CredentialResponse> {
-        return this.createCredentialWithHttpInfo(credentialCreateRequest, _options).pipe(map((apiResponse: HttpInfo<CredentialResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific credential.
-     * Delete a credential
-     * @param credentialId The unique identifier of the credential
-     */
-    public deleteCredentialWithHttpInfo(credentialId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteCredential(credentialId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteCredentialWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific credential.
-     * Delete a credential
-     * @param credentialId The unique identifier of the credential
-     */
-    public deleteCredential(credentialId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteCredentialWithHttpInfo(credentialId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all credentials.
-     * List credentials
-     * @param [accessKey] Filter by access key (exact match).
-     * @param [buckets] Filter by bucket name (exact match).
-     * @param [bucketsIn] Filter by multiple bucket names (comma-separated).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModified] Filter by last modified date (exact match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listCredentialsWithHttpInfo(accessKey?: string, buckets?: string, bucketsIn?: string, fields?: string, id?: number, lastEditor?: string, lastModified?: Date, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedCredentialList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listCredentials(accessKey, buckets, bucketsIn, fields, id, lastEditor, lastModified, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listCredentialsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all credentials.
-     * List credentials
-     * @param [accessKey] Filter by access key (exact match).
-     * @param [buckets] Filter by bucket name (exact match).
-     * @param [bucketsIn] Filter by multiple bucket names (comma-separated).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModified] Filter by last modified date (exact match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listCredentials(accessKey?: string, buckets?: string, bucketsIn?: string, fields?: string, id?: number, lastEditor?: string, lastModified?: Date, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedCredentialList> {
-        return this.listCredentialsWithHttpInfo(accessKey, buckets, bucketsIn, fields, id, lastEditor, lastModified, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedCredentialList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific credential.
-     * Retrieve details from a credential
-     * @param credentialId The unique identifier of the credential
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveCredentialWithHttpInfo(credentialId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<CredentialResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveCredential(credentialId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveCredentialWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific credential.
-     * Retrieve details from a credential
-     * @param credentialId The unique identifier of the credential
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveCredential(credentialId: number, fields?: string, _options?: ConfigurationOptions): Observable<CredentialResponse> {
-        return this.retrieveCredentialWithHttpInfo(credentialId, fields, _options).pipe(map((apiResponse: HttpInfo<CredentialResponse>) => apiResponse.data));
-    }
-
-}
-
 import { StorageObjectsApiRequestFactory, StorageObjectsApiResponseProcessor} from "../apis/StorageObjectsApi";
 export class ObservableStorageObjectsApi {
     private requestFactory: StorageObjectsApiRequestFactory;
@@ -18171,1210 +6919,6 @@ export class ObservableStorageObjectsApi {
 
 }
 
-import { UsersLockoutApiRequestFactory, UsersLockoutApiResponseProcessor} from "../apis/UsersLockoutApi";
-export class ObservableUsersLockoutApi {
-    private requestFactory: UsersLockoutApiRequestFactory;
-    private responseProcessor: UsersLockoutApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: UsersLockoutApiRequestFactory,
-        responseProcessor?: UsersLockoutApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new UsersLockoutApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new UsersLockoutApiResponseProcessor();
-    }
-
-    /**
-     * Destroy Lockout info from user.
-     * Unlock user
-     * @param userId A unique integer value identifying the user.
-     */
-    public destroyLockoutUserWithHttpInfo(userId: number, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.destroyLockoutUser(userId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.destroyLockoutUserWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Destroy Lockout info from user.
-     * Unlock user
-     * @param userId A unique integer value identifying the user.
-     */
-    public destroyLockoutUser(userId: number, _options?: ConfigurationOptions): Observable<void> {
-        return this.destroyLockoutUserWithHttpInfo(userId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-}
-
-import { VCSContinuousDeploymentExecutionsApiRequestFactory, VCSContinuousDeploymentExecutionsApiResponseProcessor} from "../apis/VCSContinuousDeploymentExecutionsApi";
-export class ObservableVCSContinuousDeploymentExecutionsApi {
-    private requestFactory: VCSContinuousDeploymentExecutionsApiRequestFactory;
-    private responseProcessor: VCSContinuousDeploymentExecutionsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: VCSContinuousDeploymentExecutionsApiRequestFactory,
-        responseProcessor?: VCSContinuousDeploymentExecutionsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new VCSContinuousDeploymentExecutionsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new VCSContinuousDeploymentExecutionsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new continuous deployment execution.
-     * Create a execution
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [body] No request body required
-     */
-    public createExecutionWithHttpInfo(continuousDeploymentId: number, body?: any, _options?: ConfigurationOptions): Observable<HttpInfo<ExecutionResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createExecution(continuousDeploymentId, body, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createExecutionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new continuous deployment execution.
-     * Create a execution
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [body] No request body required
-     */
-    public createExecution(continuousDeploymentId: number, body?: any, _options?: ConfigurationOptions): Observable<ExecutionResponse> {
-        return this.createExecutionWithHttpInfo(continuousDeploymentId, body, _options).pipe(map((apiResponse: HttpInfo<ExecutionResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all continuous deployment executions.
-     * List executions
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [createdAtGte] Filter by created date (greater than or equal).
-     * @param [createdAtLte] Filter by created date (less than or equal).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [status] Filter by status (accepts comma-separated values).
-     * @param [updatedAtGte] Filter by updated date (greater than or equal).
-     * @param [updatedAtLte] Filter by updated date (less than or equal).
-     */
-    public listExecutionsWithHttpInfo(continuousDeploymentId: number, createdAtGte?: Date, createdAtLte?: Date, fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, search?: string, status?: string, updatedAtGte?: Date, updatedAtLte?: Date, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedExecutionListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listExecutions(continuousDeploymentId, createdAtGte, createdAtLte, fields, id, ordering, page, pageSize, search, status, updatedAtGte, updatedAtLte, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listExecutionsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all continuous deployment executions.
-     * List executions
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [createdAtGte] Filter by created date (greater than or equal).
-     * @param [createdAtLte] Filter by created date (less than or equal).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [status] Filter by status (accepts comma-separated values).
-     * @param [updatedAtGte] Filter by updated date (greater than or equal).
-     * @param [updatedAtLte] Filter by updated date (less than or equal).
-     */
-    public listExecutions(continuousDeploymentId: number, createdAtGte?: Date, createdAtLte?: Date, fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, search?: string, status?: string, updatedAtGte?: Date, updatedAtLte?: Date, _options?: ConfigurationOptions): Observable<PaginatedExecutionListResponseList> {
-        return this.listExecutionsWithHttpInfo(continuousDeploymentId, createdAtGte, createdAtLte, fields, id, ordering, page, pageSize, search, status, updatedAtGte, updatedAtLte, _options).pipe(map((apiResponse: HttpInfo<PaginatedExecutionListResponseList>) => apiResponse.data));
-    }
-
-}
-
-import { VCSContinuousDeploymentExecutorApiRequestFactory, VCSContinuousDeploymentExecutorApiResponseProcessor} from "../apis/VCSContinuousDeploymentExecutorApi";
-export class ObservableVCSContinuousDeploymentExecutorApi {
-    private requestFactory: VCSContinuousDeploymentExecutorApiRequestFactory;
-    private responseProcessor: VCSContinuousDeploymentExecutorApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: VCSContinuousDeploymentExecutorApiRequestFactory,
-        responseProcessor?: VCSContinuousDeploymentExecutorApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new VCSContinuousDeploymentExecutorApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new VCSContinuousDeploymentExecutorApiResponseProcessor();
-    }
-
-    /**
-     * Retrieve details from a specific continuous deployment executor.
-     * Retrieve details from a executor
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveExecutorWithHttpInfo(continuousDeploymentId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ExecutorResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveExecutor(continuousDeploymentId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveExecutorWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific continuous deployment executor.
-     * Retrieve details from a executor
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveExecutor(continuousDeploymentId: number, fields?: string, _options?: ConfigurationOptions): Observable<ExecutorResponse> {
-        return this.retrieveExecutorWithHttpInfo(continuousDeploymentId, fields, _options).pipe(map((apiResponse: HttpInfo<ExecutorResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update continuous deployment executor information.
-     * Update a executor
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [body] No request body required
-     */
-    public updateExecutorWithHttpInfo(continuousDeploymentId: number, body?: any, _options?: ConfigurationOptions): Observable<HttpInfo<ExecutorResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateExecutor(continuousDeploymentId, body, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateExecutorWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update continuous deployment executor information.
-     * Update a executor
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [body] No request body required
-     */
-    public updateExecutor(continuousDeploymentId: number, body?: any, _options?: ConfigurationOptions): Observable<ExecutorResponse> {
-        return this.updateExecutorWithHttpInfo(continuousDeploymentId, body, _options).pipe(map((apiResponse: HttpInfo<ExecutorResponse>) => apiResponse.data));
-    }
-
-}
-
-import { VCSContinuousDeploymentsApiRequestFactory, VCSContinuousDeploymentsApiResponseProcessor} from "../apis/VCSContinuousDeploymentsApi";
-export class ObservableVCSContinuousDeploymentsApi {
-    private requestFactory: VCSContinuousDeploymentsApiRequestFactory;
-    private responseProcessor: VCSContinuousDeploymentsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: VCSContinuousDeploymentsApiRequestFactory,
-        responseProcessor?: VCSContinuousDeploymentsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new VCSContinuousDeploymentsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new VCSContinuousDeploymentsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new continuous deployment.
-     * Create a continuous deployment
-     * @param continuousDeploymentRequest
-     */
-    public createContinuousDeploymentWithHttpInfo(continuousDeploymentRequest: ContinuousDeploymentRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ContinuousDeploymentResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createContinuousDeployment(continuousDeploymentRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createContinuousDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new continuous deployment.
-     * Create a continuous deployment
-     * @param continuousDeploymentRequest
-     */
-    public createContinuousDeployment(continuousDeploymentRequest: ContinuousDeploymentRequest, _options?: ConfigurationOptions): Observable<ContinuousDeploymentResponse> {
-        return this.createContinuousDeploymentWithHttpInfo(continuousDeploymentRequest, _options).pipe(map((apiResponse: HttpInfo<ContinuousDeploymentResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific continuous deployment.
-     * Delete a continuous deployment
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     */
-    public deleteContinuousDeploymentWithHttpInfo(continuousDeploymentId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteContinuousDeployment(continuousDeploymentId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteContinuousDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific continuous deployment.
-     * Delete a continuous deployment
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     */
-    public deleteContinuousDeployment(continuousDeploymentId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteContinuousDeploymentWithHttpInfo(continuousDeploymentId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all continuous deployments.
-     * List continuous deployments
-     * @param [branch] Filter by branch (exact match).
-     * @param [createdGte] Filter by created date (greater than or equal).
-     * @param [createdLte] Filter by created date (less than or equal).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [repository] Filter by repository (case-insensitive, partial match).
-     * @param [search] A search term.
-     */
-    public listContinuousDeploymentsWithHttpInfo(branch?: string, createdGte?: Date, createdLte?: Date, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, repository?: string, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedContinuousDeploymentListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listContinuousDeployments(branch, createdGte, createdLte, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, repository, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listContinuousDeploymentsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all continuous deployments.
-     * List continuous deployments
-     * @param [branch] Filter by branch (exact match).
-     * @param [createdGte] Filter by created date (greater than or equal).
-     * @param [createdLte] Filter by created date (less than or equal).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [repository] Filter by repository (case-insensitive, partial match).
-     * @param [search] A search term.
-     */
-    public listContinuousDeployments(branch?: string, createdGte?: Date, createdLte?: Date, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, name?: string, ordering?: string, page?: number, pageSize?: number, repository?: string, search?: string, _options?: ConfigurationOptions): Observable<PaginatedContinuousDeploymentListResponseList> {
-        return this.listContinuousDeploymentsWithHttpInfo(branch, createdGte, createdLte, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, name, ordering, page, pageSize, repository, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedContinuousDeploymentListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Partialy update continuous deployment information.
-     * Partialy update a continuous deployment
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [patchedContinuousDeploymentRequest]
-     */
-    public partialUpdateContinuousDeploymentWithHttpInfo(continuousDeploymentId: string, patchedContinuousDeploymentRequest?: PatchedContinuousDeploymentRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ContinuousDeploymentResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateContinuousDeployment(continuousDeploymentId, patchedContinuousDeploymentRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateContinuousDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Partialy update continuous deployment information.
-     * Partialy update a continuous deployment
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [patchedContinuousDeploymentRequest]
-     */
-    public partialUpdateContinuousDeployment(continuousDeploymentId: string, patchedContinuousDeploymentRequest?: PatchedContinuousDeploymentRequest, _options?: ConfigurationOptions): Observable<ContinuousDeploymentResponse> {
-        return this.partialUpdateContinuousDeploymentWithHttpInfo(continuousDeploymentId, patchedContinuousDeploymentRequest, _options).pipe(map((apiResponse: HttpInfo<ContinuousDeploymentResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific continuous deployment.
-     * Retrieve details from a continuous deployment
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveContinuousDeploymentWithHttpInfo(continuousDeploymentId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ContinuousDeploymentResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveContinuousDeployment(continuousDeploymentId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveContinuousDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific continuous deployment.
-     * Retrieve details from a continuous deployment
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveContinuousDeployment(continuousDeploymentId: string, fields?: string, _options?: ConfigurationOptions): Observable<ContinuousDeploymentResponse> {
-        return this.retrieveContinuousDeploymentWithHttpInfo(continuousDeploymentId, fields, _options).pipe(map((apiResponse: HttpInfo<ContinuousDeploymentResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update continuous deployment information.
-     * Update a continuous deployment
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param continuousDeploymentRequest
-     */
-    public updateContinuousDeploymentWithHttpInfo(continuousDeploymentId: string, continuousDeploymentRequest: ContinuousDeploymentRequest, _options?: ConfigurationOptions): Observable<HttpInfo<ContinuousDeploymentResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateContinuousDeployment(continuousDeploymentId, continuousDeploymentRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateContinuousDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update continuous deployment information.
-     * Update a continuous deployment
-     * @param continuousDeploymentId Unique identifier of the continuous deployment
-     * @param continuousDeploymentRequest
-     */
-    public updateContinuousDeployment(continuousDeploymentId: string, continuousDeploymentRequest: ContinuousDeploymentRequest, _options?: ConfigurationOptions): Observable<ContinuousDeploymentResponse> {
-        return this.updateContinuousDeploymentWithHttpInfo(continuousDeploymentId, continuousDeploymentRequest, _options).pipe(map((apiResponse: HttpInfo<ContinuousDeploymentResponse>) => apiResponse.data));
-    }
-
-}
-
-import { VCSExecutionScriptsApiRequestFactory, VCSExecutionScriptsApiResponseProcessor} from "../apis/VCSExecutionScriptsApi";
-export class ObservableVCSExecutionScriptsApi {
-    private requestFactory: VCSExecutionScriptsApiRequestFactory;
-    private responseProcessor: VCSExecutionScriptsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: VCSExecutionScriptsApiRequestFactory,
-        responseProcessor?: VCSExecutionScriptsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new VCSExecutionScriptsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new VCSExecutionScriptsApiResponseProcessor();
-    }
-
-    /**
-     * List all execution scripts.
-     * List execution scripts
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listExecutionScriptsWithHttpInfo(fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedExecutionScriptListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listExecutionScripts(fields, id, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listExecutionScriptsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all execution scripts.
-     * List execution scripts
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listExecutionScripts(fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedExecutionScriptListResponseList> {
-        return this.listExecutionScriptsWithHttpInfo(fields, id, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedExecutionScriptListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific execution script.
-     * Retrieve details from a execution script
-     * @param executionScriptId A unique integer value identifying this execution script.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveExecutionScriptWithHttpInfo(executionScriptId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<ExecutionScriptResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveExecutionScript(executionScriptId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveExecutionScriptWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific execution script.
-     * Retrieve details from a execution script
-     * @param executionScriptId A unique integer value identifying this execution script.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveExecutionScript(executionScriptId: number, fields?: string, _options?: ConfigurationOptions): Observable<ExecutionScriptResponse> {
-        return this.retrieveExecutionScriptWithHttpInfo(executionScriptId, fields, _options).pipe(map((apiResponse: HttpInfo<ExecutionScriptResponse>) => apiResponse.data));
-    }
-
-}
-
-import { VCSIntegrationsApiRequestFactory, VCSIntegrationsApiResponseProcessor} from "../apis/VCSIntegrationsApi";
-export class ObservableVCSIntegrationsApi {
-    private requestFactory: VCSIntegrationsApiRequestFactory;
-    private responseProcessor: VCSIntegrationsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: VCSIntegrationsApiRequestFactory,
-        responseProcessor?: VCSIntegrationsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new VCSIntegrationsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new VCSIntegrationsApiResponseProcessor();
-    }
-
-    /**
-     * Delete a specific account integration.
-     * Delete an integration
-     * @param integrationId Unique identifier of the integration
-     */
-    public deleteIntegrationWithHttpInfo(integrationId: string, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteIntegration(integrationId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteIntegrationWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific account integration.
-     * Delete an integration
-     * @param integrationId Unique identifier of the integration
-     */
-    public deleteIntegration(integrationId: string, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteIntegrationWithHttpInfo(integrationId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all account integrations.
-     * List integrations
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [platform] Filter by platform id (exact match).
-     * @param [scope] Filter by scope (case-insensitive, partial match).
-     * @param [search] A search term.
-     */
-    public listIntegrationsWithHttpInfo(fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, platform?: string, scope?: string, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedIntegrationListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listIntegrations(fields, id, ordering, page, pageSize, platform, scope, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listIntegrationsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all account integrations.
-     * List integrations
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [platform] Filter by platform id (exact match).
-     * @param [scope] Filter by scope (case-insensitive, partial match).
-     * @param [search] A search term.
-     */
-    public listIntegrations(fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, platform?: string, scope?: string, search?: string, _options?: ConfigurationOptions): Observable<PaginatedIntegrationListResponseList> {
-        return this.listIntegrationsWithHttpInfo(fields, id, ordering, page, pageSize, platform, scope, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedIntegrationListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve repositories for a specific integration.
-     * List integration repositories.
-     * @param integrationId Unique identifier of the integration
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listRepositoriesWithHttpInfo(integrationId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedRepositoryListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listRepositories(integrationId, fields, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listRepositoriesWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve repositories for a specific integration.
-     * List integration repositories.
-     * @param integrationId Unique identifier of the integration
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listRepositories(integrationId: number, fields?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedRepositoryListResponseList> {
-        return this.listRepositoriesWithHttpInfo(integrationId, fields, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedRepositoryListResponseList>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details from a specific account integration.
-     * Retrieve details from a integration
-     * @param integrationId Unique identifier of the integration
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveIntegrationWithHttpInfo(integrationId: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<IntegrationResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveIntegration(integrationId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveIntegrationWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details from a specific account integration.
-     * Retrieve details from a integration
-     * @param integrationId Unique identifier of the integration
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveIntegration(integrationId: string, fields?: string, _options?: ConfigurationOptions): Observable<IntegrationResponse> {
-        return this.retrieveIntegrationWithHttpInfo(integrationId, fields, _options).pipe(map((apiResponse: HttpInfo<IntegrationResponse>) => apiResponse.data));
-    }
-
-}
-
-import { VCSProvidersApiRequestFactory, VCSProvidersApiResponseProcessor} from "../apis/VCSProvidersApi";
-export class ObservableVCSProvidersApi {
-    private requestFactory: VCSProvidersApiRequestFactory;
-    private responseProcessor: VCSProvidersApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: VCSProvidersApiRequestFactory,
-        responseProcessor?: VCSProvidersApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new VCSProvidersApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new VCSProvidersApiResponseProcessor();
-    }
-
-    /**
-     * List all providers.
-     * List providers
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listProvidersWithHttpInfo(fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedPlatformListResponseList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listProviders(fields, id, name, ordering, page, pageSize, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listProvidersWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all providers.
-     * List providers
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [name] Filter by name (case-insensitive, partial match).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     */
-    public listProviders(fields?: string, id?: number, name?: string, ordering?: string, page?: number, pageSize?: number, search?: string, _options?: ConfigurationOptions): Observable<PaginatedPlatformListResponseList> {
-        return this.listProvidersWithHttpInfo(fields, id, name, ordering, page, pageSize, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedPlatformListResponseList>) => apiResponse.data));
-    }
-
-}
-
-import { WAFVersionsApiRequestFactory, WAFVersionsApiResponseProcessor} from "../apis/WAFVersionsApi";
-export class ObservableWAFVersionsApi {
-    private requestFactory: WAFVersionsApiRequestFactory;
-    private responseProcessor: WAFVersionsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: WAFVersionsApiRequestFactory,
-        responseProcessor?: WAFVersionsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new WAFVersionsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new WAFVersionsApiResponseProcessor();
-    }
-
-    /**
-     * Archive a ready version.
-     * Archive a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [versionArchiveRequest]
-     */
-    public archiveWafVersionWithHttpInfo(versionId: string, wafId: number, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.archiveWafVersion(versionId, wafId, versionArchiveRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.archiveWafVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Archive a ready version.
-     * Archive a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [versionArchiveRequest]
-     */
-    public archiveWafVersion(versionId: string, wafId: number, versionArchiveRequest?: VersionArchiveRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.archiveWafVersionWithHttpInfo(versionId, wafId, versionArchiveRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [versionBuildRequest]
-     */
-    public buildWafVersionWithHttpInfo(versionId: string, wafId: number, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.buildWafVersion(versionId, wafId, versionBuildRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.buildWafVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Trigger a build for a draft version.
-     * Build a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [versionBuildRequest]
-     */
-    public buildWafVersion(versionId: string, wafId: number, versionBuildRequest?: VersionBuildRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.buildWafVersionWithHttpInfo(versionId, wafId, versionBuildRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a WAF version build
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [versionCancelRequest]
-     */
-    public cancelWafVersionBuildWithHttpInfo(versionId: string, wafId: number, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.cancelWafVersionBuild(versionId, wafId, versionCancelRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.cancelWafVersionBuildWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Cancel a queued or building version.
-     * Cancel a WAF version build
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [versionCancelRequest]
-     */
-    public cancelWafVersionBuild(versionId: string, wafId: number, versionCancelRequest?: VersionCancelRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.cancelWafVersionBuildWithHttpInfo(versionId, wafId, versionCancelRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Create a new version by cloning.
-     * Create a new WAF version
-     * @param wafId The ID of the WAF resource.
-     * @param [versionCreateRequest]
-     */
-    public createWafVersionWithHttpInfo(wafId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createWafVersion(wafId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createWafVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new version by cloning.
-     * Create a new WAF version
-     * @param wafId The ID of the WAF resource.
-     * @param [versionCreateRequest]
-     */
-    public createWafVersion(wafId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.createWafVersionWithHttpInfo(wafId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     */
-    public deleteWafVersionWithHttpInfo(versionId: string, wafId: number, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteWafVersion(versionId, wafId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteWafVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific version.
-     * Delete a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     */
-    public deleteWafVersion(versionId: string, wafId: number, _options?: ConfigurationOptions): Observable<void> {
-        return this.deleteWafVersionWithHttpInfo(versionId, wafId, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * List all versions of a specific WAF.
-     * List WAF versions
-     * @param wafId The ID of the WAF resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listWafVersionsWithHttpInfo(wafId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listWafVersions(wafId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listWafVersionsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all versions of a specific WAF.
-     * List WAF versions
-     * @param wafId The ID of the WAF resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public listWafVersions(wafId: number, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.listWafVersionsWithHttpInfo(wafId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Partially update a draft version.
-     * Partially update a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateWafVersionWithHttpInfo(versionId: string, wafId: number, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateWafVersion(versionId, wafId, patchedVersionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateWafVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Partially update a draft version.
-     * Partially update a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [patchedVersionCreateRequest]
-     */
-    public partialUpdateWafVersion(versionId: string, wafId: number, patchedVersionCreateRequest?: PatchedVersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.partialUpdateWafVersionWithHttpInfo(versionId, wafId, patchedVersionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific version.
-     * Retrieve a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveWafVersionWithHttpInfo(versionId: string, wafId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveWafVersion(versionId, wafId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveWafVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific version.
-     * Retrieve a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveWafVersion(versionId: string, wafId: number, fields?: string, _options?: ConfigurationOptions): Observable<void> {
-        return this.retrieveWafVersionWithHttpInfo(versionId, wafId, fields, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-    /**
-     * Update a draft version.
-     * Update a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [versionCreateRequest]
-     */
-    public updateWafVersionWithHttpInfo(versionId: string, wafId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<HttpInfo<void>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateWafVersion(versionId, wafId, versionCreateRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateWafVersionWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update a draft version.
-     * Update a WAF version
-     * @param versionId The identifier of the version.
-     * @param wafId The ID of the WAF resource.
-     * @param [versionCreateRequest]
-     */
-    public updateWafVersion(versionId: string, wafId: number, versionCreateRequest?: VersionCreateRequest, _options?: ConfigurationOptions): Observable<void> {
-        return this.updateWafVersionWithHttpInfo(versionId, wafId, versionCreateRequest, _options).pipe(map((apiResponse: HttpInfo<void>) => apiResponse.data));
-    }
-
-}
-
 import { WAFsApiRequestFactory, WAFsApiResponseProcessor} from "../apis/WAFsApi";
 export class ObservableWAFsApi {
     private requestFactory: WAFsApiRequestFactory;
@@ -19466,7 +7010,7 @@ export class ObservableWAFsApi {
      * Delete a Web Application Firewall (WAF)
      * @param wafId A unique integer value identifying the WAF.
      */
-    public deleteWafWithHttpInfo(wafId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteWafWithHttpInfo(wafId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteWaf(wafId, _config);
@@ -19491,8 +7035,8 @@ export class ObservableWAFsApi {
      * Delete a Web Application Firewall (WAF)
      * @param wafId A unique integer value identifying the WAF.
      */
-    public deleteWaf(wafId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteWafWithHttpInfo(wafId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteWaf(wafId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteWafWithHttpInfo(wafId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -19704,50 +7248,12 @@ export class ObservableWAFsExceptionsApi {
     }
 
     /**
-     * Create a new Exception for a specific WAF in your account.
-     * Create an Exception for a Web Application Firewall (WAF)
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param wAFRuleRequest
-     */
-    public createWafException2WithHttpInfo(versionId: string, wafId: number, wAFRuleRequest: WAFRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<WAFRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createWafException2(versionId, wafId, wAFRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createWafException2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Exception for a specific WAF in your account.
-     * Create an Exception for a Web Application Firewall (WAF)
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param wAFRuleRequest
-     */
-    public createWafException2(versionId: string, wafId: number, wAFRuleRequest: WAFRuleRequest, _options?: ConfigurationOptions): Observable<WAFRuleResponse> {
-        return this.createWafException2WithHttpInfo(versionId, wafId, wAFRuleRequest, _options).pipe(map((apiResponse: HttpInfo<WAFRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Remove a specific Exception from a WAF in your account.
      * Delete an Exception from a Web Application Firewall (WAF)
      * @param exceptionId A unique integer value identifying the WAF exception.
      * @param wafId A unique integer value identifying the WAF.
      */
-    public deleteWafExceptionWithHttpInfo(exceptionId: number, wafId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteWafExceptionWithHttpInfo(exceptionId: number, wafId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteWafException(exceptionId, wafId, _config);
@@ -19773,46 +7279,8 @@ export class ObservableWAFsExceptionsApi {
      * @param exceptionId A unique integer value identifying the WAF exception.
      * @param wafId A unique integer value identifying the WAF.
      */
-    public deleteWafException(exceptionId: number, wafId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteWafExceptionWithHttpInfo(exceptionId, wafId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Remove a specific Exception from a WAF in your account.
-     * Delete an Exception from a Web Application Firewall (WAF)
-     * @param exceptionId A unique integer value identifying the WAF exception.
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     */
-    public deleteWafException2WithHttpInfo(exceptionId: number, versionId: string, wafId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteWafException2(exceptionId, versionId, wafId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteWafException2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Remove a specific Exception from a WAF in your account.
-     * Delete an Exception from a Web Application Firewall (WAF)
-     * @param exceptionId A unique integer value identifying the WAF exception.
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     */
-    public deleteWafException2(exceptionId: number, versionId: string, wafId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteWafException2WithHttpInfo(exceptionId, versionId, wafId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteWafException(exceptionId: number, wafId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteWafExceptionWithHttpInfo(exceptionId, wafId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**
@@ -19876,68 +7344,6 @@ export class ObservableWAFsExceptionsApi {
     }
 
     /**
-     * List all Exceptions associated with a specific WAF owned by your account.
-     * List Exceptions for a Web Application Firewall (WAF)
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param [createdAtGte] Filter by creation date (greater than or equal).
-     * @param [createdAtLte] Filter by creation date (less than or equal).
-     * @param [description] Filter by description (case-insensitive, partial match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [path] Filter by path (case-insensitive, partial match).
-     * @param [search] A search term.
-     */
-    public listWafExceptions2WithHttpInfo(versionId: string, wafId: number, createdAtGte?: Date, createdAtLte?: Date, description?: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, ordering?: string, page?: number, pageSize?: number, path?: string, search?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedWAFRuleList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listWafExceptions2(versionId, wafId, createdAtGte, createdAtLte, description, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, ordering, page, pageSize, path, search, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listWafExceptions2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Exceptions associated with a specific WAF owned by your account.
-     * List Exceptions for a Web Application Firewall (WAF)
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param [createdAtGte] Filter by creation date (greater than or equal).
-     * @param [createdAtLte] Filter by creation date (less than or equal).
-     * @param [description] Filter by description (case-insensitive, partial match).
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [lastEditor] Filter by last editor (case-insensitive, partial match).
-     * @param [lastModifiedGte] Filter by last modified date (greater than or equal).
-     * @param [lastModifiedLte] Filter by last modified date (less than or equal).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [path] Filter by path (case-insensitive, partial match).
-     * @param [search] A search term.
-     */
-    public listWafExceptions2(versionId: string, wafId: number, createdAtGte?: Date, createdAtLte?: Date, description?: string, fields?: string, id?: number, lastEditor?: string, lastModifiedGte?: Date, lastModifiedLte?: Date, ordering?: string, page?: number, pageSize?: number, path?: string, search?: string, _options?: ConfigurationOptions): Observable<PaginatedWAFRuleList> {
-        return this.listWafExceptions2WithHttpInfo(versionId, wafId, createdAtGte, createdAtLte, description, fields, id, lastEditor, lastModifiedGte, lastModifiedLte, ordering, page, pageSize, path, search, _options).pipe(map((apiResponse: HttpInfo<PaginatedWAFRuleList>) => apiResponse.data));
-    }
-
-    /**
      * Update one or more fields of an existing exception for a WAF without affecting other fields.
      * Partially update an Exception for a Web Application Firewall (WAF)
      * @param exceptionId A unique integer value identifying the WAF exception.
@@ -19973,46 +7379,6 @@ export class ObservableWAFsExceptionsApi {
      */
     public partialUpdateWafException(exceptionId: number, wafId: number, patchedWAFRuleRequest?: PatchedWAFRuleRequest, _options?: ConfigurationOptions): Observable<WAFRuleResponse> {
         return this.partialUpdateWafExceptionWithHttpInfo(exceptionId, wafId, patchedWAFRuleRequest, _options).pipe(map((apiResponse: HttpInfo<WAFRuleResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing exception for a WAF without affecting other fields.
-     * Partially update an Exception for a Web Application Firewall (WAF)
-     * @param exceptionId A unique integer value identifying the WAF exception.
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param [patchedWAFRuleRequest]
-     */
-    public partialUpdateWafException2WithHttpInfo(exceptionId: number, versionId: string, wafId: number, patchedWAFRuleRequest?: PatchedWAFRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<WAFRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateWafException2(exceptionId, versionId, wafId, patchedWAFRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateWafException2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing exception for a WAF without affecting other fields.
-     * Partially update an Exception for a Web Application Firewall (WAF)
-     * @param exceptionId A unique integer value identifying the WAF exception.
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param [patchedWAFRuleRequest]
-     */
-    public partialUpdateWafException2(exceptionId: number, versionId: string, wafId: number, patchedWAFRuleRequest?: PatchedWAFRuleRequest, _options?: ConfigurationOptions): Observable<WAFRuleResponse> {
-        return this.partialUpdateWafException2WithHttpInfo(exceptionId, versionId, wafId, patchedWAFRuleRequest, _options).pipe(map((apiResponse: HttpInfo<WAFRuleResponse>) => apiResponse.data));
     }
 
     /**
@@ -20054,46 +7420,6 @@ export class ObservableWAFsExceptionsApi {
     }
 
     /**
-     * Retrieve details of a specific Exception from a WAF in your account.
-     * Retrieve details of an Exception from a Web Application Firewall (WAF)
-     * @param exceptionId A unique integer value identifying the WAF exception.
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveWafException2WithHttpInfo(exceptionId: number, versionId: string, wafId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<WAFRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveWafException2(exceptionId, versionId, wafId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveWafException2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Exception from a WAF in your account.
-     * Retrieve details of an Exception from a Web Application Firewall (WAF)
-     * @param exceptionId A unique integer value identifying the WAF exception.
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveWafException2(exceptionId: number, versionId: string, wafId: number, fields?: string, _options?: ConfigurationOptions): Observable<WAFRuleResponse> {
-        return this.retrieveWafException2WithHttpInfo(exceptionId, versionId, wafId, fields, _options).pipe(map((apiResponse: HttpInfo<WAFRuleResponse>) => apiResponse.data));
-    }
-
-    /**
      * Update an existing Exception for a WAF. This replaces the entire rule with the new data provided.
      * Update an Exception for a Web Application Firewall (WAF)
      * @param exceptionId A unique integer value identifying the WAF exception.
@@ -20131,300 +7457,6 @@ export class ObservableWAFsExceptionsApi {
         return this.updateWafExceptionWithHttpInfo(exceptionId, wafId, wAFRuleRequest, _options).pipe(map((apiResponse: HttpInfo<WAFRuleResponse>) => apiResponse.data));
     }
 
-    /**
-     * Update an existing Exception for a WAF. This replaces the entire rule with the new data provided.
-     * Update an Exception for a Web Application Firewall (WAF)
-     * @param exceptionId A unique integer value identifying the WAF exception.
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param wAFRuleRequest
-     */
-    public updateWafException2WithHttpInfo(exceptionId: number, versionId: string, wafId: number, wAFRuleRequest: WAFRuleRequest, _options?: ConfigurationOptions): Observable<HttpInfo<WAFRuleResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateWafException2(exceptionId, versionId, wafId, wAFRuleRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateWafException2WithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Exception for a WAF. This replaces the entire rule with the new data provided.
-     * Update an Exception for a Web Application Firewall (WAF)
-     * @param exceptionId A unique integer value identifying the WAF exception.
-     * @param versionId The ULID identifier of the version.
-     * @param wafId A unique integer value identifying the WAF.
-     * @param wAFRuleRequest
-     */
-    public updateWafException2(exceptionId: number, versionId: string, wafId: number, wAFRuleRequest: WAFRuleRequest, _options?: ConfigurationOptions): Observable<WAFRuleResponse> {
-        return this.updateWafException2WithHttpInfo(exceptionId, versionId, wafId, wAFRuleRequest, _options).pipe(map((apiResponse: HttpInfo<WAFRuleResponse>) => apiResponse.data));
-    }
-
-}
-
-import { WorkloadDeploymentsApiRequestFactory, WorkloadDeploymentsApiResponseProcessor} from "../apis/WorkloadDeploymentsApi";
-export class ObservableWorkloadDeploymentsApi {
-    private requestFactory: WorkloadDeploymentsApiRequestFactory;
-    private responseProcessor: WorkloadDeploymentsApiResponseProcessor;
-    private configuration: Configuration;
-
-    public constructor(
-        configuration: Configuration,
-        requestFactory?: WorkloadDeploymentsApiRequestFactory,
-        responseProcessor?: WorkloadDeploymentsApiResponseProcessor
-    ) {
-        this.configuration = configuration;
-        this.requestFactory = requestFactory || new WorkloadDeploymentsApiRequestFactory(configuration);
-        this.responseProcessor = responseProcessor || new WorkloadDeploymentsApiResponseProcessor();
-    }
-
-    /**
-     * Create a new Workload Deployment in your account.
-     * Create a Workload Deployment
-     * @param workloadId A unique integer value identifying the workload.
-     * @param workloadDeploymentRequest
-     */
-    public createWorkloadDeploymentWithHttpInfo(workloadId: number, workloadDeploymentRequest: WorkloadDeploymentRequest, _options?: ConfigurationOptions): Observable<HttpInfo<WorkloadDeploymentResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.createWorkloadDeployment(workloadId, workloadDeploymentRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.createWorkloadDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Create a new Workload Deployment in your account.
-     * Create a Workload Deployment
-     * @param workloadId A unique integer value identifying the workload.
-     * @param workloadDeploymentRequest
-     */
-    public createWorkloadDeployment(workloadId: number, workloadDeploymentRequest: WorkloadDeploymentRequest, _options?: ConfigurationOptions): Observable<WorkloadDeploymentResponse> {
-        return this.createWorkloadDeploymentWithHttpInfo(workloadId, workloadDeploymentRequest, _options).pipe(map((apiResponse: HttpInfo<WorkloadDeploymentResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Delete a specific Workload Deployment in your account.
-     * Delete a Workload Deployment
-     * @param deploymentId A unique integer value identifying the deployment.
-     * @param workloadId A unique integer value identifying the workload.
-     */
-    public deleteWorkloadDeploymentWithHttpInfo(deploymentId: number, workloadId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.deleteWorkloadDeployment(deploymentId, workloadId, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.deleteWorkloadDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Delete a specific Workload Deployment in your account.
-     * Delete a Workload Deployment
-     * @param deploymentId A unique integer value identifying the deployment.
-     * @param workloadId A unique integer value identifying the workload.
-     */
-    public deleteWorkloadDeployment(deploymentId: number, workloadId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteWorkloadDeploymentWithHttpInfo(deploymentId, workloadId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
-    }
-
-    /**
-     * List all Workload Deployments related to your account\'s Workloads.
-     * List Workload Deployments
-     * @param workloadId A unique integer value identifying the workload.
-     * @param [current] Filter by current status.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [tag] Filter by tag (case-insensitive, partial match).
-     */
-    public listWorkloadDeploymentsWithHttpInfo(workloadId: number, current?: boolean, fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, search?: string, tag?: string, _options?: ConfigurationOptions): Observable<HttpInfo<PaginatedWorkloadDeploymentList>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.listWorkloadDeployments(workloadId, current, fields, id, ordering, page, pageSize, search, tag, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.listWorkloadDeploymentsWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * List all Workload Deployments related to your account\'s Workloads.
-     * List Workload Deployments
-     * @param workloadId A unique integer value identifying the workload.
-     * @param [current] Filter by current status.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     * @param [id] Filter by id (accepts comma-separated values).
-     * @param [ordering] Which field to use when ordering the results.
-     * @param [page] A page number within the paginated result set.
-     * @param [pageSize] A numeric value that indicates the number of items per page.
-     * @param [search] A search term.
-     * @param [tag] Filter by tag (case-insensitive, partial match).
-     */
-    public listWorkloadDeployments(workloadId: number, current?: boolean, fields?: string, id?: number, ordering?: string, page?: number, pageSize?: number, search?: string, tag?: string, _options?: ConfigurationOptions): Observable<PaginatedWorkloadDeploymentList> {
-        return this.listWorkloadDeploymentsWithHttpInfo(workloadId, current, fields, id, ordering, page, pageSize, search, tag, _options).pipe(map((apiResponse: HttpInfo<PaginatedWorkloadDeploymentList>) => apiResponse.data));
-    }
-
-    /**
-     * Update one or more fields of an existing Workload Deployment without affecting other fields.
-     * Partially update a Workload Deployment
-     * @param deploymentId A unique integer value identifying the deployment.
-     * @param workloadId A unique integer value identifying the workload.
-     * @param [patchedWorkloadDeploymentRequest]
-     */
-    public partialUpdateWorkloadDeploymentWithHttpInfo(deploymentId: number, workloadId: number, patchedWorkloadDeploymentRequest?: PatchedWorkloadDeploymentRequest, _options?: ConfigurationOptions): Observable<HttpInfo<WorkloadDeploymentResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.partialUpdateWorkloadDeployment(deploymentId, workloadId, patchedWorkloadDeploymentRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.partialUpdateWorkloadDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update one or more fields of an existing Workload Deployment without affecting other fields.
-     * Partially update a Workload Deployment
-     * @param deploymentId A unique integer value identifying the deployment.
-     * @param workloadId A unique integer value identifying the workload.
-     * @param [patchedWorkloadDeploymentRequest]
-     */
-    public partialUpdateWorkloadDeployment(deploymentId: number, workloadId: number, patchedWorkloadDeploymentRequest?: PatchedWorkloadDeploymentRequest, _options?: ConfigurationOptions): Observable<WorkloadDeploymentResponse> {
-        return this.partialUpdateWorkloadDeploymentWithHttpInfo(deploymentId, workloadId, patchedWorkloadDeploymentRequest, _options).pipe(map((apiResponse: HttpInfo<WorkloadDeploymentResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Retrieve details of a specific Workload Deployment in your account.
-     * Retrieve details of a Workload Deployment
-     * @param deploymentId A unique integer value identifying the deployment.
-     * @param workloadId A unique integer value identifying the workload.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveWorkloadDeploymentWithHttpInfo(deploymentId: number, workloadId: number, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<WorkloadDeploymentResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.retrieveWorkloadDeployment(deploymentId, workloadId, fields, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.retrieveWorkloadDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Retrieve details of a specific Workload Deployment in your account.
-     * Retrieve details of a Workload Deployment
-     * @param deploymentId A unique integer value identifying the deployment.
-     * @param workloadId A unique integer value identifying the workload.
-     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
-     */
-    public retrieveWorkloadDeployment(deploymentId: number, workloadId: number, fields?: string, _options?: ConfigurationOptions): Observable<WorkloadDeploymentResponse> {
-        return this.retrieveWorkloadDeploymentWithHttpInfo(deploymentId, workloadId, fields, _options).pipe(map((apiResponse: HttpInfo<WorkloadDeploymentResponse>) => apiResponse.data));
-    }
-
-    /**
-     * Update an existing Workload Deployment. This replaces the entire Workload Deployment with the new data provided.
-     * Update a Workload Deployment
-     * @param deploymentId A unique integer value identifying the deployment.
-     * @param workloadId A unique integer value identifying the workload.
-     * @param workloadDeploymentRequest
-     */
-    public updateWorkloadDeploymentWithHttpInfo(deploymentId: number, workloadId: number, workloadDeploymentRequest: WorkloadDeploymentRequest, _options?: ConfigurationOptions): Observable<HttpInfo<WorkloadDeploymentResponse>> {
-        const _config = mergeConfiguration(this.configuration, _options);
-
-        const requestContextPromise = this.requestFactory.updateWorkloadDeployment(deploymentId, workloadId, workloadDeploymentRequest, _config);
-        // build promise chain
-        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
-        for (const middleware of _config.middleware) {
-            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
-        }
-
-        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
-            pipe(mergeMap((response: ResponseContext) => {
-                let middlewarePostObservable = of(response);
-                for (const middleware of _config.middleware.reverse()) {
-                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
-                }
-                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.updateWorkloadDeploymentWithHttpInfo(rsp)));
-            }));
-    }
-
-    /**
-     * Update an existing Workload Deployment. This replaces the entire Workload Deployment with the new data provided.
-     * Update a Workload Deployment
-     * @param deploymentId A unique integer value identifying the deployment.
-     * @param workloadId A unique integer value identifying the workload.
-     * @param workloadDeploymentRequest
-     */
-    public updateWorkloadDeployment(deploymentId: number, workloadId: number, workloadDeploymentRequest: WorkloadDeploymentRequest, _options?: ConfigurationOptions): Observable<WorkloadDeploymentResponse> {
-        return this.updateWorkloadDeploymentWithHttpInfo(deploymentId, workloadId, workloadDeploymentRequest, _options).pipe(map((apiResponse: HttpInfo<WorkloadDeploymentResponse>) => apiResponse.data));
-    }
-
 }
 
 import { WorkloadsApiRequestFactory, WorkloadsApiResponseProcessor} from "../apis/WorkloadsApi";
@@ -20441,6 +7473,42 @@ export class ObservableWorkloadsApi {
         this.configuration = configuration;
         this.requestFactory = requestFactory || new WorkloadsApiRequestFactory(configuration);
         this.responseProcessor = responseProcessor || new WorkloadsApiResponseProcessor();
+    }
+
+    /**
+     * Check whether a domain under the Azion workload suffix can be given to a new Workload, without creating anything.
+     * Check the availability of a Workload domain
+     * @param domain The domain to check, under the Azion workload suffix.
+     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
+     */
+    public checkWorkloadDomainAvailabilityWithHttpInfo(domain: string, fields?: string, _options?: ConfigurationOptions): Observable<HttpInfo<WorkloadDomainAvailabilityResponse>> {
+        const _config = mergeConfiguration(this.configuration, _options);
+
+        const requestContextPromise = this.requestFactory.checkWorkloadDomainAvailability(domain, fields, _config);
+        // build promise chain
+        let middlewarePreObservable = from<RequestContext>(requestContextPromise);
+        for (const middleware of _config.middleware) {
+            middlewarePreObservable = middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => middleware.pre(ctx)));
+        }
+
+        return middlewarePreObservable.pipe(mergeMap((ctx: RequestContext) => _config.httpApi.send(ctx))).
+            pipe(mergeMap((response: ResponseContext) => {
+                let middlewarePostObservable = of(response);
+                for (const middleware of _config.middleware.reverse()) {
+                    middlewarePostObservable = middlewarePostObservable.pipe(mergeMap((rsp: ResponseContext) => middleware.post(rsp)));
+                }
+                return middlewarePostObservable.pipe(map((rsp: ResponseContext) => this.responseProcessor.checkWorkloadDomainAvailabilityWithHttpInfo(rsp)));
+            }));
+    }
+
+    /**
+     * Check whether a domain under the Azion workload suffix can be given to a new Workload, without creating anything.
+     * Check the availability of a Workload domain
+     * @param domain The domain to check, under the Azion workload suffix.
+     * @param [fields] Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation.
+     */
+    public checkWorkloadDomainAvailability(domain: string, fields?: string, _options?: ConfigurationOptions): Observable<WorkloadDomainAvailabilityResponse> {
+        return this.checkWorkloadDomainAvailabilityWithHttpInfo(domain, fields, _options).pipe(map((apiResponse: HttpInfo<WorkloadDomainAvailabilityResponse>) => apiResponse.data));
     }
 
     /**
@@ -20482,7 +7550,7 @@ export class ObservableWorkloadsApi {
      * Delete an Workload
      * @param workloadId A unique integer value identifying the workload.
      */
-    public deleteWorkloadWithHttpInfo(workloadId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteResponse>> {
+    public deleteWorkloadWithHttpInfo(workloadId: number, _options?: ConfigurationOptions): Observable<HttpInfo<DeleteAsyncResponse>> {
         const _config = mergeConfiguration(this.configuration, _options);
 
         const requestContextPromise = this.requestFactory.deleteWorkload(workloadId, _config);
@@ -20507,8 +7575,8 @@ export class ObservableWorkloadsApi {
      * Delete an Workload
      * @param workloadId A unique integer value identifying the workload.
      */
-    public deleteWorkload(workloadId: number, _options?: ConfigurationOptions): Observable<DeleteResponse> {
-        return this.deleteWorkloadWithHttpInfo(workloadId, _options).pipe(map((apiResponse: HttpInfo<DeleteResponse>) => apiResponse.data));
+    public deleteWorkload(workloadId: number, _options?: ConfigurationOptions): Observable<DeleteAsyncResponse> {
+        return this.deleteWorkloadWithHttpInfo(workloadId, _options).pipe(map((apiResponse: HttpInfo<DeleteAsyncResponse>) => apiResponse.data));
     }
 
     /**

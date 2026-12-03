@@ -8,7 +8,7 @@ import {canConsumeForm, isCodeInRange} from '../util';
 import {SecurityAuthentication} from '../auth/auth';
 
 
-import { DeleteResponse } from '../models/DeleteResponse';
+import { DeleteAsyncResponse } from '../models/DeleteAsyncResponse';
 import { ErrorResponse } from '../models/ErrorResponse';
 import { FunctionResponse } from '../models/FunctionResponse';
 import { FunctionsRequest } from '../models/FunctionsRequest';
@@ -422,7 +422,7 @@ export class FunctionsApiResponseProcessor {
      */
      public async createFunctionWithHttpInfo(response: ResponseContext): Promise<HttpInfo<FunctionResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: FunctionResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "FunctionResponse", ""
@@ -505,13 +505,13 @@ export class FunctionsApiResponseProcessor {
      * @params response Response returned by the server for a request to deleteFunction
      * @throws ApiException if the response code was not in [200, 299]
      */
-     public async deleteFunctionWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteResponse >> {
+     public async deleteFunctionWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteAsyncResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+        if (isCodeInRange("202", response.httpStatusCode)) {
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
         if (isCodeInRange("401", response.httpStatusCode)) {
@@ -573,10 +573,10 @@ export class FunctionsApiResponseProcessor {
 
         // Work around for missing responses in specification, e.g. for petstore.yaml
         if (response.httpStatusCode >= 200 && response.httpStatusCode <= 299) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
 
@@ -677,7 +677,7 @@ export class FunctionsApiResponseProcessor {
      */
      public async partialUpdateFunctionWithHttpInfo(response: ResponseContext): Promise<HttpInfo<FunctionResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: FunctionResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "FunctionResponse", ""
@@ -847,7 +847,7 @@ export class FunctionsApiResponseProcessor {
      */
      public async updateFunctionWithHttpInfo(response: ResponseContext): Promise<HttpInfo<FunctionResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: FunctionResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "FunctionResponse", ""

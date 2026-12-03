@@ -19,11 +19,11 @@ export class TokenPair {
     /**
     * The access_token is a short-lived token (e.g., 10 minutes) used for API authentication in the Authorization: Bearer <access_token> header.
     */
-    'accessToken': string;
+    'accessToken'?: string;
     /**
     * A long-lived JWT token used to refresh the access_token without requiring the user to authenticate again.
     */
-    'refreshToken': string;
+    'refreshToken'?: string;
     /**
     * Discriminator field for LoginResponse
     */

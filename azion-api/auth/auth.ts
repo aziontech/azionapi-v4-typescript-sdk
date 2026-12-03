@@ -42,26 +42,6 @@ export class BearerAuthAuthentication implements SecurityAuthentication {
 }
 
 /**
- * Applies apiKey authentication to the request context.
- */
-export class TokenAuthAuthentication implements SecurityAuthentication {
-    /**
-     * Configures this api key authentication with the necessary properties
-     *
-     * @param apiKey: The api key to be used for every request
-     */
-    public constructor(private apiKey: string) {}
-
-    public getName(): string {
-        return "TokenAuth";
-    }
-
-    public applySecurityAuthentication(context: RequestContext) {
-        context.setHeaderParam("Authorization", this.apiKey);
-    }
-}
-
-/**
  * Applies http authentication to the request context.
  */
 export class JwtMfaAuthenticationAuthentication implements SecurityAuthentication {
@@ -104,7 +84,7 @@ export class JwtRefreshAuthenticationAuthentication implements SecurityAuthentic
 /**
  * Applies apiKey authentication to the request context.
  */
-export class tokenAuthAuthentication implements SecurityAuthentication {
+export class TokenAuthAuthentication implements SecurityAuthentication {
     /**
      * Configures this api key authentication with the necessary properties
      *
@@ -113,7 +93,7 @@ export class tokenAuthAuthentication implements SecurityAuthentication {
     public constructor(private apiKey: string) {}
 
     public getName(): string {
-        return "tokenAuth";
+        return "TokenAuth";
     }
 
     public applySecurityAuthentication(context: RequestContext) {
@@ -124,10 +104,9 @@ export class tokenAuthAuthentication implements SecurityAuthentication {
 export type AuthMethods = {
     "default"?: SecurityAuthentication,
     "BearerAuth"?: SecurityAuthentication,
-    "TokenAuth"?: SecurityAuthentication,
     "JwtMfaAuthentication"?: SecurityAuthentication,
     "JwtRefreshAuthentication"?: SecurityAuthentication,
-    "tokenAuth"?: SecurityAuthentication
+    "TokenAuth"?: SecurityAuthentication
 }
 
 export type ApiKeyConfiguration = string;
@@ -139,10 +118,9 @@ export type HttpSignatureConfiguration = unknown; // TODO: Implement
 export type AuthMethodsConfiguration = {
     "default"?: SecurityAuthentication,
     "BearerAuth"?: HttpBearerConfiguration,
-    "TokenAuth"?: ApiKeyConfiguration,
     "JwtMfaAuthentication"?: HttpBearerConfiguration,
     "JwtRefreshAuthentication"?: HttpBearerConfiguration,
-    "tokenAuth"?: ApiKeyConfiguration
+    "TokenAuth"?: ApiKeyConfiguration
 }
 
 /**
@@ -163,12 +141,6 @@ export function configureAuthMethods(config: AuthMethodsConfiguration | undefine
         );
     }
 
-    if (config["TokenAuth"]) {
-        authMethods["TokenAuth"] = new TokenAuthAuthentication(
-            config["TokenAuth"]
-        );
-    }
-
     if (config["JwtMfaAuthentication"]) {
         authMethods["JwtMfaAuthentication"] = new JwtMfaAuthenticationAuthentication(
             config["JwtMfaAuthentication"]["tokenProvider"]
@@ -181,9 +153,9 @@ export function configureAuthMethods(config: AuthMethodsConfiguration | undefine
         );
     }
 
-    if (config["tokenAuth"]) {
-        authMethods["tokenAuth"] = new tokenAuthAuthentication(
-            config["tokenAuth"]
+    if (config["TokenAuth"]) {
+        authMethods["TokenAuth"] = new TokenAuthAuthentication(
+            config["TokenAuth"]
         );
     }
 

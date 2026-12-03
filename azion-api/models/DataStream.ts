@@ -16,12 +16,12 @@ import { Transform } from '../models/Transform';
 import { HttpFile } from '../http/http';
 
 export class DataStream {
-    'id': number;
+    'id'?: number;
     'name': string;
-    'lastEditor': string;
-    'created': Date;
-    'lastModified': Date;
-    'productVersion': string;
+    'lastEditor'?: string;
+    'created'?: Date;
+    'lastModified'?: Date;
+    'productVersion'?: string;
     'active'?: boolean;
     'inputs': Array<InputInputDataSourceAttributes>;
     'transform': Array<Transform>;

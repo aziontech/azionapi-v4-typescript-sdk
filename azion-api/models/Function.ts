@@ -17,26 +17,32 @@ import { RuntimeEnum } from '../models/RuntimeEnum';
 import { HttpFile } from '../http/http';
 
 export class Function {
-    'id': number;
+    'id'?: number;
     'name': string;
-    'lastEditor': string;
-    'lastModified': Date;
-    'productVersion': string;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'productVersion'?: string;
     'active'?: boolean;
     'runtime'?: RuntimeEnum;
     'executionEnvironment'?: ExecutionEnvironmentEnum;
     'defaultArgs'?: FunctionDefaultArgs;
     'azionForm'?: FunctionAzionForm;
-    'referenceCount': number;
+    'referenceCount'?: number;
     /**
     * Installed version, which may not be the latest if the vendor has released updates since installation.
     */
-    'version': string;
-    'vendor': string;
-    'isVersioned': boolean;
-    'resourceVersion': number | null;
-    'versionState': string | null;
-    'versionId': string | null;
+    'version'?: string;
+    'vendor'?: string;
+    /**
+    * ID of the version metadata (use in /versions/{id} URLs)
+    */
+    'versionId'?: string | null;
+    /**
+    * Build state of this version (queued, building, ready, error, ...)
+    */
+    'versionState'?: string | null;
+    'isVersioned'?: boolean;
+    'resourceVersion'?: number | null;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -122,6 +128,18 @@ export class Function {
             "format": ""
         },
         {
+            "name": "versionId",
+            "baseName": "version_id",
+            "type": "string",
+            "format": ""
+        },
+        {
+            "name": "versionState",
+            "baseName": "version_state",
+            "type": "string",
+            "format": ""
+        },
+        {
             "name": "isVersioned",
             "baseName": "is_versioned",
             "type": "boolean",
@@ -132,18 +150,6 @@ export class Function {
             "baseName": "resource_version",
             "type": "number",
             "format": "int64"
-        },
-        {
-            "name": "versionState",
-            "baseName": "version_state",
-            "type": "string",
-            "format": ""
-        },
-        {
-            "name": "versionId",
-            "baseName": "version_id",
-            "type": "string",
-            "format": ""
         }    ];
 
     static getAttributeTypeMap() {

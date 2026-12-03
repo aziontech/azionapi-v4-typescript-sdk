@@ -9,7 +9,7 @@ import {SecurityAuthentication} from '../auth/auth';
 
 
 import { CloneWAFRequest } from '../models/CloneWAFRequest';
-import { DeleteResponse } from '../models/DeleteResponse';
+import { DeleteAsyncResponse } from '../models/DeleteAsyncResponse';
 import { ErrorResponse } from '../models/ErrorResponse';
 import { PaginatedWAFList } from '../models/PaginatedWAFList';
 import { PatchedWAFRequest } from '../models/PatchedWAFRequest';
@@ -442,7 +442,7 @@ export class WAFsApiResponseProcessor {
      */
      public async cloneWafWithHttpInfo(response: ResponseContext): Promise<HttpInfo<WAFResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: WAFResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "WAFResponse", ""
@@ -527,7 +527,7 @@ export class WAFsApiResponseProcessor {
      */
      public async createWafWithHttpInfo(response: ResponseContext): Promise<HttpInfo<WAFResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: WAFResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "WAFResponse", ""
@@ -610,13 +610,13 @@ export class WAFsApiResponseProcessor {
      * @params response Response returned by the server for a request to deleteWaf
      * @throws ApiException if the response code was not in [200, 299]
      */
-     public async deleteWafWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteResponse >> {
+     public async deleteWafWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteAsyncResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+        if (isCodeInRange("202", response.httpStatusCode)) {
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
         if (isCodeInRange("401", response.httpStatusCode)) {
@@ -678,10 +678,10 @@ export class WAFsApiResponseProcessor {
 
         // Work around for missing responses in specification, e.g. for petstore.yaml
         if (response.httpStatusCode >= 200 && response.httpStatusCode <= 299) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
 
@@ -782,7 +782,7 @@ export class WAFsApiResponseProcessor {
      */
      public async partialUpdateWafWithHttpInfo(response: ResponseContext): Promise<HttpInfo<WAFResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: WAFResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "WAFResponse", ""
@@ -952,7 +952,7 @@ export class WAFsApiResponseProcessor {
      */
      public async updateWafWithHttpInfo(response: ResponseContext): Promise<HttpInfo<WAFResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: WAFResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "WAFResponse", ""

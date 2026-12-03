@@ -13,12 +13,12 @@
 import { HttpFile } from '../http/http';
 
 export class Template {
-    'id': number;
+    'id'?: number;
     'name': string;
-    'lastEditor': string;
-    'createdAt': Date;
-    'lastModified': Date;
-    'custom': boolean;
+    'lastEditor'?: string;
+    'createdAt'?: Date;
+    'lastModified'?: Date;
+    'custom'?: boolean;
     'active'?: boolean;
     'dataSet': string;
 

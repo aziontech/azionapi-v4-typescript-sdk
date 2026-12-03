@@ -13,31 +13,31 @@
 import { HttpFile } from '../http/http';
 
 export class CertificateRevocationList {
-    'id': number;
+    'id'?: number;
     'name': string;
     /**
     * Indicates if the certificate revocation list is active. This field cannot be set to false.
     */
     'active'?: boolean;
-    'lastEditor': string;
+    'lastEditor'?: string;
     /**
     * Timestamp of the certificate revocation list creation on the platform.
     */
-    'createdAt': Date | null;
+    'createdAt'?: Date | null;
     /**
     * Timestamp of the last modification made to the certificate content on the platform.
     */
-    'lastModified': Date;
-    'productVersion': string;
-    'issuer': string;
+    'lastModified'?: Date;
+    'productVersion'?: string;
+    'issuer'?: string;
     /**
     * Timestamp of the last update issued by the certification revocation list issuer.
     */
-    'lastUpdate': Date;
+    'lastUpdate'?: Date;
     /**
     * Timestamp of the next scheduled update from the certification revocation list issuer.
     */
-    'nextUpdate': Date;
+    'nextUpdate'?: Date;
     'crl': string;
 
     static readonly discriminator: string | undefined = undefined;

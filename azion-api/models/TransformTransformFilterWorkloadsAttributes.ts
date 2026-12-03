@@ -15,7 +15,7 @@ import { HttpFile } from '../http/http';
 
 export class TransformTransformFilterWorkloadsAttributes {
     /**
-    * Type identifier for this endpoint (filter_workloads)
+    * Discriminator field for Transform
     */
     'type': TransformTransformFilterWorkloadsAttributesTypeEnum;
     'attributes': TransformFilterWorkloads;

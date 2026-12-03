@@ -18,15 +18,15 @@ import { HttpFile } from '../http/http';
 * Serializer for Application Function Instances
 */
 export class FunctionInstance {
-    'id': number;
+    'id'?: number;
     'name': string;
     'args'?: FirewallFunctionInstanceArgs;
     'azionForm'?: FunctionAzionForm;
     '_function': number;
     'active'?: boolean;
-    'lastEditor': string;
-    'lastModified': Date;
-    'createdAt': Date;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'createdAt'?: Date;
 
     static readonly discriminator: string | undefined = undefined;
 

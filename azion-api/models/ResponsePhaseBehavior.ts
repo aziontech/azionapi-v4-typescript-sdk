@@ -16,6 +16,9 @@ import { BehaviorNoArgs } from '../models/BehaviorNoArgs';
 import { HttpFile } from '../http/http';
 
 /**
+* Behaviors that need a module enabled on the application:  - `run_function`: `modules.functions.enabled` - `set_cookie`: `modules.application_accelerator.enabled` - `capture_match_groups`: `modules.application_accelerator.enabled`  In this phase, `run_function` accepts only Lua functions.
+*/
+/**
  * @type ResponsePhaseBehavior
  * Type
  * @export
@@ -24,6 +27,7 @@ export type ResponsePhaseBehavior = BehaviorArgs | BehaviorCapture | BehaviorNoA
 
 /**
 * @type ResponsePhaseBehaviorClass
+    * Behaviors that need a module enabled on the application:  - `run_function`: `modules.functions.enabled` - `set_cookie`: `modules.application_accelerator.enabled` - `capture_match_groups`: `modules.application_accelerator.enabled`  In this phase, `run_function` accepts only Lua functions.
 * @export
 */
 export class ResponsePhaseBehaviorClass {

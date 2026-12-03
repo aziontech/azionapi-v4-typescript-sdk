@@ -272,7 +272,7 @@ export class DigitalCertificatesCertificateRevocationListsApiRequestFactory exte
 
     /**
      * Update one or more fields of an existing certificate revocation lists (CRL) without affecting other fields.
-     * Update a certificate revocation lists (CRL)
+     * Partially update a certificate revocation lists (CRL)
      * @param crlId The unique identifier of the certificate revocation list
      * @param patchedCertificateRevocationList 
      */

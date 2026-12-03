@@ -19,7 +19,7 @@ export class DatabaseDetail {
     /**
     * Unique identifier for the database
     */
-    'id': number;
+    'id'?: number;
     /**
     * Name of the database
     */
@@ -27,7 +27,7 @@ export class DatabaseDetail {
     /**
     * Current status of the database  * `creating` - creating * `created` - created * `deleting` - deleting
     */
-    'status': DatabaseDetailStatusEnum;
+    'status'?: DatabaseDetailStatusEnum;
     /**
     * Whether the database is active
     */
@@ -35,15 +35,15 @@ export class DatabaseDetail {
     /**
     * Last modification timestamp
     */
-    'lastModified': Date;
+    'lastModified'?: Date;
     /**
     * Last editor of the schema.
     */
-    'lastEditor': string | null;
+    'lastEditor'?: string | null;
     /**
     * Product version
     */
-    'productVersion': string;
+    'productVersion'?: string;
 
     static readonly discriminator: string | undefined = undefined;
 

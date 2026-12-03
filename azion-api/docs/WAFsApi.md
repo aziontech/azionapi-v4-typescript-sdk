@@ -1,6 +1,6 @@
 # .WAFsApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
@@ -67,7 +67,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**201** | WAF cloned successfully. |  -  |
+**202** | WAF clone accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -99,7 +99,6 @@ const request: WAFsApiCreateWafRequest = {
   wAFRequest: {
     active: true,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
-    productVersion: "1.0",
     engineSettings: {
       engineVersion: null,
       type: null,
@@ -147,7 +146,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**201** | WAF created successfully. |  -  |
+**202** | WAF creation accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -160,7 +159,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteWaf**
-> DeleteResponse deleteWaf()
+> DeleteAsyncResponse deleteWaf()
 
 Delete a specific WAF in your account.
 
@@ -193,7 +192,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**DeleteResponse**
+**DeleteAsyncResponse**
 
 ### Authorization
 
@@ -208,7 +207,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | WAF deleted successfully. |  -  |
+**202** | WAF deletion accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -321,7 +320,6 @@ const request: WAFsApiPartialUpdateWafRequest = {
   patchedWAFRequest: {
     active: true,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
-    productVersion: "1.0",
     engineSettings: {
       engineVersion: null,
       type: null,
@@ -370,7 +368,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | WAF partially updated successfully. |  -  |
+**202** | WAF partial update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -468,7 +466,6 @@ const request: WAFsApiUpdateWafRequest = {
   wAFRequest: {
     active: true,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
-    productVersion: "1.0",
     engineSettings: {
       engineVersion: null,
       type: null,
@@ -517,7 +514,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | WAF updated successfully. |  -  |
+**202** | WAF update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |

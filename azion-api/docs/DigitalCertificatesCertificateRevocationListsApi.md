@@ -1,13 +1,13 @@
 # .DigitalCertificatesCertificateRevocationListsApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**createCertificateRevocationList**](DigitalCertificatesCertificateRevocationListsApi.md#createCertificateRevocationList) | **POST** /workspace/tls/crls | Create a certificate revocation lists (CRL)
 [**deleteCertificateRevocationList**](DigitalCertificatesCertificateRevocationListsApi.md#deleteCertificateRevocationList) | **DELETE** /workspace/tls/crls/{crl_id} | Delete a certificate revocation list
 [**listCertificateRevocationLists**](DigitalCertificatesCertificateRevocationListsApi.md#listCertificateRevocationLists) | **GET** /workspace/tls/crls | List certificate revocation lists (CRL)
-[**partialUpdateCertificateRevocationList**](DigitalCertificatesCertificateRevocationListsApi.md#partialUpdateCertificateRevocationList) | **PATCH** /workspace/tls/crls/{crl_id} | Update a certificate revocation lists (CRL)
+[**partialUpdateCertificateRevocationList**](DigitalCertificatesCertificateRevocationListsApi.md#partialUpdateCertificateRevocationList) | **PATCH** /workspace/tls/crls/{crl_id} | Partially update a certificate revocation lists (CRL)
 [**retrieveCertificateRevocationList**](DigitalCertificatesCertificateRevocationListsApi.md#retrieveCertificateRevocationList) | **GET** /workspace/tls/crls/{crl_id} | Retrieve details from a certificate revocation lists (CRL)
 [**updateCertificateRevocationList**](DigitalCertificatesCertificateRevocationListsApi.md#updateCertificateRevocationList) | **PUT** /workspace/tls/crls/{crl_id} | Update a certificate revocation lists (CRL)
 

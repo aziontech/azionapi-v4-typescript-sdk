@@ -11,14 +11,13 @@
  */
 
 import { ConnectorLiveIngestAttributesRequest } from '../models/ConnectorLiveIngestAttributesRequest';
-import { OriginTypeEnum } from '../models/OriginTypeEnum';
 import { HttpFile } from '../http/http';
 
 export class PatchedConnectorLiveIngestRequest {
     'name'?: string;
     'active'?: boolean;
-    'type': OriginTypeEnum;
     'attributes'?: ConnectorLiveIngestAttributesRequest;
+    'type': PatchedConnectorLiveIngestRequestTypeEnum;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -38,15 +37,15 @@ export class PatchedConnectorLiveIngestRequest {
             "format": ""
         },
         {
-            "name": "type",
-            "baseName": "type",
-            "type": "OriginTypeEnum",
-            "format": ""
-        },
-        {
             "name": "attributes",
             "baseName": "attributes",
             "type": "ConnectorLiveIngestAttributesRequest",
+            "format": ""
+        },
+        {
+            "name": "type",
+            "baseName": "type",
+            "type": "PatchedConnectorLiveIngestRequestTypeEnum",
             "format": ""
         }    ];
 
@@ -58,4 +57,7 @@ export class PatchedConnectorLiveIngestRequest {
     }
 }
 
+export enum PatchedConnectorLiveIngestRequestTypeEnum {
+    LiveIngest = 'live_ingest'
+}
 

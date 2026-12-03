@@ -1,6 +1,6 @@
 # .ApplicationsApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
@@ -67,7 +67,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**201** | Application cloned successfully. |  -  |
+**202** | Application clone accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -138,7 +138,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**201** | Application created successfully. |  -  |
+**202** | Application creation accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -151,7 +151,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteApplication**
-> DeleteResponse deleteApplication()
+> DeleteAsyncResponse deleteApplication()
 
 Delete a specific Application in your account.
 
@@ -184,7 +184,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**DeleteResponse**
+**DeleteAsyncResponse**
 
 ### Authorization
 
@@ -199,7 +199,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Application deleted successfully. |  -  |
+**202** | Application deletion accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -364,7 +364,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Application partially updated successfully. |  -  |
+**202** | Application partial update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -502,7 +502,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Application updated successfully. |  -  |
+**202** | Application update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |

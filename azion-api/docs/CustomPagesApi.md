@@ -1,6 +1,6 @@
 # .CustomPagesApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
@@ -35,15 +35,7 @@ const request: CustomPagesApiCreateCustomPageRequest = {
     pages: [
       {
         code: "default",
-        page: {
-          type: "page_connector",
-          attributes: {
-            connector: 1,
-            ttl: 0,
-            uri: "jUR,rZ#UM/?R,Fp^l6$ARj",
-            customStatusCode: 100,
-          },
-        },
+        page: null,
       },
     ],
   },
@@ -78,7 +70,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**201** | Custom page created successfully. |  -  |
+**202** | Custom page creation accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -91,7 +83,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteCustomPage**
-> DeleteResponse deleteCustomPage()
+> DeleteAsyncResponse deleteCustomPage()
 
 Delete a specific Custom Page in your account.
 
@@ -124,7 +116,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**DeleteResponse**
+**DeleteAsyncResponse**
 
 ### Authorization
 
@@ -139,7 +131,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Custom page deleted successfully. |  -  |
+**202** | Custom page deletion accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -267,15 +259,7 @@ const request: CustomPagesApiPartialUpdateCustomPageRequest = {
     pages: [
       {
         code: "default",
-        page: {
-          type: "page_connector",
-          attributes: {
-            connector: 1,
-            ttl: 0,
-            uri: "jUR,rZ#UM/?R,Fp^l6$ARj",
-            customStatusCode: 100,
-          },
-        },
+        page: null,
       },
     ],
   },
@@ -311,7 +295,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Custom page partially updated successfully. |  -  |
+**202** | Custom page partial update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -412,15 +396,7 @@ const request: CustomPagesApiUpdateCustomPageRequest = {
     pages: [
       {
         code: "default",
-        page: {
-          type: "page_connector",
-          attributes: {
-            connector: 1,
-            ttl: 0,
-            uri: "jUR,rZ#UM/?R,Fp^l6$ARj",
-            customStatusCode: 100,
-          },
-        },
+        page: null,
       },
     ],
   },
@@ -456,7 +432,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Custom page updated successfully. |  -  |
+**202** | Custom page update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |

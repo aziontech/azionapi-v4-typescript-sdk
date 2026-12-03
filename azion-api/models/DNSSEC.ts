@@ -18,8 +18,8 @@ export class DNSSEC {
     /**
     * * `unconfigured` - unconfigured * `waiting` - waiting * `ready` - ready
     */
-    'status': DNSSECStatusEnum;
-    'delegationSigner': DelegationSigner | null;
+    'status'?: DNSSECStatusEnum;
+    'delegationSigner'?: DelegationSigner | null;
 
     static readonly discriminator: string | undefined = undefined;
 

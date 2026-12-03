@@ -13,12 +13,12 @@
 import { HttpFile } from '../http/http';
 
 export class Zone {
-    'id': number;
+    'id'?: number;
     'name': string;
     'domain': string;
     'active': boolean;
-    'nameservers': Array<string>;
-    'productVersion': string;
+    'nameservers'?: Array<string>;
+    'productVersion'?: string;
 
     static readonly discriminator: string | undefined = undefined;
 

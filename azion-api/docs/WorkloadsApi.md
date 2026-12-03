@@ -1,9 +1,10 @@
 # .WorkloadsApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
+[**checkWorkloadDomainAvailability**](WorkloadsApi.md#checkWorkloadDomainAvailability) | **GET** /workspace/workloads/domains/availability | Check the availability of a Workload domain
 [**createWorkload**](WorkloadsApi.md#createWorkload) | **POST** /workspace/workloads | Create an Workload
 [**deleteWorkload**](WorkloadsApi.md#deleteWorkload) | **DELETE** /workspace/workloads/{workload_id} | Delete an Workload
 [**listWorkloads**](WorkloadsApi.md#listWorkloads) | **GET** /workspace/workloads | List Workloads
@@ -11,6 +12,70 @@ Method | HTTP request | Description
 [**retrieveWorkload**](WorkloadsApi.md#retrieveWorkload) | **GET** /workspace/workloads/{workload_id} | Retrieve details of an Workload
 [**updateWorkload**](WorkloadsApi.md#updateWorkload) | **PUT** /workspace/workloads/{workload_id} | Update an Workload
 
+
+# **checkWorkloadDomainAvailability**
+> WorkloadDomainAvailabilityResponse checkWorkloadDomainAvailability()
+
+Check whether a domain under the Azion workload suffix can be given to a new Workload, without creating anything.
+
+### Example
+
+
+```typescript
+import { createConfiguration, WorkloadsApi } from '';
+import type { WorkloadsApiCheckWorkloadDomainAvailabilityRequest } from '';
+
+const configuration = createConfiguration();
+const apiInstance = new WorkloadsApi(configuration);
+
+const request: WorkloadsApiCheckWorkloadDomainAvailabilityRequest = {
+    // The domain to check, under the Azion workload suffix.
+  domain: "domain_example",
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.checkWorkloadDomainAvailability(request);
+console.log('API called successfully. Returned data:', data);
+```
+
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **domain** | [**string**] | The domain to check, under the Azion workload suffix. | defaults to undefined
+ **fields** | [**string**] | Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. | (optional) defaults to undefined
+
+
+### Return type
+
+**WorkloadDomainAvailabilityResponse**
+
+### Authorization
+
+[TokenAuth](README.md#TokenAuth), [BearerAuth](README.md#BearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | Domain availability checked successfully. |  -  |
+**401** | Authentication Failed |  -  |
+**403** | Permission Denied |  -  |
+**400** | Validation Error |  -  |
+**404** | Not Found |  -  |
+**405** | Method Not Allowed |  -  |
+**406** | Not Acceptable |  -  |
+**429** | Throttled |  -  |
+**500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **createWorkload**
 > WorkloadResponse createWorkload(workloadRequest)
@@ -72,7 +137,6 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**201** | Workload created successfully. |  -  |
 **202** | Workload creation accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
@@ -86,7 +150,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteWorkload**
-> DeleteResponse deleteWorkload()
+> DeleteAsyncResponse deleteWorkload()
 
 Delete a specific Workload in your account.
 
@@ -119,7 +183,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**DeleteResponse**
+**DeleteAsyncResponse**
 
 ### Authorization
 
@@ -134,7 +198,6 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Workload deleted successfully. |  -  |
 **202** | Workload deletion accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
@@ -313,7 +376,6 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Workload partially updated successfully. |  -  |
 **202** | Workload partial update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
@@ -453,7 +515,6 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Workload updated successfully. |  -  |
 **202** | Workload update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |

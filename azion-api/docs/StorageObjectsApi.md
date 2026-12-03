@@ -1,6 +1,6 @@
 # .StorageObjectsApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
@@ -71,6 +71,9 @@ Name | Type | Description  | Notes
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **201** |  |  -  |
+**401** | Authentication Failed |  -  |
+**403** | Permission Denied |  -  |
+**429** | Throttled |  -  |
 **500** | Internal Server Error |  -  |
 
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
@@ -96,7 +99,7 @@ const request: StorageObjectsApiCreateObjectKeyRequest = {
     // The key/path of the object within the bucket
   objectKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
     // The MIME type of the object being uploaded (Renamed from Content-Type to avoid SDK conflicts) (optional)
-  storageContentType: "Storage-Content-Type_example",
+  storageContentType: "jUR,rZ#UM/?R,Fp^l6$ARj",
   
   body: { data: Buffer.from(fs.readFileSync('/path/to/file', 'utf-8')), name: '/path/to/file' },
 };
@@ -375,7 +378,7 @@ const request: StorageObjectsApiUpdateObjectKeyRequest = {
     // The key/path of the object within the bucket
   objectKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
     // The MIME type of the object being uploaded (Renamed from Content-Type to avoid SDK conflicts) (optional)
-  storageContentType: "Storage-Content-Type_example",
+  storageContentType: "jUR,rZ#UM/?R,Fp^l6$ARj",
   
   body: { data: Buffer.from(fs.readFileSync('/path/to/file', 'utf-8')), name: '/path/to/file' },
 };

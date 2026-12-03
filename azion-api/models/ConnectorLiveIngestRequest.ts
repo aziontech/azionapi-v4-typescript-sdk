@@ -16,8 +16,8 @@ import { HttpFile } from '../http/http';
 export class ConnectorLiveIngestRequest {
     'name': string;
     'active'?: boolean;
-    'type': ConnectorLiveIngestRequestTypeEnum;
     'attributes': ConnectorLiveIngestAttributesRequest;
+    'type': ConnectorLiveIngestRequestTypeEnum;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -37,15 +37,15 @@ export class ConnectorLiveIngestRequest {
             "format": ""
         },
         {
-            "name": "type",
-            "baseName": "type",
-            "type": "ConnectorLiveIngestRequestTypeEnum",
-            "format": ""
-        },
-        {
             "name": "attributes",
             "baseName": "attributes",
             "type": "ConnectorLiveIngestAttributesRequest",
+            "format": ""
+        },
+        {
+            "name": "type",
+            "baseName": "type",
+            "type": "ConnectorLiveIngestRequestTypeEnum",
             "format": ""
         }    ];
 
@@ -58,8 +58,6 @@ export class ConnectorLiveIngestRequest {
 }
 
 export enum ConnectorLiveIngestRequestTypeEnum {
-    Http = 'http',
-    Storage = 'storage',
     LiveIngest = 'live_ingest'
 }
 

@@ -14,25 +14,55 @@ import { ConnectorHTTPAttributes } from '../models/ConnectorHTTPAttributes';
 import { HttpFile } from '../http/http';
 
 export class ConnectorHTTP {
-    'id': number;
+    'isVersioned'?: boolean;
+    'version'?: number | null;
+    /**
+    * ID of the version metadata (use in /versions/{id} URLs)
+    */
+    'versionId'?: string | null;
+    /**
+    * Build state of this version (queued, building, ready, error, ...)
+    */
+    'versionState'?: string | null;
+    'id'?: number;
     'name': string;
-    'lastEditor': string;
-    'lastModified': Date;
-    'createdAt': Date;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'createdAt'?: Date;
     'active'?: boolean;
-    'productVersion': string;
-    'type': ConnectorHTTPTypeEnum;
-    'isVersioned': boolean;
-    'version': number | null;
-    'versionState': string | null;
-    'versionId': string | null;
+    'productVersion'?: string;
     'attributes': ConnectorHTTPAttributes;
+    'type': ConnectorHTTPTypeEnum;
 
     static readonly discriminator: string | undefined = undefined;
 
     static readonly mapping: {[index: string]: string} | undefined = undefined;
 
     static readonly attributeTypeMap: Array<{name: string, baseName: string, type: string, format: string}> = [
+        {
+            "name": "isVersioned",
+            "baseName": "is_versioned",
+            "type": "boolean",
+            "format": ""
+        },
+        {
+            "name": "version",
+            "baseName": "version",
+            "type": "number",
+            "format": "int64"
+        },
+        {
+            "name": "versionId",
+            "baseName": "version_id",
+            "type": "string",
+            "format": ""
+        },
+        {
+            "name": "versionState",
+            "baseName": "version_state",
+            "type": "string",
+            "format": ""
+        },
         {
             "name": "id",
             "baseName": "id",
@@ -76,39 +106,15 @@ export class ConnectorHTTP {
             "format": ""
         },
         {
-            "name": "type",
-            "baseName": "type",
-            "type": "ConnectorHTTPTypeEnum",
-            "format": ""
-        },
-        {
-            "name": "isVersioned",
-            "baseName": "is_versioned",
-            "type": "boolean",
-            "format": ""
-        },
-        {
-            "name": "version",
-            "baseName": "version",
-            "type": "number",
-            "format": "int64"
-        },
-        {
-            "name": "versionState",
-            "baseName": "version_state",
-            "type": "string",
-            "format": ""
-        },
-        {
-            "name": "versionId",
-            "baseName": "version_id",
-            "type": "string",
-            "format": ""
-        },
-        {
             "name": "attributes",
             "baseName": "attributes",
             "type": "ConnectorHTTPAttributes",
+            "format": ""
+        },
+        {
+            "name": "type",
+            "baseName": "type",
+            "type": "ConnectorHTTPTypeEnum",
             "format": ""
         }    ];
 
@@ -121,8 +127,6 @@ export class ConnectorHTTP {
 }
 
 export enum ConnectorHTTPTypeEnum {
-    Http = 'http',
-    Storage = 'storage',
-    LiveIngest = 'live_ingest'
+    Http = 'http'
 }
 

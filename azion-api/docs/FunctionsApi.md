@@ -1,6 +1,6 @@
 # .FunctionsApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
@@ -73,7 +73,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**201** | Function created successfully. |  -  |
+**202** | Function creation accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -86,7 +86,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteFunction**
-> DeleteResponse deleteFunction()
+> DeleteAsyncResponse deleteFunction()
 
 Delete a specific Function in your account.
 
@@ -119,7 +119,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**DeleteResponse**
+**DeleteAsyncResponse**
 
 ### Authorization
 
@@ -134,7 +134,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Function deleted successfully. |  -  |
+**202** | Function deletion accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -307,7 +307,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Function partially updated successfully. |  -  |
+**202** | Function partial update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |
@@ -447,7 +447,7 @@ Name | Type | Description  | Notes
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Function updated successfully. |  -  |
+**202** | Function update accepted and processing asynchronously. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |

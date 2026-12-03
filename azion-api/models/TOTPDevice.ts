@@ -13,7 +13,7 @@
 import { HttpFile } from '../http/http';
 
 export class TOTPDevice {
-    'url': string;
+    'url'?: string;
 
     static readonly discriminator: string | undefined = undefined;
 

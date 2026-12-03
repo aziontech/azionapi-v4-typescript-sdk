@@ -15,7 +15,7 @@ import { HttpFile } from '../http/http';
 
 export class InputInputDataSourceAttributesRequest {
     /**
-    * Type identifier for this endpoint (raw_logs)
+    * Discriminator field for InputRequest
     */
     'type': InputInputDataSourceAttributesRequestTypeEnum;
     'attributes': InputDataSourceRequest;

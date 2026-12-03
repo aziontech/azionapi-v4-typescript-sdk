@@ -15,16 +15,16 @@ import { FirewallCriterionField } from '../models/FirewallCriterionField';
 import { HttpFile } from '../http/http';
 
 export class FirewallRule {
-    'id': number;
+    'id'?: number;
     'name': string;
-    'lastEditor': string;
-    'lastModified': Date;
-    'createdAt': Date;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'createdAt'?: Date;
     'active'?: boolean;
     'criteria': Array<Array<FirewallCriterionField>>;
     'behaviors': Array<FirewallBehavior>;
     'description'?: string;
-    'order': number;
+    'order'?: number;
 
     static readonly discriminator: string | undefined = undefined;
 

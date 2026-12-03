@@ -14,18 +14,24 @@ import { PageBase } from '../models/PageBase';
 import { HttpFile } from '../http/http';
 
 export class CustomPage {
-    'id': number;
+    'id'?: number;
     'name': string;
-    'lastEditor': string;
-    'lastModified': Date;
-    'createdAt': Date;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'createdAt'?: Date;
     'active'?: boolean;
-    'productVersion': string;
+    'productVersion'?: string;
     'pages': Array<PageBase>;
-    'isVersioned': boolean;
-    'version': number | null;
-    'versionState': string | null;
-    'versionId': string | null;
+    /**
+    * ID of the version metadata (use in /versions/{id} URLs)
+    */
+    'versionId'?: string | null;
+    /**
+    * Build state of this version (queued, building, ready, error, ...)
+    */
+    'versionState'?: string | null;
+    'isVersioned'?: boolean;
+    'version'?: number | null;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -81,6 +87,18 @@ export class CustomPage {
             "format": ""
         },
         {
+            "name": "versionId",
+            "baseName": "version_id",
+            "type": "string",
+            "format": ""
+        },
+        {
+            "name": "versionState",
+            "baseName": "version_state",
+            "type": "string",
+            "format": ""
+        },
+        {
             "name": "isVersioned",
             "baseName": "is_versioned",
             "type": "boolean",
@@ -91,18 +109,6 @@ export class CustomPage {
             "baseName": "version",
             "type": "number",
             "format": "int64"
-        },
-        {
-            "name": "versionState",
-            "baseName": "version_state",
-            "type": "string",
-            "format": ""
-        },
-        {
-            "name": "versionId",
-            "baseName": "version_id",
-            "type": "string",
-            "format": ""
         }    ];
 
     static getAttributeTypeMap() {

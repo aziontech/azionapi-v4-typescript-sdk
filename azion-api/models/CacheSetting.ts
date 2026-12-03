@@ -15,11 +15,11 @@ import { CacheSettingsModules } from '../models/CacheSettingsModules';
 import { HttpFile } from '../http/http';
 
 export class CacheSetting {
-    'id': number;
+    'id'?: number;
     'name': string;
     'browserCache'?: BrowserCacheModule;
     'modules'?: CacheSettingsModules;
-    'createdAt': Date | null;
+    'createdAt'?: Date | null;
 
     static readonly discriminator: string | undefined = undefined;
 

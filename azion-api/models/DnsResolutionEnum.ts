@@ -13,9 +13,10 @@
 import { HttpFile } from '../http/http';
 
 /**
-* * `both` - Both * `force_ipv4` - Force IPv4
+* * `both` - Both * `force_ipv4` - Force IPv4 * `force_ipv6` - Force IPv6
 */
 export enum DnsResolutionEnum {
     Both = 'both',
-    ForceIpv4 = 'force_ipv4'
+    ForceIpv4 = 'force_ipv4',
+    ForceIpv6 = 'force_ipv6'
 }

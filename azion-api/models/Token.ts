@@ -13,7 +13,7 @@
 import { HttpFile } from '../http/http';
 
 export class Token {
-    'accessToken': string;
+    'accessToken'?: string;
 
     static readonly discriminator: string | undefined = undefined;
 

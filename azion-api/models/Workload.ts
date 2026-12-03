@@ -17,20 +17,20 @@ import { TLSWorkload } from '../models/TLSWorkload';
 import { HttpFile } from '../http/http';
 
 export class Workload {
-    'id': number;
+    'id'?: number;
     'name': string;
     'active'?: boolean;
-    'lastEditor': string;
-    'lastModified': Date;
-    'createdAt': Date;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'createdAt'?: Date;
     'infrastructure'?: InfrastructureEnum;
     'tls'?: TLSWorkload;
     'protocols'?: Protocols;
     'mtls'?: MTLS;
     'domains'?: Array<string>;
     'workloadDomainAllowAccess'?: boolean;
-    'workloadDomain': string;
-    'productVersion': string;
+    'workloadDomain'?: string;
+    'productVersion'?: string;
 
     static readonly discriminator: string | undefined = undefined;
 

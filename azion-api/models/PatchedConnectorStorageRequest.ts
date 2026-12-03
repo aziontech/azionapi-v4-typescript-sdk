@@ -11,14 +11,13 @@
  */
 
 import { ConnectorStorageAttributesRequest } from '../models/ConnectorStorageAttributesRequest';
-import { OriginTypeEnum } from '../models/OriginTypeEnum';
 import { HttpFile } from '../http/http';
 
 export class PatchedConnectorStorageRequest {
     'name'?: string;
     'active'?: boolean;
-    'type': OriginTypeEnum;
     'attributes'?: ConnectorStorageAttributesRequest;
+    'type': PatchedConnectorStorageRequestTypeEnum;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -38,15 +37,15 @@ export class PatchedConnectorStorageRequest {
             "format": ""
         },
         {
-            "name": "type",
-            "baseName": "type",
-            "type": "OriginTypeEnum",
-            "format": ""
-        },
-        {
             "name": "attributes",
             "baseName": "attributes",
             "type": "ConnectorStorageAttributesRequest",
+            "format": ""
+        },
+        {
+            "name": "type",
+            "baseName": "type",
+            "type": "PatchedConnectorStorageRequestTypeEnum",
             "format": ""
         }    ];
 
@@ -58,4 +57,7 @@ export class PatchedConnectorStorageRequest {
     }
 }
 
+export enum PatchedConnectorStorageRequestTypeEnum {
+    Storage = 'storage'
+}
 

@@ -1,11 +1,11 @@
 # .AuthMFATOTPDeviceApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**createTotpDevice**](AuthMFATOTPDeviceApi.md#createTotpDevice) | **POST** /account/auth/mfa/totp | Create a TOTP device
-[**deleteTotpDevice**](AuthMFATOTPDeviceApi.md#deleteTotpDevice) | **DELETE** /auth/mfa/totp/{device_id} | Delete a TOTP device
+[**deleteTotpDevice**](AuthMFATOTPDeviceApi.md#deleteTotpDevice) | **DELETE** /account/auth/mfa/totp/{device_id} | Delete a TOTP device
 [**listTotpDevices**](AuthMFATOTPDeviceApi.md#listTotpDevices) | **GET** /account/auth/mfa/totp | List of TOTP devices
 
 

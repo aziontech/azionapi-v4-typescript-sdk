@@ -15,16 +15,16 @@ import { ResponsePhaseBehavior } from '../models/ResponsePhaseBehavior';
 import { HttpFile } from '../http/http';
 
 export class ResponsePhaseRule {
-    'id': number;
+    'id'?: number;
     'name': string;
     'active'?: boolean;
     'criteria': Array<Array<ApplicationCriterionField>>;
     'behaviors': Array<ResponsePhaseBehavior>;
     'description'?: string;
-    'order': number;
-    'lastEditor': string | null;
-    'lastModified': Date | null;
-    'createdAt': Date;
+    'order'?: number;
+    'lastEditor'?: string | null;
+    'lastModified'?: Date | null;
+    'createdAt'?: Date;
 
     static readonly discriminator: string | undefined = undefined;
 

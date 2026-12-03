@@ -1,12 +1,13 @@
 # .NetworkListsApi
 
-All URIs are relative to *https://stage-api.azion.com/v4*
+All URIs are relative to *https://api.azion.com/v4*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**createNetworkList**](NetworkListsApi.md#createNetworkList) | **POST** /workspace/network_lists | Create a Network List
 [**deleteNetworkList**](NetworkListsApi.md#deleteNetworkList) | **DELETE** /workspace/network_lists/{network_list_id} | Delete a Network List
 [**listNetworkLists**](NetworkListsApi.md#listNetworkLists) | **GET** /workspace/network_lists | List Network Lists
+[**listOriginShieldIps**](NetworkListsApi.md#listOriginShieldIps) | **GET** /workspace/network_lists/origin_shield | List Origin Shield IPs
 [**partialUpdateNetworkList**](NetworkListsApi.md#partialUpdateNetworkList) | **PATCH** /workspace/network_lists/{network_list_id} | Partially update a Network List
 [**retrieveNetworkList**](NetworkListsApi.md#retrieveNetworkList) | **GET** /workspace/network_lists/{network_list_id} | Retrieve details of a Network List
 [**updateNetworkList**](NetworkListsApi.md#updateNetworkList) | **PUT** /workspace/network_lists/{network_list_id} | Update a Network List
@@ -221,6 +222,67 @@ Name | Type | Description  | Notes
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **200** | List of network lists retrieved successfully. |  -  |
+**401** | Authentication Failed |  -  |
+**403** | Permission Denied |  -  |
+**400** | Validation Error |  -  |
+**404** | Not Found |  -  |
+**405** | Method Not Allowed |  -  |
+**406** | Not Acceptable |  -  |
+**429** | Throttled |  -  |
+**500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
+
+# **listOriginShieldIps**
+> NetworkListOriginShieldIPsResponse listOriginShieldIps()
+
+List all IP addresses of the Azion Origin Shield Network List.
+
+### Example
+
+
+```typescript
+import { createConfiguration, NetworkListsApi } from '';
+import type { NetworkListsApiListOriginShieldIpsRequest } from '';
+
+const configuration = createConfiguration();
+const apiInstance = new NetworkListsApi(configuration);
+
+const request: NetworkListsApiListOriginShieldIpsRequest = {
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.listOriginShieldIps(request);
+console.log('API called successfully. Returned data:', data);
+```
+
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **fields** | [**string**] | Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. | (optional) defaults to undefined
+
+
+### Return type
+
+**NetworkListOriginShieldIPsResponse**
+
+### Authorization
+
+[TokenAuth](README.md#TokenAuth), [BearerAuth](README.md#BearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | Origin Shield IP addresses retrieved successfully. |  -  |
 **401** | Authentication Failed |  -  |
 **403** | Permission Denied |  -  |
 **400** | Validation Error |  -  |

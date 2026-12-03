@@ -48,9 +48,15 @@ On a matching PR the `generate-sdk` job:
 1. Checks out the exact commit that triggered the event (`pull_request.head.sha`).
 2. Installs Node 22, Java 11 and `@openapitools/openapi-generator-cli`. The CLI downloads the
    generator version pinned in [`openapitools.json`](../openapitools.json) (`7.26.0`).
-3. Runs the `typescript` generator into `azion-api/`, with the overrides in
+3. Runs [`scripts/generate-sdk.sh`](../scripts/generate-sdk.sh), which runs the `typescript`
+   generator into `azion-api/` with the overrides in
    [`templates/typescript/`](../templates/typescript) and the current `version` from
-   `azion-api/package.json`, so generation never changes the version.
+   `azion-api/package.json`, so generation never changes the version. The generator reads a
+   temporary copy of the spec with the regexes it cannot parse rewritten, so `azion-api.yaml`
+   stays as delivered. It generates into a staging directory and, only if that succeeds, deletes
+   the files of the previous generation (listed in `azion-api/.openapi-generator/FILES`) and
+   copies the new ones, so APIs and models dropped from the spec disappear from the SDK instead
+   of lingering and breaking the build.
 4. Refreshes `azion-api/package-lock.json` and runs `npm ci` and `npm run build`. If the
    generated code does not compile, the job fails **before** anything is committed.
 5. Commits the result as `chore: regenerate sdk from azion-api.yaml` and pushes it to the PR
@@ -174,8 +180,8 @@ Third-party actions are pinned by commit SHA and kept up to date by Dependabot
 
 ## Manual operations
 
-**Run the generation locally.** Use the command in the
-[README](../README.md#generating-the-sdk), then build with `cd azion-api && npm ci && npm run
+**Run the generation locally.** Run `scripts/generate-sdk.sh` (or with `--docker`, see the
+[README](../README.md#generating-the-sdk)), then build with `cd azion-api && npm ci && npm run
 build`. Run it without changing the spec first: `git status` should stay clean. A diff means
 the generation is not reproducible.
 

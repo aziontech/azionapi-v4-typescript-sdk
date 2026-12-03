@@ -52,12 +52,21 @@ Move the anchor to the front. The new regex matches exactly the same strings:
 ^(?=.{4,253}$)((?!-)[a-zA-Z0-9-]{0,62}[a-zA-Z0-9]\.)+[a-zA-Z]{2,63}$
 ```
 
-Applied in `azion-api.yaml` to `Zone.domain` and `ZoneRequest.domain`. With this change,
-generation completes: 88 API files and 739 models, including `DNSZonesApi.ts`.
+This is applied automatically, to `Zone.domain` and `ZoneRequest.domain`: the generation script
+([`scripts/generate-sdk.sh`](../scripts/generate-sdk.sh)) runs
+[`scripts/fix-spec-patterns.mjs`](../scripts/fix-spec-patterns.mjs), which writes a copy of the
+spec with the new regex, and the generator reads that copy. `azion-api.yaml` is not modified, so
+a fresh spec from the schema processor works as it comes, and the rewrite is skipped on its own
+once the processor delivers the fixed regex. With the rewrite, generation completes.
 
-> **Note:** If `azion-api.yaml` is copied from another source, a fresh copy will bring the
-> error back. Make the same change in the API's source definition, or re-apply it after each
-> update.
+> **Tip:** to find out whether the spec still needs the rewrite, run
+> `scripts/generate-sdk.sh --no-fix` (add `--docker` if you have no Java). It generates from the
+> spec as it is: if it succeeds, the processor already delivers the fixed regex. If it fails,
+> `azion-api/` is left untouched.
+
+> **Note:** the rewrite only knows the regex above. If the generator fails again with this
+> error on another pattern, add a replacement to `REPLACEMENTS` in
+> `scripts/fix-spec-patterns.mjs`, or fix it in the API's source definition.
 
 ### Why the Go generator doesn't fail
 

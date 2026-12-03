@@ -14,6 +14,7 @@ The generated SDK lives in [`azion-api/`](./azion-api) and is published to npm a
 | `azion-api.yaml` | OpenAPI spec for the Azion API v4 (source of truth for the SDK) |
 | `azion-api/` | Generated TypeScript SDK — do not edit by hand |
 | `templates/typescript/` | Overrides for the generator's built-in templates |
+| `scripts/` | `generate-sdk.sh` (runs the generator, used by CI and locally) and `fix-spec-patterns.mjs` |
 | `openapitools.json` | Pins the OpenAPI Generator version used by `openapi-generator-cli` |
 | `docs/` | Documentation: [generation and release flow](./docs/generation-and-release.md) and [generator notes](./docs/OPENAPI_GENERATOR_NOTES.md), the known issues when generating from `azion-api.yaml` |
 
@@ -35,23 +36,44 @@ The generated SDK lives in [`azion-api/`](./azion-api) and is published to npm a
 From the repository root, run:
 
 ```sh
-openapi-generator-cli generate -i azion-api.yaml -g typescript -o ./azion-api \
+scripts/generate-sdk.sh            # needs Java 11+ and openapi-generator-cli
+scripts/generate-sdk.sh --docker   # or Docker, with the official generator image
+scripts/generate-sdk.sh --no-fix   # generate from the spec as it is, without the fixes below
+```
+
+[`generate.yaml`](.github/workflows/generate.yaml) runs the same script, so a local run and
+the CI produce the same output. The script runs the generator like this:
+
+```sh
+openapi-generator-cli generate -i <patched copy of azion-api.yaml> -g typescript -o ./azion-api \
   -t templates/typescript \
   --git-user-id aziontech --git-repo-id azionapi-v4-typescript-sdk \
-  --additional-properties=npmName=@aziontech/azion-api-v4-sdk,npmVersion=0.0.1,licenseName=MIT,disallowAdditionalPropertiesIfNotPresent=false
+  --additional-properties=npmName=@aziontech/azion-api-v4-sdk,npmVersion=<current version>,licenseName=MIT,disallowAdditionalPropertiesIfNotPresent=false
 ```
+
+The script generates into a staging directory and only replaces the contents of `azion-api/`
+when the generation succeeds, so a failed run leaves it untouched. On success it first deletes
+the files the previous run produced (the list in `azion-api/.openapi-generator/FILES`), because
+the generator never removes the APIs and models a new spec drops: they would stay, be compiled
+and be published. Hand-maintained files such as `LICENSE` and `package-lock.json` are not in that
+list and are kept.
+
+`azion-api.yaml` is committed exactly as the schema processor delivers it. The generator reads
+a temporary copy in which [`scripts/fix-spec-patterns.mjs`](./scripts/fix-spec-patterns.mjs)
+rewrites the regexes it cannot parse (see
+[OPENAPI_GENERATOR_NOTES.md](./docs/OPENAPI_GENERATOR_NOTES.md)).
 
 What each option does:
 
 | Option | Purpose |
 | --- | --- |
-| `-i azion-api.yaml` | Input OpenAPI spec |
+| `-i` | Input OpenAPI spec: a temporary copy of `azion-api.yaml` with the regexes fixed |
 | `-g typescript` | Use the `typescript` generator (fetch-based client) |
 | `-o ./azion-api` | Output directory for the generated SDK |
 | `-t templates/typescript` | Template overrides (see [Custom templates](#custom-templates)) |
 | `--git-user-id` / `--git-repo-id` | Builds the `repository.url` in `package.json` (`https://github.com/aziontech/azionapi-v4-typescript-sdk.git`) |
 | `npmName=@aziontech/azion-api-v4-sdk` | Package `name` in the generated `package.json` |
-| `npmVersion=0.0.1` | Package `version` in the generated `package.json`. Keep the current value: the published version comes from the release tag (see [Releasing](#releasing)) |
+| `npmVersion=<current version>` | Package `version` in the generated `package.json`. Keep the current value: the published version comes from the release tag (see [Releasing](#releasing)) |
 | `licenseName=MIT` | `license` in the generated `package.json` (matches [LICENSE](./LICENSE)) |
 | `disallowAdditionalPropertiesIfNotPresent=false` | Allows extra properties on objects whose schema does not declare `additionalProperties`, so new fields returned by the API don't break the client |
 

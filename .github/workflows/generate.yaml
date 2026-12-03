@@ -91,15 +91,9 @@ jobs:
 
       - name: Run OpenAPI Generator
         if: steps.find-yaml.outputs.run_sdk == 'true'
-        run: |
-          # The published version comes from the release tag (release.yaml), so
-          # keep whatever version is on disk to avoid churn in package.json.
-          CURRENT_VERSION=$(node -p "require('./azion-api/package.json').version")
-
-          openapi-generator-cli generate -i azion-api.yaml -g typescript -o ./azion-api \
-            -t templates/typescript \
-            --git-user-id aziontech --git-repo-id azionapi-v4-typescript-sdk \
-            --additional-properties=npmName=@aziontech/azion-api-v4-sdk,npmVersion=${CURRENT_VERSION},licenseName=MIT,disallowAdditionalPropertiesIfNotPresent=false
+        # The script patches the regexes the typescript generator cannot parse in a temporary
+        # copy of the spec, so azion-api.yaml stays exactly as the schema processor delivered it.
+        run: ./scripts/generate-sdk.sh
         shell: bash
 
       - name: Update Lockfile and Build

@@ -13,13 +13,13 @@
 import { HttpFile } from '../http/http';
 
 export class DeviceGroup {
-    'id': number;
+    'id'?: number;
     'name': string;
     /**
     * Enter a valid regular expression pattern to identify user agents.
     */
     'userAgent': string;
-    'createdAt': Date | null;
+    'createdAt'?: Date | null;
 
     static readonly discriminator: string | undefined = undefined;
 

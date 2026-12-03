@@ -76,7 +76,7 @@ export class AuthMFATOTPDeviceApiRequestFactory extends BaseAPIRequestFactory {
 
 
         // Path Params
-        const localVarPath = '/auth/mfa/totp/{device_id}'
+        const localVarPath = '/account/auth/mfa/totp/{device_id}'
             .replace('{device_id}', encodeURIComponent(String(deviceId)));
 
         // Make Request Context

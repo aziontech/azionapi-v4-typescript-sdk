@@ -49,6 +49,6 @@ export class ServerConfiguration<T extends { [key: string]: string }> implements
     }
 }
 
-export const server1 = new ServerConfiguration<{  }>("https://stage-api.azion.com/v4", {  })
+export const server1 = new ServerConfiguration<{  }>("https://api.azion.com/v4", {  })
 
 export const servers = [server1];

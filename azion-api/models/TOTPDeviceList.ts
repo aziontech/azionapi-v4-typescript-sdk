@@ -13,7 +13,7 @@
 import { HttpFile } from '../http/http';
 
 export class TOTPDeviceList {
-    'id': number;
+    'id'?: number;
     /**
     * User\'s full name (alphanumeric, spaces, hyphens, dots)
     */
@@ -29,7 +29,7 @@ export class TOTPDeviceList {
     /**
     * The user that this device belongs to.
     */
-    'userId': number;
+    'userId'?: number;
 
     static readonly discriminator: string | undefined = undefined;
 

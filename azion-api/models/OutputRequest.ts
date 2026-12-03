@@ -10,17 +10,17 @@
  * Do not edit the class manually.
  */
 
-import { AWSKinesisFirehoseEndpointAttributesRequest } from '../models/AWSKinesisFirehoseEndpointAttributesRequest';
-import { AzureBlobStorageEndpointAttributesRequest } from '../models/AzureBlobStorageEndpointAttributesRequest';
-import { AzureMonitorEndpointAttributesRequest } from '../models/AzureMonitorEndpointAttributesRequest';
-import { BigQueryEndpointAttributesRequest } from '../models/BigQueryEndpointAttributesRequest';
-import { DatadogEndpointAttributesRequest } from '../models/DatadogEndpointAttributesRequest';
-import { ElasticsearchEndpointAttributesRequest } from '../models/ElasticsearchEndpointAttributesRequest';
-import { HttpPostEndpointAttributesRequest } from '../models/HttpPostEndpointAttributesRequest';
-import { KafkaEndpointAttributesRequest } from '../models/KafkaEndpointAttributesRequest';
-import { QRadarEndpointAttributesRequest } from '../models/QRadarEndpointAttributesRequest';
-import { S3EndpointAttributesRequest } from '../models/S3EndpointAttributesRequest';
-import { SplunkEndpointAttributesRequest } from '../models/SplunkEndpointAttributesRequest';
+import { OutputAWSKinesisFirehoseEndpointRequest } from '../models/OutputAWSKinesisFirehoseEndpointRequest';
+import { OutputAzureBlobStorageEndpointRequest } from '../models/OutputAzureBlobStorageEndpointRequest';
+import { OutputAzureMonitorEndpointRequest } from '../models/OutputAzureMonitorEndpointRequest';
+import { OutputBigQueryEndpointRequest } from '../models/OutputBigQueryEndpointRequest';
+import { OutputDatadogEndpointRequest } from '../models/OutputDatadogEndpointRequest';
+import { OutputElasticsearchEndpointRequest } from '../models/OutputElasticsearchEndpointRequest';
+import { OutputHttpPostEndpointRequest } from '../models/OutputHttpPostEndpointRequest';
+import { OutputKafkaEndpointRequest } from '../models/OutputKafkaEndpointRequest';
+import { OutputQRadarEndpointRequest } from '../models/OutputQRadarEndpointRequest';
+import { OutputS3EndpointRequest } from '../models/OutputS3EndpointRequest';
+import { OutputSplunkEndpointRequest } from '../models/OutputSplunkEndpointRequest';
 import { HttpFile } from '../http/http';
 
 /**
@@ -28,7 +28,7 @@ import { HttpFile } from '../http/http';
  * Type
  * @export
  */
-export type OutputRequest = AWSKinesisFirehoseEndpointAttributesRequest | AzureBlobStorageEndpointAttributesRequest | AzureMonitorEndpointAttributesRequest | BigQueryEndpointAttributesRequest | DatadogEndpointAttributesRequest | ElasticsearchEndpointAttributesRequest | HttpPostEndpointAttributesRequest | KafkaEndpointAttributesRequest | QRadarEndpointAttributesRequest | S3EndpointAttributesRequest | SplunkEndpointAttributesRequest;
+export type OutputRequest = OutputAWSKinesisFirehoseEndpointRequest | OutputAzureBlobStorageEndpointRequest | OutputAzureMonitorEndpointRequest | OutputBigQueryEndpointRequest | OutputDatadogEndpointRequest | OutputElasticsearchEndpointRequest | OutputHttpPostEndpointRequest | OutputKafkaEndpointRequest | OutputQRadarEndpointRequest | OutputS3EndpointRequest | OutputSplunkEndpointRequest;
 
 /**
 * @type OutputRequestClass
@@ -38,17 +38,17 @@ export class OutputRequestClass {
     static readonly discriminator: string | undefined = "type";
 
     static readonly mapping: {[index: string]: string} | undefined = {
-        "aws_kinesis_firehose": "AWSKinesisFirehoseEndpointAttributesRequest",
-        "azure_blob_storage": "AzureBlobStorageEndpointAttributesRequest",
-        "azure_monitor": "AzureMonitorEndpointAttributesRequest",
-        "big_query": "BigQueryEndpointAttributesRequest",
-        "datadog": "DatadogEndpointAttributesRequest",
-        "elasticsearch": "ElasticsearchEndpointAttributesRequest",
-        "kafka": "KafkaEndpointAttributesRequest",
-        "qradar": "QRadarEndpointAttributesRequest",
-        "s3": "S3EndpointAttributesRequest",
-        "splunk": "SplunkEndpointAttributesRequest",
-        "standard": "HttpPostEndpointAttributesRequest",
+        "aws_kinesis_firehose": "OutputAWSKinesisFirehoseEndpointRequest",
+        "azure_blob_storage": "OutputAzureBlobStorageEndpointRequest",
+        "azure_monitor": "OutputAzureMonitorEndpointRequest",
+        "big_query": "OutputBigQueryEndpointRequest",
+        "datadog": "OutputDatadogEndpointRequest",
+        "elasticsearch": "OutputElasticsearchEndpointRequest",
+        "kafka": "OutputKafkaEndpointRequest",
+        "qradar": "OutputQRadarEndpointRequest",
+        "s3": "OutputS3EndpointRequest",
+        "splunk": "OutputSplunkEndpointRequest",
+        "standard": "OutputHttpPostEndpointRequest",
     };
 }
 

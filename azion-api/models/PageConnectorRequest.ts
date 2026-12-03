@@ -14,8 +14,8 @@ import { PageConnectorAttributesRequest } from '../models/PageConnectorAttribute
 import { HttpFile } from '../http/http';
 
 export class PageConnectorRequest {
-    'type': string;
     'attributes': PageConnectorAttributesRequest;
+    'type': PageConnectorRequestTypeEnum;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -23,15 +23,15 @@ export class PageConnectorRequest {
 
     static readonly attributeTypeMap: Array<{name: string, baseName: string, type: string, format: string}> = [
         {
-            "name": "type",
-            "baseName": "type",
-            "type": "string",
-            "format": ""
-        },
-        {
             "name": "attributes",
             "baseName": "attributes",
             "type": "PageConnectorAttributesRequest",
+            "format": ""
+        },
+        {
+            "name": "type",
+            "baseName": "type",
+            "type": "PageConnectorRequestTypeEnum",
             "format": ""
         }    ];
 
@@ -42,3 +42,8 @@ export class PageConnectorRequest {
     public constructor() {
     }
 }
+
+export enum PageConnectorRequestTypeEnum {
+    PageConnector = 'page_connector'
+}
+

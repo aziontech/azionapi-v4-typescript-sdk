@@ -10,7 +10,7 @@ import {SecurityAuthentication} from '../auth/auth';
 
 import { ConnectorRequest } from '../models/ConnectorRequest';
 import { ConnectorResponse } from '../models/ConnectorResponse';
-import { DeleteResponse } from '../models/DeleteResponse';
+import { DeleteAsyncResponse } from '../models/DeleteAsyncResponse';
 import { ErrorResponse } from '../models/ErrorResponse';
 import { PaginatedConnectorList } from '../models/PaginatedConnectorList';
 import { PatchedConnectorRequest } from '../models/PatchedConnectorRequest';
@@ -405,7 +405,7 @@ export class ConnectorsApiResponseProcessor {
      */
      public async createConnectorWithHttpInfo(response: ResponseContext): Promise<HttpInfo<ConnectorResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: ConnectorResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "ConnectorResponse", ""
@@ -488,13 +488,13 @@ export class ConnectorsApiResponseProcessor {
      * @params response Response returned by the server for a request to deleteConnector
      * @throws ApiException if the response code was not in [200, 299]
      */
-     public async deleteConnectorWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteResponse >> {
+     public async deleteConnectorWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteAsyncResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+        if (isCodeInRange("202", response.httpStatusCode)) {
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
         if (isCodeInRange("401", response.httpStatusCode)) {
@@ -556,10 +556,10 @@ export class ConnectorsApiResponseProcessor {
 
         // Work around for missing responses in specification, e.g. for petstore.yaml
         if (response.httpStatusCode >= 200 && response.httpStatusCode <= 299) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
 
@@ -660,7 +660,7 @@ export class ConnectorsApiResponseProcessor {
      */
      public async partialUpdateConnectorWithHttpInfo(response: ResponseContext): Promise<HttpInfo<ConnectorResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: ConnectorResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "ConnectorResponse", ""
@@ -830,7 +830,7 @@ export class ConnectorsApiResponseProcessor {
      */
      public async updateConnectorWithHttpInfo(response: ResponseContext): Promise<HttpInfo<ConnectorResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: ConnectorResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "ConnectorResponse", ""

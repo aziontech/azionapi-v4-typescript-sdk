@@ -10,7 +10,7 @@ import {SecurityAuthentication} from '../auth/auth';
 
 import { CustomPageRequest } from '../models/CustomPageRequest';
 import { CustomPageResponse } from '../models/CustomPageResponse';
-import { DeleteResponse } from '../models/DeleteResponse';
+import { DeleteAsyncResponse } from '../models/DeleteAsyncResponse';
 import { ErrorResponse } from '../models/ErrorResponse';
 import { PaginatedCustomPageList } from '../models/PaginatedCustomPageList';
 import { PatchedCustomPageRequest } from '../models/PatchedCustomPageRequest';
@@ -408,7 +408,7 @@ export class CustomPagesApiResponseProcessor {
      */
      public async createCustomPageWithHttpInfo(response: ResponseContext): Promise<HttpInfo<CustomPageResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: CustomPageResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "CustomPageResponse", ""
@@ -491,13 +491,13 @@ export class CustomPagesApiResponseProcessor {
      * @params response Response returned by the server for a request to deleteCustomPage
      * @throws ApiException if the response code was not in [200, 299]
      */
-     public async deleteCustomPageWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteResponse >> {
+     public async deleteCustomPageWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteAsyncResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+        if (isCodeInRange("202", response.httpStatusCode)) {
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
         if (isCodeInRange("401", response.httpStatusCode)) {
@@ -559,10 +559,10 @@ export class CustomPagesApiResponseProcessor {
 
         // Work around for missing responses in specification, e.g. for petstore.yaml
         if (response.httpStatusCode >= 200 && response.httpStatusCode <= 299) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
 
@@ -663,7 +663,7 @@ export class CustomPagesApiResponseProcessor {
      */
      public async partialUpdateCustomPageWithHttpInfo(response: ResponseContext): Promise<HttpInfo<CustomPageResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: CustomPageResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "CustomPageResponse", ""
@@ -833,7 +833,7 @@ export class CustomPagesApiResponseProcessor {
      */
      public async updateCustomPageWithHttpInfo(response: ResponseContext): Promise<HttpInfo<CustomPageResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: CustomPageResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "CustomPageResponse", ""

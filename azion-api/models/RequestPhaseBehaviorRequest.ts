@@ -16,6 +16,9 @@ import { BehaviorNoArgs } from '../models/BehaviorNoArgs';
 import { HttpFile } from '../http/http';
 
 /**
+* Behaviors that need a module enabled on the application:  - `forward_cookies`: `modules.application_accelerator.enabled` - `optimize_images`: `modules.image_processor.enabled` - `bypass_cache`: `modules.cache.enabled` - `filter_request_cookie`: `modules.application_accelerator.enabled` - `run_function`: `modules.functions.enabled` - `rewrite_request`: `modules.application_accelerator.enabled` - `capture_match_groups`: `modules.application_accelerator.enabled` - `add_request_cookie`: `modules.application_accelerator.enabled`
+*/
+/**
  * @type RequestPhaseBehaviorRequest
  * Type
  * @export
@@ -24,6 +27,7 @@ export type RequestPhaseBehaviorRequest = BehaviorArgs | BehaviorCapture | Behav
 
 /**
 * @type RequestPhaseBehaviorRequestClass
+    * Behaviors that need a module enabled on the application:  - `forward_cookies`: `modules.application_accelerator.enabled` - `optimize_images`: `modules.image_processor.enabled` - `bypass_cache`: `modules.cache.enabled` - `filter_request_cookie`: `modules.application_accelerator.enabled` - `run_function`: `modules.functions.enabled` - `rewrite_request`: `modules.application_accelerator.enabled` - `capture_match_groups`: `modules.application_accelerator.enabled` - `add_request_cookie`: `modules.application_accelerator.enabled`
 * @export
 */
 export class RequestPhaseBehaviorRequestClass {

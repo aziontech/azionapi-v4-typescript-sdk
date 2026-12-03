@@ -17,18 +17,24 @@ import { HttpFile } from '../http/http';
 * A Network List item can be one of the following formats:   1. IP Addresses (IPv4/IPv6):      - Simple IPv4: 192.168.0.1      - IPv4 with CIDR: 192.168.0.1/24      - Simple IPv6: 2001:db8:3333:4444:5555:6666:7777:8888      - IPv6 with CIDR: 2001:db8::/32      - IP with expiration date: 192.168.0.1 --LT2025-05-29T12:25:23Z          (The expiration date format is --LT followed by ISO8601 date in UTC timezone)   2. Country Codes:      - Two-character uppercase alphanumeric country code (ISO 3166-1 alpha-2)      - Examples: BR, US, DE, JP   3. Autonomous System Numbers (ASN):      - Number composed of digits only      - Examples: 1234, 5678, 13335
 */
 export class NetworkList {
-    'id': number;
+    'id'?: number;
     'name': string;
     'type': NetworkListTypeEnum;
     'items': Array<string>;
-    'lastEditor': string;
-    'lastModified': Date;
-    'createdAt': Date;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'createdAt'?: Date;
     'active'?: boolean;
-    'isVersioned': boolean;
-    'version': number | null;
-    'versionState': string | null;
-    'versionId': string | null;
+    /**
+    * ID of the version metadata (use in /versions/{id} URLs)
+    */
+    'versionId'?: string | null;
+    /**
+    * Build state of this version (queued, building, ready, error, ...)
+    */
+    'versionState'?: string | null;
+    'isVersioned'?: boolean;
+    'version'?: number | null;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -84,6 +90,18 @@ export class NetworkList {
             "format": ""
         },
         {
+            "name": "versionId",
+            "baseName": "version_id",
+            "type": "string",
+            "format": ""
+        },
+        {
+            "name": "versionState",
+            "baseName": "version_state",
+            "type": "string",
+            "format": ""
+        },
+        {
             "name": "isVersioned",
             "baseName": "is_versioned",
             "type": "boolean",
@@ -94,18 +112,6 @@ export class NetworkList {
             "baseName": "version",
             "type": "number",
             "format": "int64"
-        },
-        {
-            "name": "versionState",
-            "baseName": "version_state",
-            "type": "string",
-            "format": ""
-        },
-        {
-            "name": "versionId",
-            "baseName": "version_id",
-            "type": "string",
-            "format": ""
         }    ];
 
     static getAttributeTypeMap() {

@@ -16,6 +16,9 @@ import { FirewallBehaviorObjectArgsRequest } from '../models/FirewallBehaviorObj
 import { HttpFile } from '../http/http';
 
 /**
+* Behaviors that need a module enabled on the firewall:  - `deny`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `drop`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `set_custom_response`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `set_rate_limit`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `set_waf`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `run_function`: `modules.functions.enabled`
+*/
+/**
  * @type FirewallBehaviorRequest
  * Type
  * @export
@@ -24,6 +27,7 @@ export type FirewallBehaviorRequest = FirewallBehaviorArgsRequest | FirewallBeha
 
 /**
 * @type FirewallBehaviorRequestClass
+    * Behaviors that need a module enabled on the firewall:  - `deny`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `drop`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `set_custom_response`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `set_rate_limit`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `set_waf`: `modules.waf.enabled` or `modules.network_protection.enabled` or `modules.functions.enabled` - `run_function`: `modules.functions.enabled`
 * @export
 */
 export class FirewallBehaviorRequestClass {

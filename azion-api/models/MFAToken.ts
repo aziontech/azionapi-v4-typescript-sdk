@@ -19,19 +19,19 @@ export class MFAToken {
     /**
     * The access_token is a short-lived token (e.g., 10 minutes) used for API authentication in the Authorization: Bearer <access_token> header.
     */
-    'accessToken': string;
+    'accessToken'?: string;
     /**
     * Specifies the type of two-factor authentication configured. Currently supports \'TOTP\' (Time-based One-Time Password).
     */
-    'twoFactorRequired': boolean;
+    'twoFactorRequired'?: boolean;
     /**
     * Indicates whether the user has an active TOTP device configured. If false, the user must register a device before using MFA authentication.
     */
-    'twoFactorType': string;
+    'twoFactorType'?: string;
     /**
     * Indicates whether the user already has an active TOTP device configured. If false, the user needs to set up a new device before using MFA authentication.
     */
-    'hasActiveDevice': boolean;
+    'hasActiveDevice'?: boolean;
     /**
     * Discriminator field for LoginResponse
     */

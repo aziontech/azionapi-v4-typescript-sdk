@@ -13,9 +13,9 @@
 import { HttpFile } from '../http/http';
 
 export class DataSource {
-    'slug': string;
-    'name': string;
-    'active': boolean;
+    'slug'?: string;
+    'name'?: string;
+    'active'?: boolean;
 
     static readonly discriminator: string | undefined = undefined;
 

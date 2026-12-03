@@ -11,14 +11,13 @@
  */
 
 import { ConnectorHTTPAttributesRequest } from '../models/ConnectorHTTPAttributesRequest';
-import { OriginTypeEnum } from '../models/OriginTypeEnum';
 import { HttpFile } from '../http/http';
 
 export class PatchedConnectorHTTPRequest {
     'name'?: string;
     'active'?: boolean;
-    'type': OriginTypeEnum;
     'attributes'?: ConnectorHTTPAttributesRequest;
+    'type': PatchedConnectorHTTPRequestTypeEnum;
 
     static readonly discriminator: string | undefined = undefined;
 
@@ -38,15 +37,15 @@ export class PatchedConnectorHTTPRequest {
             "format": ""
         },
         {
-            "name": "type",
-            "baseName": "type",
-            "type": "OriginTypeEnum",
-            "format": ""
-        },
-        {
             "name": "attributes",
             "baseName": "attributes",
             "type": "ConnectorHTTPAttributesRequest",
+            "format": ""
+        },
+        {
+            "name": "type",
+            "baseName": "type",
+            "type": "PatchedConnectorHTTPRequestTypeEnum",
             "format": ""
         }    ];
 
@@ -58,4 +57,7 @@ export class PatchedConnectorHTTPRequest {
     }
 }
 
+export enum PatchedConnectorHTTPRequestTypeEnum {
+    Http = 'http'
+}
 

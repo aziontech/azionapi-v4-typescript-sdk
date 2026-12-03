@@ -16,7 +16,6 @@ import { HttpFile } from '../http/http';
 export class PatchedWAFRequest {
     'active'?: boolean;
     'name'?: string;
-    'productVersion'?: string | null;
     'engineSettings'?: WAFEngineSettingsFieldRequest;
 
     static readonly discriminator: string | undefined = undefined;
@@ -33,12 +32,6 @@ export class PatchedWAFRequest {
         {
             "name": "name",
             "baseName": "name",
-            "type": "string",
-            "format": ""
-        },
-        {
-            "name": "productVersion",
-            "baseName": "product_version",
             "type": "string",
             "format": ""
         },

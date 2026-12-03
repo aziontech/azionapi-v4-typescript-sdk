@@ -15,7 +15,7 @@ import { HttpFile } from '../http/http';
 
 export class TransformTransformRenderTemplateAttributesRequest {
     /**
-    * Type identifier for this endpoint (render_template)
+    * Discriminator field for TransformRequest
     */
     'type': TransformTransformRenderTemplateAttributesRequestTypeEnum;
     'attributes': TransformRenderTemplateRequest;

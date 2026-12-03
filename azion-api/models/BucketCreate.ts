@@ -18,9 +18,9 @@ export class BucketCreate {
     * * `read_only` - read_only * `read_write` - read_write * `restricted` - restricted
     */
     'workloadsAccess': BucketCreateWorkloadsAccessEnum;
-    'lastEditor': string;
-    'lastModified': Date;
-    'productVersion': string;
+    'lastEditor'?: string;
+    'lastModified'?: Date;
+    'productVersion'?: string;
 
     static readonly discriminator: string | undefined = undefined;
 

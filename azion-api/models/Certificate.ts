@@ -13,48 +13,48 @@
 import { HttpFile } from '../http/http';
 
 export class Certificate {
-    'id': number;
+    'id'?: number;
     'name': string;
     'certificate'?: string | null;
     'privateKey'?: string | null;
-    'issuer': string | null;
-    'subjectName': Array<string>;
-    'validity': string | null;
+    'issuer'?: string | null;
+    'subjectName'?: Array<string>;
+    'validity'?: string | null;
     /**
     * The value can\'t be changed after the certificate creation.  * `certificate` - Certificate * `trusted_ca_certificate` - Trusted CA Certificate
     */
     'type'?: CertificateTypeEnum;
-    'managed': boolean;
+    'managed'?: boolean;
     /**
     * * `pending` - Pending * `challenge_verification` - Challenge Verification * `active` - Active * `inactive` - Inactive * `expired` - Expired * `failed` - Failed
     */
-    'status': CertificateStatusEnum;
-    'statusDetail': string;
-    'csr': string | null;
+    'status'?: CertificateStatusEnum;
+    'statusDetail'?: string;
+    'csr'?: string | null;
     /**
     * * `dns` - Uses DNS to solve the ACME challenge. * `http` - Uses HTTP to solve the ACME challenge.
     */
-    'challenge': CertificateChallengeEnum;
+    'challenge'?: CertificateChallengeEnum;
     /**
     * * `lets_encrypt` - lets_encrypt
     */
-    'authority': CertificateAuthorityEnum;
-    'keyAlgorithm': string;
+    'authority'?: CertificateAuthorityEnum;
+    'keyAlgorithm'?: string;
     'active'?: boolean;
-    'productVersion': string;
-    'lastEditor': string;
+    'productVersion'?: string;
+    'lastEditor'?: string;
     /**
     * Timestamp of the certificate creation on the platform.
     */
-    'createdAt': Date | null;
+    'createdAt'?: Date | null;
     /**
     * Timestamp of the last modification made to the certificate content on the platform.
     */
-    'lastModified': Date;
+    'lastModified'?: Date;
     /**
     * Timestamp indicating when the managed certificate was renewed on our platform.
     */
-    'renewedAt': Date | null;
+    'renewedAt'?: Date | null;
 
     static readonly discriminator: string | undefined = undefined;
 

@@ -11,7 +11,7 @@ import {SecurityAuthentication} from '../auth/auth';
 import { ApplicationRequest } from '../models/ApplicationRequest';
 import { ApplicationResponse } from '../models/ApplicationResponse';
 import { CloneApplicationRequest } from '../models/CloneApplicationRequest';
-import { DeleteResponse } from '../models/DeleteResponse';
+import { DeleteAsyncResponse } from '../models/DeleteAsyncResponse';
 import { ErrorResponse } from '../models/ErrorResponse';
 import { PaginatedApplicationList } from '../models/PaginatedApplicationList';
 import { PatchedApplicationRequest } from '../models/PatchedApplicationRequest';
@@ -470,7 +470,7 @@ export class ApplicationsApiResponseProcessor {
      */
      public async cloneApplicationWithHttpInfo(response: ResponseContext): Promise<HttpInfo<ApplicationResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: ApplicationResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "ApplicationResponse", ""
@@ -555,7 +555,7 @@ export class ApplicationsApiResponseProcessor {
      */
      public async createApplicationWithHttpInfo(response: ResponseContext): Promise<HttpInfo<ApplicationResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("201", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: ApplicationResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "ApplicationResponse", ""
@@ -638,13 +638,13 @@ export class ApplicationsApiResponseProcessor {
      * @params response Response returned by the server for a request to deleteApplication
      * @throws ApiException if the response code was not in [200, 299]
      */
-     public async deleteApplicationWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteResponse >> {
+     public async deleteApplicationWithHttpInfo(response: ResponseContext): Promise<HttpInfo<DeleteAsyncResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+        if (isCodeInRange("202", response.httpStatusCode)) {
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
         if (isCodeInRange("401", response.httpStatusCode)) {
@@ -706,10 +706,10 @@ export class ApplicationsApiResponseProcessor {
 
         // Work around for missing responses in specification, e.g. for petstore.yaml
         if (response.httpStatusCode >= 200 && response.httpStatusCode <= 299) {
-            const body: DeleteResponse = ObjectSerializer.deserialize(
+            const body: DeleteAsyncResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
-                "DeleteResponse", ""
-            ) as DeleteResponse;
+                "DeleteAsyncResponse", ""
+            ) as DeleteAsyncResponse;
             return new HttpInfo(response.httpStatusCode, response.headers, response.body, body);
         }
 
@@ -810,7 +810,7 @@ export class ApplicationsApiResponseProcessor {
      */
      public async partialUpdateApplicationWithHttpInfo(response: ResponseContext): Promise<HttpInfo<ApplicationResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: ApplicationResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "ApplicationResponse", ""
@@ -980,7 +980,7 @@ export class ApplicationsApiResponseProcessor {
      */
      public async updateApplicationWithHttpInfo(response: ResponseContext): Promise<HttpInfo<ApplicationResponse >> {
         const contentType = ObjectSerializer.normalizeMediaType(response.headers["content-type"]);
-        if (isCodeInRange("200", response.httpStatusCode)) {
+        if (isCodeInRange("202", response.httpStatusCode)) {
             const body: ApplicationResponse = ObjectSerializer.deserialize(
                 ObjectSerializer.parse(await response.body.text(), contentType),
                 "ApplicationResponse", ""

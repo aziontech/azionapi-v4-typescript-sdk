@@ -13,7 +13,7 @@
 import { HttpFile } from '../http/http';
 
 export class ModelRecord {
-    'id': number;
+    'id'?: number;
     'description'?: string;
     'name': string;
     'ttl'?: number;

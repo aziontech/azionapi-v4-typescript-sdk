@@ -13,7 +13,7 @@ Method | HTTP request | Description
 
 
 # **createWafException**
-> WAFRuleResponse createWafException(wafId, wAFRuleRequest)
+> WAFRuleResponse createWafException(request: WAFsExceptionsApiCreateWafExceptionRequest)
 
 Create a new Exception for a specific WAF in your account.
 
@@ -22,17 +22,16 @@ Create a new Exception for a specific WAF in your account.
 
 ```typescript
 import { createConfiguration, WAFsExceptionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { WAFsExceptionsApiCreateWafExceptionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsExceptionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createWafException(
-  // wafId: A unique integer value identifying the WAF.
-  1,
-  // wAFRuleRequest
-  {
+const request: WAFsExceptionsApiCreateWafExceptionRequest = {
+    // A unique integer value identifying the WAF.
+  wafId: 1,
+  
+  wAFRuleRequest: {
     ruleId: null,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     path: "jUR,rZ#UM/?R,Fp^l6$ARj",
@@ -42,7 +41,9 @@ const data = await apiInstance.createWafException(
     operator: null,
     active: true,
   },
-);
+};
+
+const data = await apiInstance.createWafException(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -85,7 +86,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteWafException**
-> DeleteAsyncResponse deleteWafException(exceptionId, wafId)
+> DeleteAsyncResponse deleteWafException(request: WAFsExceptionsApiDeleteWafExceptionRequest)
 
 Remove a specific Exception from a WAF in your account.
 
@@ -94,18 +95,19 @@ Remove a specific Exception from a WAF in your account.
 
 ```typescript
 import { createConfiguration, WAFsExceptionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { WAFsExceptionsApiDeleteWafExceptionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsExceptionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteWafException(
-  // exceptionId: A unique integer value identifying the WAF exception.
-  1,
-  // wafId: A unique integer value identifying the WAF.
-  1,
-);
+const request: WAFsExceptionsApiDeleteWafExceptionRequest = {
+    // A unique integer value identifying the WAF exception.
+  exceptionId: 1,
+    // A unique integer value identifying the WAF.
+  wafId: 1,
+};
+
+const data = await apiInstance.deleteWafException(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -148,7 +150,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listWafExceptions**
-> PaginatedWAFRuleList listWafExceptions(wafId, createdAtGte?, createdAtLte?, description?, fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, ordering?, page?, pageSize?, path?, search?)
+> PaginatedWAFRuleList listWafExceptions(request: WAFsExceptionsApiListWafExceptionsRequest)
 
 List all Exceptions associated with a specific WAF owned by your account.
 
@@ -157,42 +159,43 @@ List all Exceptions associated with a specific WAF owned by your account.
 
 ```typescript
 import { createConfiguration, WAFsExceptionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { WAFsExceptionsApiListWafExceptionsRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsExceptionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listWafExceptions(
-  // wafId: A unique integer value identifying the WAF.
-  1,
-  // createdAtGte: Filter by creation date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // createdAtLte: Filter by creation date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // description: Filter by description (case-insensitive, partial match). (optional)
-  "description_example",
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "last_editor_example",
-  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // path: Filter by path (case-insensitive, partial match). (optional)
-  "path_example",
-  // search: A search term. (optional)
-  "search_example",
-);
+const request: WAFsExceptionsApiListWafExceptionsRequest = {
+    // A unique integer value identifying the WAF.
+  wafId: 1,
+    // Filter by creation date (greater than or equal). (optional)
+  createdAtGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by creation date (less than or equal). (optional)
+  createdAtLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by description (case-insensitive, partial match). (optional)
+  description: "description_example",
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "last_editor_example",
+    // Filter by last modified date (greater than or equal). (optional)
+  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (less than or equal). (optional)
+  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // Filter by path (case-insensitive, partial match). (optional)
+  path: "path_example",
+    // A search term. (optional)
+  search: "search_example",
+};
+
+const data = await apiInstance.listWafExceptions(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -247,7 +250,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateWafException**
-> WAFRuleResponse partialUpdateWafException(exceptionId, wafId, patchedWAFRuleRequest?)
+> WAFRuleResponse partialUpdateWafException(request: WAFsExceptionsApiPartialUpdateWafExceptionRequest)
 
 Update one or more fields of an existing exception for a WAF without affecting other fields.
 
@@ -256,19 +259,18 @@ Update one or more fields of an existing exception for a WAF without affecting o
 
 ```typescript
 import { createConfiguration, WAFsExceptionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { WAFsExceptionsApiPartialUpdateWafExceptionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsExceptionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateWafException(
-  // exceptionId: A unique integer value identifying the WAF exception.
-  1,
-  // wafId: A unique integer value identifying the WAF.
-  1,
-  // patchedWAFRuleRequest (optional)
-  {
+const request: WAFsExceptionsApiPartialUpdateWafExceptionRequest = {
+    // A unique integer value identifying the WAF exception.
+  exceptionId: 1,
+    // A unique integer value identifying the WAF.
+  wafId: 1,
+  
+  patchedWAFRuleRequest: {
     ruleId: null,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     path: "jUR,rZ#UM/?R,Fp^l6$ARj",
@@ -278,7 +280,9 @@ const data = await apiInstance.partialUpdateWafException(
     operator: null,
     active: true,
   },
-);
+};
+
+const data = await apiInstance.partialUpdateWafException(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -322,7 +326,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveWafException**
-> WAFRuleResponse retrieveWafException(exceptionId, wafId, fields?)
+> WAFRuleResponse retrieveWafException(request: WAFsExceptionsApiRetrieveWafExceptionRequest)
 
 Retrieve details of a specific Exception from a WAF in your account.
 
@@ -331,20 +335,21 @@ Retrieve details of a specific Exception from a WAF in your account.
 
 ```typescript
 import { createConfiguration, WAFsExceptionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { WAFsExceptionsApiRetrieveWafExceptionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsExceptionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveWafException(
-  // exceptionId: A unique integer value identifying the WAF exception.
-  1,
-  // wafId: A unique integer value identifying the WAF.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: WAFsExceptionsApiRetrieveWafExceptionRequest = {
+    // A unique integer value identifying the WAF exception.
+  exceptionId: 1,
+    // A unique integer value identifying the WAF.
+  wafId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveWafException(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -388,7 +393,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateWafException**
-> WAFRuleResponse updateWafException(exceptionId, wafId, wAFRuleRequest)
+> WAFRuleResponse updateWafException(request: WAFsExceptionsApiUpdateWafExceptionRequest)
 
 Update an existing Exception for a WAF. This replaces the entire rule with the new data provided.
 
@@ -397,19 +402,18 @@ Update an existing Exception for a WAF. This replaces the entire rule with the n
 
 ```typescript
 import { createConfiguration, WAFsExceptionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { WAFsExceptionsApiUpdateWafExceptionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsExceptionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateWafException(
-  // exceptionId: A unique integer value identifying the WAF exception.
-  1,
-  // wafId: A unique integer value identifying the WAF.
-  1,
-  // wAFRuleRequest
-  {
+const request: WAFsExceptionsApiUpdateWafExceptionRequest = {
+    // A unique integer value identifying the WAF exception.
+  exceptionId: 1,
+    // A unique integer value identifying the WAF.
+  wafId: 1,
+  
+  wAFRuleRequest: {
     ruleId: null,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     path: "jUR,rZ#UM/?R,Fp^l6$ARj",
@@ -419,7 +423,9 @@ const data = await apiInstance.updateWafException(
     operator: null,
     active: true,
   },
-);
+};
+
+const data = await apiInstance.updateWafException(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

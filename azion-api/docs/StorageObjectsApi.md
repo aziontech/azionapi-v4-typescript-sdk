@@ -13,7 +13,7 @@ Method | HTTP request | Description
 
 
 # **copyObjectKey**
-> any copyObjectKey(bucketName, newObjectKey, objectKey, body?)
+> any copyObjectKey(request: StorageObjectsApiCopyObjectKeyRequest)
 
 Copy an object to a new key within the same bucket.
 
@@ -22,22 +22,23 @@ Copy an object to a new key within the same bucket.
 
 ```typescript
 import { createConfiguration, StorageObjectsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageObjectsApiCopyObjectKeyRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageObjectsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.copyObjectKey(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // newObjectKey: The key/path of the destination object within the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // objectKey: The key/path of the source object within the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // body (optional)
-  null,
-);
+const request: StorageObjectsApiCopyObjectKeyRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // The key/path of the destination object within the bucket
+  newObjectKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // The key/path of the source object within the bucket
+  objectKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
+  
+  body: null,
+};
+
+const data = await apiInstance.copyObjectKey(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -78,7 +79,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **createObjectKey**
-> SuccessObjectOperationAsync | SuccessObjectOperation createObjectKey(bucketName, objectKey, storageContentType?, body?)
+> SuccessObjectOperationAsync | SuccessObjectOperation createObjectKey(request: StorageObjectsApiCreateObjectKeyRequest)
 
 Create a new object key in the bucket. The object\'s Content-Type is defined by the Content-Type header. If this header is not included, the Content-Type will be automatically detected.
 
@@ -87,22 +88,23 @@ Create a new object key in the bucket. The object\'s Content-Type is defined by 
 
 ```typescript
 import { createConfiguration, StorageObjectsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageObjectsApiCreateObjectKeyRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageObjectsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createObjectKey(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // objectKey: The key/path of the object within the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // storageContentType: The MIME type of the object being uploaded (Renamed from Content-Type to avoid SDK conflicts) (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // body (optional)
-  { data: Buffer.from(fs.readFileSync('/path/to/file', 'utf-8')), name: '/path/to/file' },
-);
+const request: StorageObjectsApiCreateObjectKeyRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // The key/path of the object within the bucket
+  objectKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // The MIME type of the object being uploaded (Renamed from Content-Type to avoid SDK conflicts) (optional)
+  storageContentType: "jUR,rZ#UM/?R,Fp^l6$ARj",
+  
+  body: { data: Buffer.from(fs.readFileSync('/path/to/file', 'utf-8')), name: '/path/to/file' },
+};
+
+const data = await apiInstance.createObjectKey(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -148,7 +150,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteObjectKey**
-> DeleteResponse deleteObjectKey(bucketName, objectKey)
+> DeleteResponse deleteObjectKey(request: StorageObjectsApiDeleteObjectKeyRequest)
 
 Upon a successful deletion request, the object will be permanently deleted after a 24-hour grace period.
 
@@ -157,18 +159,19 @@ Upon a successful deletion request, the object will be permanently deleted after
 
 ```typescript
 import { createConfiguration, StorageObjectsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageObjectsApiDeleteObjectKeyRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageObjectsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteObjectKey(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // objectKey: The key/path of the object within the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-);
+const request: StorageObjectsApiDeleteObjectKeyRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // The key/path of the object within the bucket
+  objectKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
+};
+
+const data = await apiInstance.deleteObjectKey(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -212,7 +215,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **downloadObject**
-> HttpFile downloadObject(bucketName, objectKey, fields?)
+> HttpFile downloadObject(request: StorageObjectsApiDownloadObjectRequest)
 
 Download the object key from bucket.
 
@@ -221,20 +224,21 @@ Download the object key from bucket.
 
 ```typescript
 import { createConfiguration, StorageObjectsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageObjectsApiDownloadObjectRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageObjectsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.downloadObject(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // objectKey: The key/path of the object within the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: StorageObjectsApiDownloadObjectRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // The key/path of the object within the bucket
+  objectKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.downloadObject(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -278,7 +282,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listObjects**
-> ResponseBucketObject listObjects(bucketName, allLevels?, continuationToken?, fields?, maxObjectCount?, prefix?)
+> ResponseBucketObject listObjects(request: StorageObjectsApiListObjectsRequest)
 
 List objects from bucket
 
@@ -287,26 +291,27 @@ List objects from bucket
 
 ```typescript
 import { createConfiguration, StorageObjectsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageObjectsApiListObjectsRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageObjectsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listObjects(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // allLevels: If true, lists objects recursively. If false, lists only the first level using Delimiter=\'/\' (default: true). (optional)
-  true,
-  // continuationToken: A continuation token for the next page of records. (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // maxObjectCount: Number of results to be returned on the page. Limited to 1000 objects. (optional)
-  1,
-  // prefix: Filter objects by key prefix. If empty, lists from the bucket root (default: empty). (optional)
-  "",
-);
+const request: StorageObjectsApiListObjectsRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // If true, lists objects recursively. If false, lists only the first level using Delimiter=\'/\' (default: true). (optional)
+  allLevels: true,
+    // A continuation token for the next page of records. (optional)
+  continuationToken: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Number of results to be returned on the page. Limited to 1000 objects. (optional)
+  maxObjectCount: 1,
+    // Filter objects by key prefix. If empty, lists from the bucket root (default: empty). (optional)
+  prefix: "",
+};
+
+const data = await apiInstance.listObjects(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -353,7 +358,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateObjectKey**
-> SuccessObjectOperationAsync | SuccessObjectOperation updateObjectKey(bucketName, objectKey, storageContentType?, body?)
+> SuccessObjectOperationAsync | SuccessObjectOperation updateObjectKey(request: StorageObjectsApiUpdateObjectKeyRequest)
 
 Update the object key from bucket. The object\'s Content-Type is defined by the Content-Type header. If this header is not included, the Content-Type will be automatically detected.
 
@@ -362,22 +367,23 @@ Update the object key from bucket. The object\'s Content-Type is defined by the 
 
 ```typescript
 import { createConfiguration, StorageObjectsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageObjectsApiUpdateObjectKeyRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageObjectsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateObjectKey(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // objectKey: The key/path of the object within the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // storageContentType: The MIME type of the object being uploaded (Renamed from Content-Type to avoid SDK conflicts) (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // body (optional)
-  { data: Buffer.from(fs.readFileSync('/path/to/file', 'utf-8')), name: '/path/to/file' },
-);
+const request: StorageObjectsApiUpdateObjectKeyRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // The key/path of the object within the bucket
+  objectKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // The MIME type of the object being uploaded (Renamed from Content-Type to avoid SDK conflicts) (optional)
+  storageContentType: "jUR,rZ#UM/?R,Fp^l6$ARj",
+  
+  body: { data: Buffer.from(fs.readFileSync('/path/to/file', 'utf-8')), name: '/path/to/file' },
+};
+
+const data = await apiInstance.updateObjectKey(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

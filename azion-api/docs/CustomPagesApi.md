@@ -13,7 +13,7 @@ Method | HTTP request | Description
 
 
 # **createCustomPage**
-> CustomPageResponse createCustomPage(customPageRequest)
+> CustomPageResponse createCustomPage(request: CustomPagesApiCreateCustomPageRequest)
 
 Create a new Custom Page in your account.
 
@@ -22,15 +22,14 @@ Create a new Custom Page in your account.
 
 ```typescript
 import { createConfiguration, CustomPagesApi } from '@aziontech/azion-api-v4-sdk';
+import type { CustomPagesApiCreateCustomPageRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new CustomPagesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createCustomPage(
-  // customPageRequest
-  {
+const request: CustomPagesApiCreateCustomPageRequest = {
+  
+  customPageRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     pages: [
@@ -40,7 +39,9 @@ const data = await apiInstance.createCustomPage(
       },
     ],
   },
-);
+};
+
+const data = await apiInstance.createCustomPage(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -82,7 +83,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteCustomPage**
-> DeleteAsyncResponse deleteCustomPage(customPageId)
+> DeleteAsyncResponse deleteCustomPage(request: CustomPagesApiDeleteCustomPageRequest)
 
 Delete a specific Custom Page in your account.
 
@@ -91,16 +92,17 @@ Delete a specific Custom Page in your account.
 
 ```typescript
 import { createConfiguration, CustomPagesApi } from '@aziontech/azion-api-v4-sdk';
+import type { CustomPagesApiDeleteCustomPageRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new CustomPagesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteCustomPage(
-  // customPageId: A unique integer value identifying the custom page.
-  1,
-);
+const request: CustomPagesApiDeleteCustomPageRequest = {
+    // A unique integer value identifying the custom page.
+  customPageId: 1,
+};
+
+const data = await apiInstance.deleteCustomPage(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -142,7 +144,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listCustomPages**
-> PaginatedCustomPageList listCustomPages(active?, fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, name?, ordering?, page?, pageSize?, search?)
+> PaginatedCustomPageList listCustomPages(request: CustomPagesApiListCustomPagesRequest)
 
 List all Custom Pages owned by your account.
 
@@ -151,36 +153,37 @@ List all Custom Pages owned by your account.
 
 ```typescript
 import { createConfiguration, CustomPagesApi } from '@aziontech/azion-api-v4-sdk';
+import type { CustomPagesApiListCustomPagesRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new CustomPagesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listCustomPages(
-  // active: Filter by active status. (optional)
-  true,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "last_editor_example",
-  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "name_example",
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // search: A search term. (optional)
-  "search_example",
-);
+const request: CustomPagesApiListCustomPagesRequest = {
+    // Filter by active status. (optional)
+  active: true,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "last_editor_example",
+    // Filter by last modified date (greater than or equal). (optional)
+  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (less than or equal). (optional)
+  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "name_example",
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // A search term. (optional)
+  search: "search_example",
+};
+
+const data = await apiInstance.listCustomPages(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -232,7 +235,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateCustomPage**
-> CustomPageResponse partialUpdateCustomPage(customPageId, patchedCustomPageRequest?)
+> CustomPageResponse partialUpdateCustomPage(request: CustomPagesApiPartialUpdateCustomPageRequest)
 
 Update one or more fields of an existing Custom Page without affecting other fields.
 
@@ -241,17 +244,16 @@ Update one or more fields of an existing Custom Page without affecting other fie
 
 ```typescript
 import { createConfiguration, CustomPagesApi } from '@aziontech/azion-api-v4-sdk';
+import type { CustomPagesApiPartialUpdateCustomPageRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new CustomPagesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateCustomPage(
-  // customPageId: A unique integer value identifying the custom page.
-  1,
-  // patchedCustomPageRequest (optional)
-  {
+const request: CustomPagesApiPartialUpdateCustomPageRequest = {
+    // A unique integer value identifying the custom page.
+  customPageId: 1,
+  
+  patchedCustomPageRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     pages: [
@@ -261,7 +263,9 @@ const data = await apiInstance.partialUpdateCustomPage(
       },
     ],
   },
-);
+};
+
+const data = await apiInstance.partialUpdateCustomPage(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -304,7 +308,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveCustomPage**
-> CustomPageResponse retrieveCustomPage(customPageId, fields?)
+> CustomPageResponse retrieveCustomPage(request: CustomPagesApiRetrieveCustomPageRequest)
 
 Retrieve details of a specific Custom Page in your account.
 
@@ -313,18 +317,19 @@ Retrieve details of a specific Custom Page in your account.
 
 ```typescript
 import { createConfiguration, CustomPagesApi } from '@aziontech/azion-api-v4-sdk';
+import type { CustomPagesApiRetrieveCustomPageRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new CustomPagesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveCustomPage(
-  // customPageId: A unique integer value identifying the custom page.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: CustomPagesApiRetrieveCustomPageRequest = {
+    // A unique integer value identifying the custom page.
+  customPageId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveCustomPage(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -367,7 +372,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateCustomPage**
-> CustomPageResponse updateCustomPage(customPageId, customPageRequest)
+> CustomPageResponse updateCustomPage(request: CustomPagesApiUpdateCustomPageRequest)
 
 Update an existing Custom Page. This replaces the entire Custom Page with the new data provided.
 
@@ -376,17 +381,16 @@ Update an existing Custom Page. This replaces the entire Custom Page with the ne
 
 ```typescript
 import { createConfiguration, CustomPagesApi } from '@aziontech/azion-api-v4-sdk';
+import type { CustomPagesApiUpdateCustomPageRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new CustomPagesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateCustomPage(
-  // customPageId: A unique integer value identifying the custom page.
-  1,
-  // customPageRequest
-  {
+const request: CustomPagesApiUpdateCustomPageRequest = {
+    // A unique integer value identifying the custom page.
+  customPageId: 1,
+  
+  customPageRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     pages: [
@@ -396,7 +400,9 @@ const data = await apiInstance.updateCustomPage(
       },
     ],
   },
-);
+};
+
+const data = await apiInstance.updateCustomPage(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

@@ -10,7 +10,7 @@ Method | HTTP request | Description
 
 
 # **partialUpdateDnssec**
-> DNSSECResponse partialUpdateDnssec(zoneId, patchedDNSSECRequest?)
+> DNSSECResponse partialUpdateDnssec(request: EdgeDNSDNSSECApiPartialUpdateDnssecRequest)
 
 Update one or more fields of an existing DNSSEC without affecting other fields.
 
@@ -19,20 +19,21 @@ Update one or more fields of an existing DNSSEC without affecting other fields.
 
 ```typescript
 import { createConfiguration, EdgeDNSDNSSECApi } from '@aziontech/azion-api-v4-sdk';
+import type { EdgeDNSDNSSECApiPartialUpdateDnssecRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSDNSSECApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateDnssec(
-  // zoneId: A unique integer value identifying the DNS Zone.
-  1,
-  // patchedDNSSECRequest (optional)
-  {
+const request: EdgeDNSDNSSECApiPartialUpdateDnssecRequest = {
+    // A unique integer value identifying the DNS Zone.
+  zoneId: 1,
+  
+  patchedDNSSECRequest: {
     enabled: true,
   },
-);
+};
+
+const data = await apiInstance.partialUpdateDnssec(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -75,7 +76,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveDnssec**
-> DNSSECResponse retrieveDnssec(zoneId, fields?)
+> DNSSECResponse retrieveDnssec(request: EdgeDNSDNSSECApiRetrieveDnssecRequest)
 
 Retrieve details of a specific DNSSEC from a DNS Zone in your account.
 
@@ -84,18 +85,19 @@ Retrieve details of a specific DNSSEC from a DNS Zone in your account.
 
 ```typescript
 import { createConfiguration, EdgeDNSDNSSECApi } from '@aziontech/azion-api-v4-sdk';
+import type { EdgeDNSDNSSECApiRetrieveDnssecRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSDNSSECApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveDnssec(
-  // zoneId: A unique integer value identifying the DNS Zone.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: EdgeDNSDNSSECApiRetrieveDnssecRequest = {
+    // A unique integer value identifying the DNS Zone.
+  zoneId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveDnssec(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -138,7 +140,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateDnssec**
-> DNSSECResponse updateDnssec(zoneId, dNSSECRequest)
+> DNSSECResponse updateDnssec(request: EdgeDNSDNSSECApiUpdateDnssecRequest)
 
 Update an existing a DNSSEC. This replaces the entire DNSSEC with the new data provided.
 
@@ -147,20 +149,21 @@ Update an existing a DNSSEC. This replaces the entire DNSSEC with the new data p
 
 ```typescript
 import { createConfiguration, EdgeDNSDNSSECApi } from '@aziontech/azion-api-v4-sdk';
+import type { EdgeDNSDNSSECApiUpdateDnssecRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSDNSSECApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateDnssec(
-  // zoneId: A unique integer value identifying the DNS Zone.
-  1,
-  // dNSSECRequest
-  {
+const request: EdgeDNSDNSSECApiUpdateDnssecRequest = {
+    // A unique integer value identifying the DNS Zone.
+  zoneId: 1,
+  
+  dNSSECRequest: {
     enabled: true,
   },
-);
+};
+
+const data = await apiInstance.updateDnssec(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

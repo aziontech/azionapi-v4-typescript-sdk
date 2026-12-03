@@ -12,7 +12,7 @@ Method | HTTP request | Description
 
 
 # **createBucket**
-> BucketCreateResponse createBucket(bucketCreateRequest)
+> BucketCreateResponse createBucket(request: StorageBucketsApiCreateBucketRequest)
 
 Create a new bucket.
 
@@ -21,19 +21,20 @@ Create a new bucket.
 
 ```typescript
 import { createConfiguration, StorageBucketsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageBucketsApiCreateBucketRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageBucketsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createBucket(
-  // bucketCreateRequest
-  {
+const request: StorageBucketsApiCreateBucketRequest = {
+  
+  bucketCreateRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARjbhJk C>i H'qT\{<?'es",
     workloadsAccess: "read_only",
   },
-);
+};
+
+const data = await apiInstance.createBucket(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -76,7 +77,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteBucket**
-> DeleteResponse deleteBucket(bucketName)
+> DeleteResponse deleteBucket(request: StorageBucketsApiDeleteBucketRequest)
 
 Delete a specific bucket.
 
@@ -85,16 +86,17 @@ Delete a specific bucket.
 
 ```typescript
 import { createConfiguration, StorageBucketsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageBucketsApiDeleteBucketRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageBucketsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteBucket(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-);
+const request: StorageBucketsApiDeleteBucketRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+};
+
+const data = await apiInstance.deleteBucket(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -137,7 +139,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listBuckets**
-> PaginatedBucketList listBuckets(bucket?, created?, createdGte?, createdLte?, description?, fields?, lastEditor?, lastModified?, lastModifiedGte?, lastModifiedLte?, name?, ordering?, page?, pageSize?, search?, status?, workloadsAccess?)
+> PaginatedBucketList listBuckets(request: StorageBucketsApiListBucketsRequest)
 
 List all buckets.
 
@@ -146,48 +148,49 @@ List all buckets.
 
 ```typescript
 import { createConfiguration, StorageBucketsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageBucketsApiListBucketsRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageBucketsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listBuckets(
-  // bucket: Filter by bucket (exact match). (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // created: Filter by creation date (exact match). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // createdGte: Filter by creation date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // createdLte: Filter by creation date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // description: Filter by description (case-insensitive, partial match). (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // lastModified: Filter by last modified date (exact match). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // search: A search term. (optional)
-  "search_example",
-  // status: Filter by status (accepts comma-separated values). (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // workloadsAccess: Filter by workloads access (accepts comma-separated values). (optional)
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-);
+const request: StorageBucketsApiListBucketsRequest = {
+    // Filter by bucket (exact match). (optional)
+  bucket: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // Filter by creation date (exact match). (optional)
+  created: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by creation date (greater than or equal). (optional)
+  createdGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by creation date (less than or equal). (optional)
+  createdLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by description (case-insensitive, partial match). (optional)
+  description: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // Filter by last modified date (exact match). (optional)
+  lastModified: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (greater than or equal). (optional)
+  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (less than or equal). (optional)
+  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // A search term. (optional)
+  search: "search_example",
+    // Filter by status (accepts comma-separated values). (optional)
+  status: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // Filter by workloads access (accepts comma-separated values). (optional)
+  workloadsAccess: "jUR,rZ#UM/?R,Fp^l6$ARj",
+};
+
+const data = await apiInstance.listBuckets(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -245,7 +248,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveBucket**
-> BucketCreateResponse retrieveBucket(bucketName, fields?)
+> BucketCreateResponse retrieveBucket(request: StorageBucketsApiRetrieveBucketRequest)
 
 Retrieve details from a specific bucket.
 
@@ -254,18 +257,19 @@ Retrieve details from a specific bucket.
 
 ```typescript
 import { createConfiguration, StorageBucketsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageBucketsApiRetrieveBucketRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageBucketsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveBucket(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: StorageBucketsApiRetrieveBucketRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveBucket(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -308,7 +312,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateBucket**
-> BucketCreateResponse updateBucket(bucketName, patchedBucketRequest?)
+> BucketCreateResponse updateBucket(request: StorageBucketsApiUpdateBucketRequest)
 
 Update bucket information (bucket name cannot be changed)
 
@@ -317,20 +321,21 @@ Update bucket information (bucket name cannot be changed)
 
 ```typescript
 import { createConfiguration, StorageBucketsApi } from '@aziontech/azion-api-v4-sdk';
+import type { StorageBucketsApiUpdateBucketRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new StorageBucketsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateBucket(
-  // bucketName: The name of the bucket
-  "jUR,rZ#UM/?R,Fp^l6$ARj",
-  // patchedBucketRequest (optional)
-  {
+const request: StorageBucketsApiUpdateBucketRequest = {
+    // The name of the bucket
+  bucketName: "jUR,rZ#UM/?R,Fp^l6$ARj",
+  
+  patchedBucketRequest: {
     workloadsAccess: "read_only",
   },
-);
+};
+
+const data = await apiInstance.updateBucket(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

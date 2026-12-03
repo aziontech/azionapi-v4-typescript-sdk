@@ -8,7 +8,7 @@ Method | HTTP request | Description
 
 
 # **createPurgeRequest**
-> PurgeResponse createPurgeRequest(purgeType, purgeRequest)
+> PurgeResponse createPurgeRequest(request: PurgeApiCreatePurgeRequestRequest)
 
 Create a new Purge Request in your account.
 
@@ -17,23 +17,24 @@ Create a new Purge Request in your account.
 
 ```typescript
 import { createConfiguration, PurgeApi } from '@aziontech/azion-api-v4-sdk';
+import type { PurgeApiCreatePurgeRequestRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new PurgeApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createPurgeRequest(
-  // purgeType: type of purge: URL, Wildcard or Cachekey
-  "cachekey",
-  // purgeRequest
-  {
+const request: PurgeApiCreatePurgeRequestRequest = {
+    // type of purge: URL, Wildcard or Cachekey
+  purgeType: "cachekey",
+  
+  purgeRequest: {
     items: [
       "items_example",
     ],
     layer: null,
   },
-);
+};
+
+const data = await apiInstance.createPurgeRequest(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

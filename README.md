@@ -147,7 +147,7 @@ npm install /path/to/aziontech-azion-api-v4-sdk-0.1.0.tgz
 ## Usage
 
 ```ts
-import { createConfiguration, AccountsInfoApi } from "@aziontech/azion-api-v4-sdk";
+import { createConfiguration, ApplicationsApi } from "@aziontech/azion-api-v4-sdk";
 
 const config = createConfiguration({
   authMethods: {
@@ -155,8 +155,8 @@ const config = createConfiguration({
   },
 });
 
-const accounts = new AccountsInfoApi(config);
-const info = await accounts.retrieveAccountInfoDetails(12345);
+const applications = new ApplicationsApi(config);
+const page = await applications.listApplications();
 ```
 
 See the per-API docs in [`azion-api/docs/`](./azion-api/docs) for the available APIs and

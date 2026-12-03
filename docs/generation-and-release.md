@@ -133,6 +133,22 @@ already exists, the job does nothing.
 [`CHANGELOG.md`](../CHANGELOG.md) points to the GitHub Releases. The workflow does not commit a
 changelog file because `main` only accepts changes through reviewed pull requests.
 
+## What is published
+
+The package contains only what consumers need: the compiled `dist/` (`.js` and `.d.ts`),
+`package.json`, `README.md` and `LICENSE`. The TypeScript sources, `docs/`, the templates and
+the spec stay in the repository, and source maps are left out because they point to sources
+that are not published (`"files"` in the
+[`package.mustache`](../templates/typescript/package.mustache) override).
+
+The README on npm is rendered from
+[`README.mustache`](../templates/typescript/README.mustache), not from the generator's
+built-in template. To see exactly what a version will contain, build and list the package:
+
+```sh
+cd azion-api && npm ci --ignore-scripts && npm run build && npm pack --dry-run --ignore-scripts
+```
+
 ## Setup and permissions
 
 Needed once, outside the repository files:

@@ -66,10 +66,11 @@ used as shipped.
 
 | Template | Why it is overridden |
 | --- | --- |
-| `package.mustache` | Sets `"author": "aziontech"` — the built-in template hardcodes `OpenAPI-Generator Contributors` and has no option to change it |
+| `package.mustache` | Sets `"author": "aziontech"` — the built-in template hardcodes `OpenAPI-Generator Contributors` and has no option to change it. Also excludes the source maps from the published package (`"!dist/**/*.map"` in `files`): they point to `.ts` files that are not published |
+| `README.mustache` | Replaces the generic generator README, which is what npm shows for the package, with install and usage instructions for the SDK. It is not a copy of the built-in template, so it does not need refreshing on a generator upgrade |
 | `auth/auth.mustache` | Names each auth class after the security scheme exactly as written. The spec defines both `TokenAuth` and `tokenAuth`; the built-in template PascalCases both into `TokenAuthAuthentication`, a duplicate class that fails the build |
 
-The overrides are copies of the templates from generator version `7.26.0`. When you bump
+`package.mustache` and `auth/auth.mustache` are copies of the templates from generator version `7.26.0`. When you bump
 the version in `openapitools.json`, refresh them from the new release so they pick up
 upstream changes, then re-apply the edits:
 
@@ -77,7 +78,7 @@ upstream changes, then re-apply the edits:
 openapi-generator-cli author template -g typescript -o /tmp/ts-templates
 cp /tmp/ts-templates/package.mustache templates/typescript/package.mustache
 cp /tmp/ts-templates/auth/auth.mustache templates/typescript/auth/auth.mustache
-# package.mustache: set "author" to "aziontech"
+# package.mustache: set "author" to "aziontech" and add "!dist/**/*.map" to "files"
 sed -i '' 's#{{\#lambda.pascalcase}}{{name}}{{/lambda.pascalcase}}Authentication#{{name}}Authentication#g' \
   templates/typescript/auth/auth.mustache
 ```
@@ -158,8 +159,8 @@ const accounts = new AccountsInfoApi(config);
 const info = await accounts.retrieveAccountInfoDetails(12345);
 ```
 
-See [`azion-api/README.md`](./azion-api/README.md) and the per-API docs in
-[`azion-api/docs/`](./azion-api/docs) for the available APIs and models.
+See the per-API docs in [`azion-api/docs/`](./azion-api/docs) for the available APIs and
+models. [`azion-api/README.md`](./azion-api/README.md) is the README published on npm.
 
 ## Troubleshooting
 

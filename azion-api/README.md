@@ -1,80 +1,66 @@
-## @aziontech/azion-api-v4-sdk@0.0.1
+# @aziontech/azion-api-v4-sdk
 
-This generator creates TypeScript/JavaScript client that utilizes fetch-api.
+TypeScript client for the [Azion API v4](https://api.azion.com/), generated from its
+[OpenAPI](https://www.openapis.org/) specification. It uses the Fetch API and ships its own
+type declarations.
 
-### Building
+## Installation
 
-To build and compile the typescript sources to javascript use:
-```
-npm install
-npm run build
-```
-
-### Publishing
-
-First build the package then run ```npm publish```
-
-### Consuming
-
-Navigate to the folder of your consuming project and run one of the following commands.
-
-_published:_
-
-```
-npm install @aziontech/azion-api-v4-sdk@0.0.1 --save
+```sh
+npm install @aziontech/azion-api-v4-sdk
 ```
 
-_unPublished (not recommended):_
+## Usage
 
+Create a configuration with your personal token and pass it to the API classes. There is one
+class per group of endpoints, such as `AccountsInfoApi`, `ApplicationsApi` or `DNSZonesApi`.
+
+```ts
+import { createConfiguration, AccountsInfoApi } from "@aziontech/azion-api-v4-sdk";
+
+const config = createConfiguration({
+  authMethods: {
+    TokenAuth: `Token ${process.env.AZION_TOKEN}`,
+  },
+});
+
+const accounts = new AccountsInfoApi(config);
+const info = await accounts.retrieveAccountInfoDetails(12345);
 ```
-npm install PATH_TO_GENERATED_PACKAGE --save
+
+### Base URL
+
+Requests go to the first server declared in the OpenAPI specification (`server1`, exported by
+the package). To use a different one, pass a `baseServer`:
+
+```ts
+import { createConfiguration, ServerConfiguration } from "@aziontech/azion-api-v4-sdk";
+
+const config = createConfiguration({
+  baseServer: new ServerConfiguration("https://api.azion.com/v4", {}),
+  authMethods: {
+    TokenAuth: `Token ${process.env.AZION_TOKEN}`,
+  },
+});
 ```
 
-### Usage
+## Available APIs and models
 
-Below code snippet shows exemplary usage of the configuration and the API based 
-on the typical `PetStore` example used for OpenAPI. 
+Every API class, method and model is documented in the
+[`docs/` folder](https://github.com/aziontech/azionapi-v4-typescript-sdk/tree/main/azion-api/docs)
+of the repository, one page per class.
 
-```
-import * as your_api from 'your_api_package'
+## Releases
 
-// Covers all auth methods included in your OpenAPI yaml definition
-const authConfig: your_api.AuthMethodsConfiguration = {
-    "api_key": "YOUR_API_KEY"
-}
+Each version is listed, with the APIs and models it adds, changes or removes, in the
+[GitHub Releases](https://github.com/aziontech/azionapi-v4-typescript-sdk/releases).
 
-// Implements a simple middleware to modify requests before (`pre`) they are sent
-// and after (`post`) they have been received 
-class Test implements your_api.Middleware {
-    pre(context: your_api.RequestContext): Promise<your_api.RequestContext> {
-        // Modify context here and return
-        return Promise.resolve(context);
-    }
+## Contributing
 
-    post(context: your_api.ResponseContext): Promise<your_api.ResponseContext> {
-        return Promise.resolve(context);
-    }
+This package is generated. Do not edit the code by hand: see the
+[repository](https://github.com/aziontech/azionapi-v4-typescript-sdk) for how the SDK is
+generated and released.
 
-}
+## License
 
-// Create configuration parameter object
-const configurationParameters = {
-    httpApi: new your_api.JQueryHttpLibrary(), // Can also be ignored - default is usually fine
-    baseServer: your_api.servers[0], // First server is default
-    authMethods: authConfig, // No auth is default
-    promiseMiddleware: [new Test()],
-}
-
-// Convert to actual configuration
-const config = your_api.createConfiguration(configurationParameters);
-
-// Use configuration with your_api
-const api = new your_api.PetApi(config);
-your_api.Pet p = new your_api.Pet();
-p.name = "My new pet";
-p.photoUrls = [];
-p.tags = [];
-p.status = "available";
-Promise<your_api.Pet> createdPet = api.addPet(p);
-
-```
+MIT

@@ -89,3 +89,49 @@ jobs:
           fi
           # Trusted publishing attaches provenance automatically for a public repo.
           npm publish --access public --tag "$DIST_TAG" --ignore-scripts
+
+  github-release:
+    # Runs only after npm accepted the version, so a failed publish never leaves a
+    # GitHub Release for a version that does not exist on npm.
+    needs: [tag, publish]
+    if: needs.publish.result == 'success'
+    permissions:
+      contents: write # creates the GitHub Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout tag
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The notes diff the previous tag against the new one, so all tags are needed.
+          fetch-depth: 0
+          ref: ${{ needs.tag.outputs.new_tag }}
+          persist-credentials: false
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NEW_TAG: ${{ needs.tag.outputs.new_tag }}
+          OLD_TAG: ${{ needs.tag.outputs.old_tag }}
+        run: |
+          set -euo pipefail
+
+          # A re-run of the workflow must not fail because the release already exists.
+          if gh release view "$NEW_TAG" >/dev/null 2>&1; then
+            echo "Release $NEW_TAG already exists, nothing to do."
+            exit 0
+          fi
+
+          .github/scripts/release-notes.sh "$OLD_TAG" "$NEW_TAG" > release-notes.md
+
+          # Prerelease versions (x.y.z-foo) match the "next" dist-tag used on npm.
+          FLAGS=()
+          if [[ "$NEW_TAG" == *-* ]]; then
+            FLAGS+=(--prerelease)
+          fi
+
+          gh release create "$NEW_TAG" \
+            --verify-tag \
+            --title "$NEW_TAG" \
+            --notes-file release-notes.md \
+            "${FLAGS[@]}"

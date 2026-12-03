@@ -108,6 +108,15 @@ Releases are automated by [`release.yaml`](.github/workflows/release.yaml). When
    `#patch` or `#none` to the merge commit message to choose it.
 2. The tagged commit is built with Node 22 and published to npm as `X.Y.Z`. Versions with a
    prerelease suffix (`X.Y.Z-rc.1`) are published under the `next` dist-tag.
+3. Once npm accepts the version, a [GitHub Release](https://github.com/aziontech/azionapi-v4-typescript-sdk/releases)
+   is created for the tag. Its notes list the API classes and models added, changed or removed
+   since the previous tag (built by
+   [`.github/scripts/release-notes.sh`](.github/scripts/release-notes.sh)), the commits that
+   touched the package and a link to the npm version. [CHANGELOG.md](./CHANGELOG.md) points
+   there.
+
+To preview the notes of a release locally, run
+`.github/scripts/release-notes.sh <old_tag> <new_tag>` with both tags fetched.
 
 Publishing uses [npm trusted publishing](https://docs.npmjs.com/trusted-publishers) (OIDC),
 so the workflow needs no npm token and every version gets a provenance attestation. The

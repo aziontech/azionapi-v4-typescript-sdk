@@ -14,7 +14,7 @@ Method | HTTP request | Description
 
 
 # **checkWorkloadDomainAvailability**
-> WorkloadDomainAvailabilityResponse checkWorkloadDomainAvailability()
+> WorkloadDomainAvailabilityResponse checkWorkloadDomainAvailability(domain, fields?)
 
 Check whether a domain under the Azion workload suffix can be given to a new Workload, without creating anything.
 
@@ -22,20 +22,19 @@ Check whether a domain under the Azion workload suffix can be given to a new Wor
 
 
 ```typescript
-import { createConfiguration, WorkloadsApi } from '';
-import type { WorkloadsApiCheckWorkloadDomainAvailabilityRequest } from '';
+import { createConfiguration, WorkloadsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WorkloadsApi(configuration);
 
-const request: WorkloadsApiCheckWorkloadDomainAvailabilityRequest = {
-    // The domain to check, under the Azion workload suffix.
-  domain: "domain_example",
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.checkWorkloadDomainAvailability(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.checkWorkloadDomainAvailability(
+  // domain: The domain to check, under the Azion workload suffix.
+  "domain_example",
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -86,15 +85,16 @@ Create a new Workload in your account.
 
 
 ```typescript
-import { createConfiguration, WorkloadsApi } from '';
-import type { WorkloadsApiCreateWorkloadRequest } from '';
+import { createConfiguration, WorkloadsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WorkloadsApi(configuration);
 
-const request: WorkloadsApiCreateWorkloadRequest = {
-  
-  workloadRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.createWorkload(
+  // workloadRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     infrastructure: null,
@@ -106,9 +106,7 @@ const request: WorkloadsApiCreateWorkloadRequest = {
     ],
     workloadDomainAllowAccess: true,
   },
-};
-
-const data = await apiInstance.createWorkload(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -150,7 +148,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteWorkload**
-> DeleteAsyncResponse deleteWorkload()
+> DeleteAsyncResponse deleteWorkload(workloadId)
 
 Delete a specific Workload in your account.
 
@@ -158,18 +156,17 @@ Delete a specific Workload in your account.
 
 
 ```typescript
-import { createConfiguration, WorkloadsApi } from '';
-import type { WorkloadsApiDeleteWorkloadRequest } from '';
+import { createConfiguration, WorkloadsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WorkloadsApi(configuration);
 
-const request: WorkloadsApiDeleteWorkloadRequest = {
-    // A unique integer value identifying the workload.
-  workloadId: 1,
-};
-
-const data = await apiInstance.deleteWorkload(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.deleteWorkload(
+  // workloadId: A unique integer value identifying the workload.
+  1,
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -211,7 +208,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listWorkloads**
-> PaginatedWorkloadList listWorkloads()
+> PaginatedWorkloadList listWorkloads(active?, digitalCertificateId?, fields?, id?, infrastructure?, lastEditor?, lastModifiedGte?, lastModifiedLte?, mapName?, mtlsTrustedCaCertificateId?, name?, ordering?, page?, pageSize?, search?)
 
 List all Workloads owned by your account.
 
@@ -219,46 +216,45 @@ List all Workloads owned by your account.
 
 
 ```typescript
-import { createConfiguration, WorkloadsApi } from '';
-import type { WorkloadsApiListWorkloadsRequest } from '';
+import { createConfiguration, WorkloadsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WorkloadsApi(configuration);
 
-const request: WorkloadsApiListWorkloadsRequest = {
-    // Filter by active status. (optional)
-  active: true,
-    // Filter by digital certificate id (accepts comma-separated values). (optional)
-  digitalCertificateId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Filter by id (accepts comma-separated values). (optional)
-  id: 1,
-    // Filter by infrastructure (accepts comma-separated values). (optional)
-  infrastructure: "infrastructure_example",
-    // Filter by last editor (case-insensitive, partial match). (optional)
-  lastEditor: "last_editor_example",
-    // Filter by last modified date (greater than or equal). (optional)
-  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by last modified date (less than or equal). (optional)
-  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by map name (case-insensitive, partial match). (optional)
-  mapName: "map_name_example",
-    // Filter by mTLS trusted CA certificate id (accepts comma-separated values). (optional)
-  mtlsTrustedCaCertificateId: 1,
-    // Filter by name (case-insensitive, partial match). (optional)
-  name: "name_example",
-    // Which field to use when ordering the results. (optional)
-  ordering: "ordering_example",
-    // A page number within the paginated result set. (optional)
-  page: 1,
-    // A numeric value that indicates the number of items per page. (optional)
-  pageSize: 1,
-    // A search term. (optional)
-  search: "search_example",
-};
-
-const data = await apiInstance.listWorkloads(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listWorkloads(
+  // active: Filter by active status. (optional)
+  true,
+  // digitalCertificateId: Filter by digital certificate id (accepts comma-separated values). (optional)
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // id: Filter by id (accepts comma-separated values). (optional)
+  1,
+  // infrastructure: Filter by infrastructure (accepts comma-separated values). (optional)
+  "infrastructure_example",
+  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
+  "last_editor_example",
+  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // mapName: Filter by map name (case-insensitive, partial match). (optional)
+  "map_name_example",
+  // mtlsTrustedCaCertificateId: Filter by mTLS trusted CA certificate id (accepts comma-separated values). (optional)
+  1,
+  // name: Filter by name (case-insensitive, partial match). (optional)
+  "name_example",
+  // ordering: Which field to use when ordering the results. (optional)
+  "ordering_example",
+  // page: A page number within the paginated result set. (optional)
+  1,
+  // pageSize: A numeric value that indicates the number of items per page. (optional)
+  1,
+  // search: A search term. (optional)
+  "search_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -314,7 +310,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateWorkload**
-> WorkloadResponse partialUpdateWorkload()
+> WorkloadResponse partialUpdateWorkload(workloadId, patchedWorkloadRequest?)
 
 Update one or more fields of an existing Workload without affecting other fields.
 
@@ -322,17 +318,18 @@ Update one or more fields of an existing Workload without affecting other fields
 
 
 ```typescript
-import { createConfiguration, WorkloadsApi } from '';
-import type { WorkloadsApiPartialUpdateWorkloadRequest } from '';
+import { createConfiguration, WorkloadsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WorkloadsApi(configuration);
 
-const request: WorkloadsApiPartialUpdateWorkloadRequest = {
-    // A unique integer value identifying the workload.
-  workloadId: 1,
-  
-  patchedWorkloadRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.partialUpdateWorkload(
+  // workloadId: A unique integer value identifying the workload.
+  1,
+  // patchedWorkloadRequest (optional)
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     infrastructure: null,
@@ -344,9 +341,7 @@ const request: WorkloadsApiPartialUpdateWorkloadRequest = {
     ],
     workloadDomainAllowAccess: true,
   },
-};
-
-const data = await apiInstance.partialUpdateWorkload(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -389,7 +384,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveWorkload**
-> WorkloadResponse retrieveWorkload()
+> WorkloadResponse retrieveWorkload(workloadId, fields?)
 
 Retrieve details of a specific Workload in your account.
 
@@ -397,20 +392,19 @@ Retrieve details of a specific Workload in your account.
 
 
 ```typescript
-import { createConfiguration, WorkloadsApi } from '';
-import type { WorkloadsApiRetrieveWorkloadRequest } from '';
+import { createConfiguration, WorkloadsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WorkloadsApi(configuration);
 
-const request: WorkloadsApiRetrieveWorkloadRequest = {
-    // A unique integer value identifying the workload.
-  workloadId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.retrieveWorkload(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.retrieveWorkload(
+  // workloadId: A unique integer value identifying the workload.
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -453,7 +447,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateWorkload**
-> WorkloadResponse updateWorkload(workloadRequest)
+> WorkloadResponse updateWorkload(workloadId, workloadRequest)
 
 Update an existing Workload. This replaces the entire Workload with the new data provided.
 
@@ -461,17 +455,18 @@ Update an existing Workload. This replaces the entire Workload with the new data
 
 
 ```typescript
-import { createConfiguration, WorkloadsApi } from '';
-import type { WorkloadsApiUpdateWorkloadRequest } from '';
+import { createConfiguration, WorkloadsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WorkloadsApi(configuration);
 
-const request: WorkloadsApiUpdateWorkloadRequest = {
-    // A unique integer value identifying the workload.
-  workloadId: 1,
-  
-  workloadRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.updateWorkload(
+  // workloadId: A unique integer value identifying the workload.
+  1,
+  // workloadRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     infrastructure: null,
@@ -483,9 +478,7 @@ const request: WorkloadsApiUpdateWorkloadRequest = {
     ],
     workloadDomainAllowAccess: true,
   },
-};
-
-const data = await apiInstance.updateWorkload(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

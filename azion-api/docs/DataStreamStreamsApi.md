@@ -21,15 +21,16 @@ Create a new Data Stream in your account.
 
 
 ```typescript
-import { createConfiguration, DataStreamStreamsApi } from '';
-import type { DataStreamStreamsApiCreateDataStreamRequest } from '';
+import { createConfiguration, DataStreamStreamsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DataStreamStreamsApi(configuration);
 
-const request: DataStreamStreamsApiCreateDataStreamRequest = {
-  
-  dataStreamRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.createDataStream(
+  // dataStreamRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     inputs: [
@@ -42,9 +43,7 @@ const request: DataStreamStreamsApiCreateDataStreamRequest = {
       null,
     ],
   },
-};
-
-const data = await apiInstance.createDataStream(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -86,7 +85,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteDataStream**
-> DeleteResponse deleteDataStream()
+> DeleteResponse deleteDataStream(streamId)
 
 Delete a specific Data Stream in your account.
 
@@ -94,18 +93,17 @@ Delete a specific Data Stream in your account.
 
 
 ```typescript
-import { createConfiguration, DataStreamStreamsApi } from '';
-import type { DataStreamStreamsApiDeleteDataStreamRequest } from '';
+import { createConfiguration, DataStreamStreamsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DataStreamStreamsApi(configuration);
 
-const request: DataStreamStreamsApiDeleteDataStreamRequest = {
-    // A unique integer value identifying the data stream.
-  streamId: 1,
-};
-
-const data = await apiInstance.deleteDataStream(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.deleteDataStream(
+  // streamId: A unique integer value identifying the data stream.
+  1,
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -147,7 +145,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listDataStreams**
-> PaginatedDataStreamList listDataStreams()
+> PaginatedDataStreamList listDataStreams(active?, createdGte?, createdLte?, dataSetId?, dataSource?, fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, name?, ordering?, page?, pageSize?, search?)
 
 List all Data Streams owned by your account.
 
@@ -155,46 +153,45 @@ List all Data Streams owned by your account.
 
 
 ```typescript
-import { createConfiguration, DataStreamStreamsApi } from '';
-import type { DataStreamStreamsApiListDataStreamsRequest } from '';
+import { createConfiguration, DataStreamStreamsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DataStreamStreamsApi(configuration);
 
-const request: DataStreamStreamsApiListDataStreamsRequest = {
-    // Filter by active status. (optional)
-  active: true,
-    // Filter by created date (greater than or equal). (optional)
-  createdGte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by created date (less than or equal). (optional)
-  createdLte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by data set id (accepts comma-separated values). (optional)
-  dataSetId: 1,
-    // Filter by data source (accepts comma-separated values). (optional)
-  dataSource: "data_source_example",
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Filter by id (accepts comma-separated values). (optional)
-  id: 1,
-    // Filter by last editor (case-insensitive, partial match). (optional)
-  lastEditor: "last_editor_example",
-    // Filter by last modified date (greater than or equal). (optional)
-  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by last modified date (less than or equal). (optional)
-  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by name (case-insensitive, partial match). (optional)
-  name: "name_example",
-    // Which field to use when ordering the results. (optional)
-  ordering: "ordering_example",
-    // A page number within the paginated result set. (optional)
-  page: 1,
-    // A numeric value that indicates the number of items per page. (optional)
-  pageSize: 1,
-    // A search term. (optional)
-  search: "search_example",
-};
-
-const data = await apiInstance.listDataStreams(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listDataStreams(
+  // active: Filter by active status. (optional)
+  true,
+  // createdGte: Filter by created date (greater than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // createdLte: Filter by created date (less than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // dataSetId: Filter by data set id (accepts comma-separated values). (optional)
+  1,
+  // dataSource: Filter by data source (accepts comma-separated values). (optional)
+  "data_source_example",
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // id: Filter by id (accepts comma-separated values). (optional)
+  1,
+  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
+  "last_editor_example",
+  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // name: Filter by name (case-insensitive, partial match). (optional)
+  "name_example",
+  // ordering: Which field to use when ordering the results. (optional)
+  "ordering_example",
+  // page: A page number within the paginated result set. (optional)
+  1,
+  // pageSize: A numeric value that indicates the number of items per page. (optional)
+  1,
+  // search: A search term. (optional)
+  "search_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -250,7 +247,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateDataStream**
-> DataStreamResponse partialUpdateDataStream()
+> DataStreamResponse partialUpdateDataStream(streamId, patchedDataStreamRequest?)
 
 Update one or more fields of an existing Data Stream.
 
@@ -258,17 +255,18 @@ Update one or more fields of an existing Data Stream.
 
 
 ```typescript
-import { createConfiguration, DataStreamStreamsApi } from '';
-import type { DataStreamStreamsApiPartialUpdateDataStreamRequest } from '';
+import { createConfiguration, DataStreamStreamsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DataStreamStreamsApi(configuration);
 
-const request: DataStreamStreamsApiPartialUpdateDataStreamRequest = {
-    // A unique integer value identifying the data stream.
-  streamId: 1,
-  
-  patchedDataStreamRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.partialUpdateDataStream(
+  // streamId: A unique integer value identifying the data stream.
+  1,
+  // patchedDataStreamRequest (optional)
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     inputs: [
@@ -278,9 +276,7 @@ const request: DataStreamStreamsApiPartialUpdateDataStreamRequest = {
       null,
     ],
   },
-};
-
-const data = await apiInstance.partialUpdateDataStream(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -323,7 +319,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveDataStream**
-> DataStreamResponse retrieveDataStream()
+> DataStreamResponse retrieveDataStream(streamId, fields?)
 
 Retrieve details from a specific Data Stream in your account.
 
@@ -331,20 +327,19 @@ Retrieve details from a specific Data Stream in your account.
 
 
 ```typescript
-import { createConfiguration, DataStreamStreamsApi } from '';
-import type { DataStreamStreamsApiRetrieveDataStreamRequest } from '';
+import { createConfiguration, DataStreamStreamsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DataStreamStreamsApi(configuration);
 
-const request: DataStreamStreamsApiRetrieveDataStreamRequest = {
-    // A unique integer value identifying the data stream.
-  streamId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.retrieveDataStream(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.retrieveDataStream(
+  // streamId: A unique integer value identifying the data stream.
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -387,7 +382,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateDataStream**
-> DataStreamResponse updateDataStream(dataStreamRequest)
+> DataStreamResponse updateDataStream(streamId, dataStreamRequest)
 
 Update an existing Data Stream.
 
@@ -395,17 +390,18 @@ Update an existing Data Stream.
 
 
 ```typescript
-import { createConfiguration, DataStreamStreamsApi } from '';
-import type { DataStreamStreamsApiUpdateDataStreamRequest } from '';
+import { createConfiguration, DataStreamStreamsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DataStreamStreamsApi(configuration);
 
-const request: DataStreamStreamsApiUpdateDataStreamRequest = {
-    // A unique integer value identifying the data stream.
-  streamId: 1,
-  
-  dataStreamRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.updateDataStream(
+  // streamId: A unique integer value identifying the data stream.
+  1,
+  // dataStreamRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     inputs: [
@@ -418,9 +414,7 @@ const request: DataStreamStreamsApiUpdateDataStreamRequest = {
       null,
     ],
   },
-};
-
-const data = await apiInstance.updateDataStream(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

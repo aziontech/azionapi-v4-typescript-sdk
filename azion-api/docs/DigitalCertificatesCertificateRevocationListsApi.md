@@ -21,22 +21,21 @@ Create a new certificate revocation lists (CRL) for your account.
 
 
 ```typescript
-import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '';
-import type { DigitalCertificatesCertificateRevocationListsApiCreateCertificateRevocationListRequest } from '';
+import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesCertificateRevocationListsApi(configuration);
 
-const request: DigitalCertificatesCertificateRevocationListsApiCreateCertificateRevocationListRequest = {
-  
-  certificateRevocationList: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.createCertificateRevocationList(
+  // certificateRevocationList
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     crl: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-};
-
-const data = await apiInstance.createCertificateRevocationList(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -78,7 +77,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteCertificateRevocationList**
-> DeleteResponse deleteCertificateRevocationList()
+> DeleteResponse deleteCertificateRevocationList(crlId)
 
 Delete a specific certificate revocation list in your account.
 
@@ -86,18 +85,17 @@ Delete a specific certificate revocation list in your account.
 
 
 ```typescript
-import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '';
-import type { DigitalCertificatesCertificateRevocationListsApiDeleteCertificateRevocationListRequest } from '';
+import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesCertificateRevocationListsApi(configuration);
 
-const request: DigitalCertificatesCertificateRevocationListsApiDeleteCertificateRevocationListRequest = {
-    // The unique identifier of the certificate revocation list
-  crlId: 1,
-};
-
-const data = await apiInstance.deleteCertificateRevocationList(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.deleteCertificateRevocationList(
+  // crlId: The unique identifier of the certificate revocation list
+  1,
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -139,7 +137,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listCertificateRevocationLists**
-> PaginatedCertificateRevocationList listCertificateRevocationLists()
+> PaginatedCertificateRevocationList listCertificateRevocationLists(fields?, id?, issuer?, lastModified?, lastModifiedGte?, lastModifiedLte?, lastUpdate?, lastUpdateGte?, lastUpdateLte?, name?, nextUpdate?, nextUpdateGte?, nextUpdateLte?, ordering?, page?, pageSize?, search?)
 
 List all certificate revocation lists (CRL) owned by your account.
 
@@ -147,50 +145,49 @@ List all certificate revocation lists (CRL) owned by your account.
 
 
 ```typescript
-import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '';
-import type { DigitalCertificatesCertificateRevocationListsApiListCertificateRevocationListsRequest } from '';
+import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesCertificateRevocationListsApi(configuration);
 
-const request: DigitalCertificatesCertificateRevocationListsApiListCertificateRevocationListsRequest = {
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Filter by CRL ID (accepts comma-separated values). (optional)
-  id: 1,
-    // Filter by issuer (case-insensitive, partial match). (optional)
-  issuer: "jUR,rZ#UM/?R,Fp^l6$ARj",
-    // Filter by exact last modified date and time. (optional)
-  lastModified: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by last modified date (greater than or equal). (optional)
-  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by last modified date (less than or equal). (optional)
-  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by exact last update date and time. (optional)
-  lastUpdate: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by last update date (greater than or equal). (optional)
-  lastUpdateGte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by last update date (less than or equal). (optional)
-  lastUpdateLte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by CRL name (case-insensitive, partial match). (optional)
-  name: "jUR,rZ#UM/?R,Fp^l6$ARj",
-    // Filter by exact next update date and time. (optional)
-  nextUpdate: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by next update date (greater than or equal). (optional)
-  nextUpdateGte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by next update date (less than or equal). (optional)
-  nextUpdateLte: new Date('1970-01-01T00:00:00.00Z'),
-    // Which field to use when ordering the results. (optional)
-  ordering: "ordering_example",
-    // A page number within the paginated result set. (optional)
-  page: 1,
-    // A numeric value that indicates the number of items per page. (optional)
-  pageSize: 1,
-    // A search term. (optional)
-  search: "search_example",
-};
-
-const data = await apiInstance.listCertificateRevocationLists(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listCertificateRevocationLists(
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // id: Filter by CRL ID (accepts comma-separated values). (optional)
+  1,
+  // issuer: Filter by issuer (case-insensitive, partial match). (optional)
+  "jUR,rZ#UM/?R,Fp^l6$ARj",
+  // lastModified: Filter by exact last modified date and time. (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastUpdate: Filter by exact last update date and time. (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastUpdateGte: Filter by last update date (greater than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastUpdateLte: Filter by last update date (less than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // name: Filter by CRL name (case-insensitive, partial match). (optional)
+  "jUR,rZ#UM/?R,Fp^l6$ARj",
+  // nextUpdate: Filter by exact next update date and time. (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // nextUpdateGte: Filter by next update date (greater than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // nextUpdateLte: Filter by next update date (less than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // ordering: Which field to use when ordering the results. (optional)
+  "ordering_example",
+  // page: A page number within the paginated result set. (optional)
+  1,
+  // pageSize: A numeric value that indicates the number of items per page. (optional)
+  1,
+  // search: A search term. (optional)
+  "search_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -248,7 +245,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateCertificateRevocationList**
-> CertificateRevocationListResponse partialUpdateCertificateRevocationList()
+> CertificateRevocationListResponse partialUpdateCertificateRevocationList(crlId, patchedCertificateRevocationList?)
 
 Update one or more fields of an existing certificate revocation lists (CRL) without affecting other fields.
 
@@ -256,24 +253,23 @@ Update one or more fields of an existing certificate revocation lists (CRL) with
 
 
 ```typescript
-import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '';
-import type { DigitalCertificatesCertificateRevocationListsApiPartialUpdateCertificateRevocationListRequest } from '';
+import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesCertificateRevocationListsApi(configuration);
 
-const request: DigitalCertificatesCertificateRevocationListsApiPartialUpdateCertificateRevocationListRequest = {
-    // The unique identifier of the certificate revocation list
-  crlId: 1,
-  
-  patchedCertificateRevocationList: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.partialUpdateCertificateRevocationList(
+  // crlId: The unique identifier of the certificate revocation list
+  1,
+  // patchedCertificateRevocationList (optional)
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     crl: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-};
-
-const data = await apiInstance.partialUpdateCertificateRevocationList(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -316,7 +312,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveCertificateRevocationList**
-> CertificateRevocationListResponse retrieveCertificateRevocationList()
+> CertificateRevocationListResponse retrieveCertificateRevocationList(crlId, fields?)
 
 Retrieve details from a specific certificate revocation lists (CRL) in your account.
 
@@ -324,20 +320,19 @@ Retrieve details from a specific certificate revocation lists (CRL) in your acco
 
 
 ```typescript
-import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '';
-import type { DigitalCertificatesCertificateRevocationListsApiRetrieveCertificateRevocationListRequest } from '';
+import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesCertificateRevocationListsApi(configuration);
 
-const request: DigitalCertificatesCertificateRevocationListsApiRetrieveCertificateRevocationListRequest = {
-    // The unique identifier of the certificate revocation list
-  crlId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.retrieveCertificateRevocationList(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.retrieveCertificateRevocationList(
+  // crlId: The unique identifier of the certificate revocation list
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -380,7 +375,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateCertificateRevocationList**
-> CertificateRevocationListResponse updateCertificateRevocationList(certificateRevocationList)
+> CertificateRevocationListResponse updateCertificateRevocationList(crlId, certificateRevocationList)
 
 Update an existing certificate revocation lists (CRL).  This replaces the entire certificate with the new data provided.
 
@@ -388,24 +383,23 @@ Update an existing certificate revocation lists (CRL).  This replaces the entire
 
 
 ```typescript
-import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '';
-import type { DigitalCertificatesCertificateRevocationListsApiUpdateCertificateRevocationListRequest } from '';
+import { createConfiguration, DigitalCertificatesCertificateRevocationListsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesCertificateRevocationListsApi(configuration);
 
-const request: DigitalCertificatesCertificateRevocationListsApiUpdateCertificateRevocationListRequest = {
-    // The unique identifier of the certificate revocation list
-  crlId: 1,
-  
-  certificateRevocationList: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.updateCertificateRevocationList(
+  // crlId: The unique identifier of the certificate revocation list
+  1,
+  // certificateRevocationList
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     crl: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-};
-
-const data = await apiInstance.updateCertificateRevocationList(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

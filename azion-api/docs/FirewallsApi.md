@@ -14,7 +14,7 @@ Method | HTTP request | Description
 
 
 # **cloneFirewall**
-> FirewallResponse cloneFirewall(cloneFirewallRequest)
+> FirewallResponse cloneFirewall(firewallId, cloneFirewallRequest)
 
 Create a new Firewall by performing a deep copy of an existing Firewall, including its Function Instances and Rules Engine.
 
@@ -22,22 +22,21 @@ Create a new Firewall by performing a deep copy of an existing Firewall, includi
 
 
 ```typescript
-import { createConfiguration, FirewallsApi } from '';
-import type { FirewallsApiCloneFirewallRequest } from '';
+import { createConfiguration, FirewallsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsApi(configuration);
 
-const request: FirewallsApiCloneFirewallRequest = {
-    // A unique integer value identifying the firewall.
-  firewallId: 1,
-  
-  cloneFirewallRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.cloneFirewall(
+  // firewallId: A unique integer value identifying the firewall.
+  1,
+  // cloneFirewallRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-};
-
-const data = await apiInstance.cloneFirewall(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -88,15 +87,16 @@ Create a new Firewall for your account.
 
 
 ```typescript
-import { createConfiguration, FirewallsApi } from '';
-import type { FirewallsApiCreateFirewallRequest } from '';
+import { createConfiguration, FirewallsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsApi(configuration);
 
-const request: FirewallsApiCreateFirewallRequest = {
-  
-  firewallRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.createFirewall(
+  // firewallRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     modules: {
       functions: null,
@@ -106,9 +106,7 @@ const request: FirewallsApiCreateFirewallRequest = {
     debug: false,
     active: true,
   },
-};
-
-const data = await apiInstance.createFirewall(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -150,7 +148,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteFirewall**
-> DeleteAsyncResponse deleteFirewall()
+> DeleteAsyncResponse deleteFirewall(firewallId)
 
 Delete a specific Firewall in your account.
 
@@ -158,18 +156,17 @@ Delete a specific Firewall in your account.
 
 
 ```typescript
-import { createConfiguration, FirewallsApi } from '';
-import type { FirewallsApiDeleteFirewallRequest } from '';
+import { createConfiguration, FirewallsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsApi(configuration);
 
-const request: FirewallsApiDeleteFirewallRequest = {
-    // A unique integer value identifying the firewall.
-  firewallId: 1,
-};
-
-const data = await apiInstance.deleteFirewall(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.deleteFirewall(
+  // firewallId: A unique integer value identifying the firewall.
+  1,
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -211,7 +208,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listFirewalls**
-> PaginatedFirewallList listFirewalls()
+> PaginatedFirewallList listFirewalls(active?, debug?, fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, name?, ordering?, page?, pageSize?, search?)
 
 List all Firewalls owned by your account.
 
@@ -219,40 +216,39 @@ List all Firewalls owned by your account.
 
 
 ```typescript
-import { createConfiguration, FirewallsApi } from '';
-import type { FirewallsApiListFirewallsRequest } from '';
+import { createConfiguration, FirewallsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsApi(configuration);
 
-const request: FirewallsApiListFirewallsRequest = {
-    // Filter by active status. (optional)
-  active: true,
-    // Filter by debug rules status. (optional)
-  debug: true,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Filter by id (accepts comma-separated values). (optional)
-  id: 1,
-    // Filter by last editor (case-insensitive, partial match). (optional)
-  lastEditor: "last_editor_example",
-    // Filter by last modified date (greater than or equal). (optional)
-  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by last modified date (less than or equal). (optional)
-  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
-    // Filter by name (case-insensitive, partial match). (optional)
-  name: "name_example",
-    // Which field to use when ordering the results. (optional)
-  ordering: "ordering_example",
-    // A page number within the paginated result set. (optional)
-  page: 1,
-    // A numeric value that indicates the number of items per page. (optional)
-  pageSize: 1,
-    // A search term. (optional)
-  search: "search_example",
-};
-
-const data = await apiInstance.listFirewalls(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listFirewalls(
+  // active: Filter by active status. (optional)
+  true,
+  // debug: Filter by debug rules status. (optional)
+  true,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // id: Filter by id (accepts comma-separated values). (optional)
+  1,
+  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
+  "last_editor_example",
+  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
+  new Date('1970-01-01T00:00:00.00Z'),
+  // name: Filter by name (case-insensitive, partial match). (optional)
+  "name_example",
+  // ordering: Which field to use when ordering the results. (optional)
+  "ordering_example",
+  // page: A page number within the paginated result set. (optional)
+  1,
+  // pageSize: A numeric value that indicates the number of items per page. (optional)
+  1,
+  // search: A search term. (optional)
+  "search_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -305,7 +301,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateFirewall**
-> FirewallResponse partialUpdateFirewall()
+> FirewallResponse partialUpdateFirewall(firewallId, patchedFirewallRequest?)
 
 Update one or more fields of an existing Firewall without affecting other fields.
 
@@ -313,17 +309,18 @@ Update one or more fields of an existing Firewall without affecting other fields
 
 
 ```typescript
-import { createConfiguration, FirewallsApi } from '';
-import type { FirewallsApiPartialUpdateFirewallRequest } from '';
+import { createConfiguration, FirewallsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsApi(configuration);
 
-const request: FirewallsApiPartialUpdateFirewallRequest = {
-    // A unique integer value identifying the firewall.
-  firewallId: 1,
-  
-  patchedFirewallRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.partialUpdateFirewall(
+  // firewallId: A unique integer value identifying the firewall.
+  1,
+  // patchedFirewallRequest (optional)
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     modules: {
       functions: null,
@@ -333,9 +330,7 @@ const request: FirewallsApiPartialUpdateFirewallRequest = {
     debug: false,
     active: true,
   },
-};
-
-const data = await apiInstance.partialUpdateFirewall(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -378,7 +373,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveFirewall**
-> FirewallResponse retrieveFirewall()
+> FirewallResponse retrieveFirewall(firewallId, fields?)
 
 Retrieve details from a specific Firewall in your account.
 
@@ -386,20 +381,19 @@ Retrieve details from a specific Firewall in your account.
 
 
 ```typescript
-import { createConfiguration, FirewallsApi } from '';
-import type { FirewallsApiRetrieveFirewallRequest } from '';
+import { createConfiguration, FirewallsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsApi(configuration);
 
-const request: FirewallsApiRetrieveFirewallRequest = {
-    // A unique integer value identifying the firewall.
-  firewallId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.retrieveFirewall(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.retrieveFirewall(
+  // firewallId: A unique integer value identifying the firewall.
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -442,7 +436,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateFirewall**
-> FirewallResponse updateFirewall(firewallRequest)
+> FirewallResponse updateFirewall(firewallId, firewallRequest)
 
 Update an existing Firewall. This replaces the entire Firewall with the new data provided.
 
@@ -450,17 +444,18 @@ Update an existing Firewall. This replaces the entire Firewall with the new data
 
 
 ```typescript
-import { createConfiguration, FirewallsApi } from '';
-import type { FirewallsApiUpdateFirewallRequest } from '';
+import { createConfiguration, FirewallsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsApi(configuration);
 
-const request: FirewallsApiUpdateFirewallRequest = {
-    // A unique integer value identifying the firewall.
-  firewallId: 1,
-  
-  firewallRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.updateFirewall(
+  // firewallId: A unique integer value identifying the firewall.
+  1,
+  // firewallRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     modules: {
       functions: null,
@@ -470,9 +465,7 @@ const request: FirewallsApiUpdateFirewallRequest = {
     debug: false,
     active: true,
   },
-};
-
-const data = await apiInstance.updateFirewall(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

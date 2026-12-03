@@ -28,6 +28,20 @@ const applications = new ApplicationsApi(config);
 const page = await applications.listApplications();
 ```
 
+### Parameters
+
+Methods take positional parameters, in the order shown in the documentation of each method. To
+skip an optional one, pass `undefined`. For example, `search` is the last parameter of
+`listApplications`:
+
+```ts
+const page = await applications.listApplications(
+  undefined, undefined, undefined, undefined, undefined, undefined,
+  undefined, undefined, undefined, undefined,
+  "my-application",
+);
+```
+
 ### Base URL
 
 Requests go to the first server declared in the OpenAPI specification (`server1`, exported by

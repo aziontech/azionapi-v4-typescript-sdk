@@ -10,7 +10,7 @@ Method | HTTP request | Description
 
 
 # **partialUpdateDnssec**
-> DNSSECResponse partialUpdateDnssec()
+> DNSSECResponse partialUpdateDnssec(zoneId, patchedDNSSECRequest?)
 
 Update one or more fields of an existing DNSSEC without affecting other fields.
 
@@ -18,22 +18,21 @@ Update one or more fields of an existing DNSSEC without affecting other fields.
 
 
 ```typescript
-import { createConfiguration, EdgeDNSDNSSECApi } from '';
-import type { EdgeDNSDNSSECApiPartialUpdateDnssecRequest } from '';
+import { createConfiguration, EdgeDNSDNSSECApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSDNSSECApi(configuration);
 
-const request: EdgeDNSDNSSECApiPartialUpdateDnssecRequest = {
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-  
-  patchedDNSSECRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.partialUpdateDnssec(
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+  // patchedDNSSECRequest (optional)
+  {
     enabled: true,
   },
-};
-
-const data = await apiInstance.partialUpdateDnssec(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -76,7 +75,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveDnssec**
-> DNSSECResponse retrieveDnssec()
+> DNSSECResponse retrieveDnssec(zoneId, fields?)
 
 Retrieve details of a specific DNSSEC from a DNS Zone in your account.
 
@@ -84,20 +83,19 @@ Retrieve details of a specific DNSSEC from a DNS Zone in your account.
 
 
 ```typescript
-import { createConfiguration, EdgeDNSDNSSECApi } from '';
-import type { EdgeDNSDNSSECApiRetrieveDnssecRequest } from '';
+import { createConfiguration, EdgeDNSDNSSECApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSDNSSECApi(configuration);
 
-const request: EdgeDNSDNSSECApiRetrieveDnssecRequest = {
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.retrieveDnssec(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.retrieveDnssec(
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -140,7 +138,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateDnssec**
-> DNSSECResponse updateDnssec(dNSSECRequest)
+> DNSSECResponse updateDnssec(zoneId, dNSSECRequest)
 
 Update an existing a DNSSEC. This replaces the entire DNSSEC with the new data provided.
 
@@ -148,22 +146,21 @@ Update an existing a DNSSEC. This replaces the entire DNSSEC with the new data p
 
 
 ```typescript
-import { createConfiguration, EdgeDNSDNSSECApi } from '';
-import type { EdgeDNSDNSSECApiUpdateDnssecRequest } from '';
+import { createConfiguration, EdgeDNSDNSSECApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new EdgeDNSDNSSECApi(configuration);
 
-const request: EdgeDNSDNSSECApiUpdateDnssecRequest = {
-    // A unique integer value identifying the DNS Zone.
-  zoneId: 1,
-  
-  dNSSECRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.updateDnssec(
+  // zoneId: A unique integer value identifying the DNS Zone.
+  1,
+  // dNSSECRequest
+  {
     enabled: true,
   },
-};
-
-const data = await apiInstance.updateDnssec(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

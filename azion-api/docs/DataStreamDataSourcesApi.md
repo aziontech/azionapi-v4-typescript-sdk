@@ -8,7 +8,7 @@ Method | HTTP request | Description
 
 
 # **listDataSources**
-> PaginatedDataSourceList listDataSources()
+> PaginatedDataSourceList listDataSources(active?, fields?, name?, ordering?, page?, pageSize?, search?, slug?)
 
 List all Data Sources.
 
@@ -16,32 +16,31 @@ List all Data Sources.
 
 
 ```typescript
-import { createConfiguration, DataStreamDataSourcesApi } from '';
-import type { DataStreamDataSourcesApiListDataSourcesRequest } from '';
+import { createConfiguration, DataStreamDataSourcesApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DataStreamDataSourcesApi(configuration);
 
-const request: DataStreamDataSourcesApiListDataSourcesRequest = {
-    // Filter by active status. (optional)
-  active: true,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Filter by name (case-insensitive, partial match). (optional)
-  name: "name_example",
-    // Which field to use when ordering the results. (optional)
-  ordering: "ordering_example",
-    // A page number within the paginated result set. (optional)
-  page: 1,
-    // A numeric value that indicates the number of items per page. (optional)
-  pageSize: 1,
-    // A search term. (optional)
-  search: "search_example",
-    // Filter by slug (case-insensitive, exact match). (optional)
-  slug: "slug_example",
-};
-
-const data = await apiInstance.listDataSources(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listDataSources(
+  // active: Filter by active status. (optional)
+  true,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // name: Filter by name (case-insensitive, partial match). (optional)
+  "name_example",
+  // ordering: Which field to use when ordering the results. (optional)
+  "ordering_example",
+  // page: A page number within the paginated result set. (optional)
+  1,
+  // pageSize: A numeric value that indicates the number of items per page. (optional)
+  1,
+  // search: A search term. (optional)
+  "search_example",
+  // slug: Filter by slug (case-insensitive, exact match). (optional)
+  "slug_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

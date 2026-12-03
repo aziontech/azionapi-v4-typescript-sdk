@@ -14,7 +14,7 @@ Method | HTTP request | Description
 
 
 # **cloneWaf**
-> WAFResponse cloneWaf(cloneWAFRequest)
+> WAFResponse cloneWaf(wafId, cloneWAFRequest)
 
 Create a new WAF by performing a deep copy of an existing WAF, including its Exceptions.
 
@@ -22,22 +22,21 @@ Create a new WAF by performing a deep copy of an existing WAF, including its Exc
 
 
 ```typescript
-import { createConfiguration, WAFsApi } from '';
-import type { WAFsApiCloneWafRequest } from '';
+import { createConfiguration, WAFsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsApi(configuration);
 
-const request: WAFsApiCloneWafRequest = {
-    // A unique integer value identifying the WAF.
-  wafId: 1,
-  
-  cloneWAFRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.cloneWaf(
+  // wafId: A unique integer value identifying the WAF.
+  1,
+  // cloneWAFRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-};
-
-const data = await apiInstance.cloneWaf(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -88,15 +87,16 @@ Create a new WAF for your account.
 
 
 ```typescript
-import { createConfiguration, WAFsApi } from '';
-import type { WAFsApiCreateWafRequest } from '';
+import { createConfiguration, WAFsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsApi(configuration);
 
-const request: WAFsApiCreateWafRequest = {
-  
-  wAFRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.createWaf(
+  // wAFRequest
+  {
     active: true,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     engineSettings: {
@@ -115,9 +115,7 @@ const request: WAFsApiCreateWafRequest = {
       },
     },
   },
-};
-
-const data = await apiInstance.createWaf(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -159,7 +157,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteWaf**
-> DeleteAsyncResponse deleteWaf()
+> DeleteAsyncResponse deleteWaf(wafId)
 
 Delete a specific WAF in your account.
 
@@ -167,18 +165,17 @@ Delete a specific WAF in your account.
 
 
 ```typescript
-import { createConfiguration, WAFsApi } from '';
-import type { WAFsApiDeleteWafRequest } from '';
+import { createConfiguration, WAFsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsApi(configuration);
 
-const request: WAFsApiDeleteWafRequest = {
-    // A unique integer value identifying the WAF.
-  wafId: 1,
-};
-
-const data = await apiInstance.deleteWaf(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.deleteWaf(
+  // wafId: A unique integer value identifying the WAF.
+  1,
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -220,7 +217,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listWafs**
-> PaginatedWAFList listWafs()
+> PaginatedWAFList listWafs(fields?, id?, name?, ordering?, page?, pageSize?, search?)
 
 List all WAFs owned by your account.
 
@@ -228,30 +225,29 @@ List all WAFs owned by your account.
 
 
 ```typescript
-import { createConfiguration, WAFsApi } from '';
-import type { WAFsApiListWafsRequest } from '';
+import { createConfiguration, WAFsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsApi(configuration);
 
-const request: WAFsApiListWafsRequest = {
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-    // Filter by id (accepts comma-separated values). (optional)
-  id: 1,
-    // Filter by name (case-insensitive, partial match). (optional)
-  name: "name_example",
-    // Which field to use when ordering the results. (optional)
-  ordering: "ordering_example",
-    // A page number within the paginated result set. (optional)
-  page: 1,
-    // A numeric value that indicates the number of items per page. (optional)
-  pageSize: 1,
-    // A search term. (optional)
-  search: "search_example",
-};
-
-const data = await apiInstance.listWafs(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.listWafs(
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+  // id: Filter by id (accepts comma-separated values). (optional)
+  1,
+  // name: Filter by name (case-insensitive, partial match). (optional)
+  "name_example",
+  // ordering: Which field to use when ordering the results. (optional)
+  "ordering_example",
+  // page: A page number within the paginated result set. (optional)
+  1,
+  // pageSize: A numeric value that indicates the number of items per page. (optional)
+  1,
+  // search: A search term. (optional)
+  "search_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -299,7 +295,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateWaf**
-> WAFResponse partialUpdateWaf()
+> WAFResponse partialUpdateWaf(wafId, patchedWAFRequest?)
 
 Update one or more fields of an existing WAF without affecting other fields.
 
@@ -307,17 +303,18 @@ Update one or more fields of an existing WAF without affecting other fields.
 
 
 ```typescript
-import { createConfiguration, WAFsApi } from '';
-import type { WAFsApiPartialUpdateWafRequest } from '';
+import { createConfiguration, WAFsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsApi(configuration);
 
-const request: WAFsApiPartialUpdateWafRequest = {
-    // A unique integer value identifying the WAF.
-  wafId: 1,
-  
-  patchedWAFRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.partialUpdateWaf(
+  // wafId: A unique integer value identifying the WAF.
+  1,
+  // patchedWAFRequest (optional)
+  {
     active: true,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     engineSettings: {
@@ -336,9 +333,7 @@ const request: WAFsApiPartialUpdateWafRequest = {
       },
     },
   },
-};
-
-const data = await apiInstance.partialUpdateWaf(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -381,7 +376,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveWaf**
-> WAFResponse retrieveWaf()
+> WAFResponse retrieveWaf(wafId, fields?)
 
 Retrieve details from a specific WAF in your account.
 
@@ -389,20 +384,19 @@ Retrieve details from a specific WAF in your account.
 
 
 ```typescript
-import { createConfiguration, WAFsApi } from '';
-import type { WAFsApiRetrieveWafRequest } from '';
+import { createConfiguration, WAFsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsApi(configuration);
 
-const request: WAFsApiRetrieveWafRequest = {
-    // A unique integer value identifying the WAF.
-  wafId: 1,
-    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  fields: "fields_example",
-};
-
-const data = await apiInstance.retrieveWaf(request);
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.retrieveWaf(
+  // wafId: A unique integer value identifying the WAF.
+  1,
+  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  "fields_example",
+);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -445,7 +439,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateWaf**
-> WAFResponse updateWaf(wAFRequest)
+> WAFResponse updateWaf(wafId, wAFRequest)
 
 Update an existing WAF. This replaces the entire WAF with the new data provided.
 
@@ -453,17 +447,18 @@ Update an existing WAF. This replaces the entire WAF with the new data provided.
 
 
 ```typescript
-import { createConfiguration, WAFsApi } from '';
-import type { WAFsApiUpdateWafRequest } from '';
+import { createConfiguration, WAFsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new WAFsApi(configuration);
 
-const request: WAFsApiUpdateWafRequest = {
-    // A unique integer value identifying the WAF.
-  wafId: 1,
-  
-  wAFRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.updateWaf(
+  // wafId: A unique integer value identifying the WAF.
+  1,
+  // wAFRequest
+  {
     active: true,
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     engineSettings: {
@@ -482,9 +477,7 @@ const request: WAFsApiUpdateWafRequest = {
       },
     },
   },
-};
-
-const data = await apiInstance.updateWaf(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

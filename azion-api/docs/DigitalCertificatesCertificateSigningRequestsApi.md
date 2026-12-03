@@ -16,15 +16,16 @@ Create a new certificate signing request (CSR) for your account.
 
 
 ```typescript
-import { createConfiguration, DigitalCertificatesCertificateSigningRequestsApi } from '';
-import type { DigitalCertificatesCertificateSigningRequestsApiCreateCertificateSigningRequestRequest } from '';
+import { createConfiguration, DigitalCertificatesCertificateSigningRequestsApi } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesCertificateSigningRequestsApi(configuration);
 
-const request: DigitalCertificatesCertificateSigningRequestsApiCreateCertificateSigningRequestRequest = {
-  
-  certificateSigningRequest: {
+// The parameters are positional, in the order of the signature above. To skip an optional
+// one, pass undefined.
+const data = await apiInstance.createCertificateSigningRequest(
+  // certificateSigningRequest
+  {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     certificate: "jUR,rZ#UM/?R,Fp^l6$ARj",
     privateKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
@@ -42,9 +43,7 @@ const request: DigitalCertificatesCertificateSigningRequestsApiCreateCertificate
     organizationUnity: "jUR,rZ#UM/?R,Fp^l6$ARj",
     email: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-};
-
-const data = await apiInstance.createCertificateSigningRequest(request);
+);
 console.log('API called successfully. Returned data:', data);
 ```
 

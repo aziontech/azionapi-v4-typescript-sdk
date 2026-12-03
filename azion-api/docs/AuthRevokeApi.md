@@ -8,7 +8,7 @@ Method | HTTP request | Description
 
 
 # **authUserRevoke**
-> StateExecutedResponse authUserRevoke(body?)
+> StateExecutedResponse authUserRevoke(request: AuthRevokeApiAuthUserRevokeRequest)
 
 Revoke refresh token via a POST request.
 
@@ -17,16 +17,17 @@ Revoke refresh token via a POST request.
 
 ```typescript
 import { createConfiguration, AuthRevokeApi } from '@aziontech/azion-api-v4-sdk';
+import type { AuthRevokeApiAuthUserRevokeRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new AuthRevokeApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.authUserRevoke(
-  // body (optional)
-  null,
-);
+const request: AuthRevokeApiAuthUserRevokeRequest = {
+  
+  body: null,
+};
+
+const data = await apiInstance.authUserRevoke(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

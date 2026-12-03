@@ -12,7 +12,7 @@ Method | HTTP request | Description
 
 
 # **createDatabase**
-> DatabaseDetailResponse createDatabase(databaseRequest)
+> DatabaseDetailResponse createDatabase(request: SQLDatabaseApiCreateDatabaseRequest)
 
 Create a new database for your account.
 
@@ -21,19 +21,20 @@ Create a new database for your account.
 
 ```typescript
 import { createConfiguration, SQLDatabaseApi } from '@aziontech/azion-api-v4-sdk';
+import type { SQLDatabaseApiCreateDatabaseRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new SQLDatabaseApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createDatabase(
-  // databaseRequest
-  {
+const request: SQLDatabaseApiCreateDatabaseRequest = {
+  
+  databaseRequest: {
     name: "GqWzyBAw2Zu",
     active: true,
   },
-);
+};
+
+const data = await apiInstance.createDatabase(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -77,7 +78,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteDatabase**
-> DeleteResponse deleteDatabase(databaseId)
+> DeleteResponse deleteDatabase(request: SQLDatabaseApiDeleteDatabaseRequest)
 
 Schedule the deletion of a specific database in your account.
 
@@ -86,16 +87,17 @@ Schedule the deletion of a specific database in your account.
 
 ```typescript
 import { createConfiguration, SQLDatabaseApi } from '@aziontech/azion-api-v4-sdk';
+import type { SQLDatabaseApiDeleteDatabaseRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new SQLDatabaseApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteDatabase(
-  // databaseId: A unique integer value identifying this database.
-  1,
-);
+const request: SQLDatabaseApiDeleteDatabaseRequest = {
+    // A unique integer value identifying this database.
+  databaseId: 1,
+};
+
+const data = await apiInstance.deleteDatabase(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -138,7 +140,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **executeQuery**
-> SQLResultResponse executeQuery(databaseId, sQLStatementsRequest)
+> SQLResultResponse executeQuery(request: SQLDatabaseApiExecuteQueryRequest)
 
 Execute a query into a database for your account.
 
@@ -147,22 +149,23 @@ Execute a query into a database for your account.
 
 ```typescript
 import { createConfiguration, SQLDatabaseApi } from '@aziontech/azion-api-v4-sdk';
+import type { SQLDatabaseApiExecuteQueryRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new SQLDatabaseApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.executeQuery(
-  // databaseId: A unique integer value identifying this database.
-  1,
-  // sQLStatementsRequest
-  {
+const request: SQLDatabaseApiExecuteQueryRequest = {
+    // A unique integer value identifying this database.
+  databaseId: 1,
+  
+  sQLStatementsRequest: {
     statements: [
       "statements_example",
     ],
   },
-);
+};
+
+const data = await apiInstance.executeQuery(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -207,7 +210,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listDatabases**
-> PaginatedDatabaseDetailList listDatabases(active?, createdAtGte?, createdAtLte?, fields?, id?, lastEditor?, name?, ordering?, page?, pageSize?, search?, status?, updatedAtGte?, updatedAtLte?)
+> PaginatedDatabaseDetailList listDatabases(request: SQLDatabaseApiListDatabasesRequest)
 
 List all databases owned by your account.
 
@@ -216,42 +219,43 @@ List all databases owned by your account.
 
 ```typescript
 import { createConfiguration, SQLDatabaseApi } from '@aziontech/azion-api-v4-sdk';
+import type { SQLDatabaseApiListDatabasesRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new SQLDatabaseApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listDatabases(
-  // active: Filter by active status. (optional)
-  true,
-  // createdAtGte: Filter by created_at (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // createdAtLte: Filter by created_at (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "last_editor_example",
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "name_example",
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // search: A search term. (optional)
-  "search_example",
-  // status: Filter by status (accepts comma-separated values). (optional)
-  "status_example",
-  // updatedAtGte: Filter by updated_at (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // updatedAtLte: Filter by updated_at (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-);
+const request: SQLDatabaseApiListDatabasesRequest = {
+    // Filter by active status. (optional)
+  active: true,
+    // Filter by created_at (greater than or equal). (optional)
+  createdAtGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by created_at (less than or equal). (optional)
+  createdAtLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "last_editor_example",
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "name_example",
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // A search term. (optional)
+  search: "search_example",
+    // Filter by status (accepts comma-separated values). (optional)
+  status: "status_example",
+    // Filter by updated_at (greater than or equal). (optional)
+  updatedAtGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by updated_at (less than or equal). (optional)
+  updatedAtLte: new Date('1970-01-01T00:00:00.00Z'),
+};
+
+const data = await apiInstance.listDatabases(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -306,7 +310,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveDatabase**
-> DatabaseDetailResponse retrieveDatabase(databaseId, fields?)
+> DatabaseDetailResponse retrieveDatabase(request: SQLDatabaseApiRetrieveDatabaseRequest)
 
 Retrieve details from a specific database in your account.
 
@@ -315,18 +319,19 @@ Retrieve details from a specific database in your account.
 
 ```typescript
 import { createConfiguration, SQLDatabaseApi } from '@aziontech/azion-api-v4-sdk';
+import type { SQLDatabaseApiRetrieveDatabaseRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new SQLDatabaseApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveDatabase(
-  // databaseId: A unique integer value identifying this database.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: SQLDatabaseApiRetrieveDatabaseRequest = {
+    // A unique integer value identifying this database.
+  databaseId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveDatabase(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

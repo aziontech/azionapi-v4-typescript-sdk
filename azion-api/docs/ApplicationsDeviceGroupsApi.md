@@ -13,7 +13,7 @@ Method | HTTP request | Description
 
 
 # **createDeviceGroup**
-> DeviceGroupResponse createDeviceGroup(applicationId, deviceGroupRequest)
+> DeviceGroupResponse createDeviceGroup(request: ApplicationsDeviceGroupsApiCreateDeviceGroupRequest)
 
 Create a new Device Group in your account.
 
@@ -22,21 +22,22 @@ Create a new Device Group in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsDeviceGroupsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsDeviceGroupsApiCreateDeviceGroupRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsDeviceGroupsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createDeviceGroup(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // deviceGroupRequest
-  {
+const request: ApplicationsDeviceGroupsApiCreateDeviceGroupRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+  
+  deviceGroupRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     userAgent: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.createDeviceGroup(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -79,7 +80,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteDeviceGroup**
-> DeleteAsyncResponse deleteDeviceGroup(applicationId, deviceGroupId)
+> DeleteAsyncResponse deleteDeviceGroup(request: ApplicationsDeviceGroupsApiDeleteDeviceGroupRequest)
 
 Delete a specific Device Group in your account.
 
@@ -88,18 +89,19 @@ Delete a specific Device Group in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsDeviceGroupsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsDeviceGroupsApiDeleteDeviceGroupRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsDeviceGroupsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteDeviceGroup(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // deviceGroupId: A unique integer value identifying the device group.
-  1,
-);
+const request: ApplicationsDeviceGroupsApiDeleteDeviceGroupRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // A unique integer value identifying the device group.
+  deviceGroupId: 1,
+};
+
+const data = await apiInstance.deleteDeviceGroup(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -142,7 +144,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listDeviceGroups**
-> PaginatedDeviceGroupList listDeviceGroups(applicationId, fields?, id?, name?, ordering?, page?, pageSize?, search?, userAgent?)
+> PaginatedDeviceGroupList listDeviceGroups(request: ApplicationsDeviceGroupsApiListDeviceGroupsRequest)
 
 List all Device Groups owned by your account.
 
@@ -151,32 +153,33 @@ List all Device Groups owned by your account.
 
 ```typescript
 import { createConfiguration, ApplicationsDeviceGroupsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsDeviceGroupsApiListDeviceGroupsRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsDeviceGroupsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listDeviceGroups(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "name_example",
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // search: A search term. (optional)
-  "search_example",
-  // userAgent: Filter by user agent (case-insensitive, partial match). (optional)
-  "user_agent_example",
-);
+const request: ApplicationsDeviceGroupsApiListDeviceGroupsRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "name_example",
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // A search term. (optional)
+  search: "search_example",
+    // Filter by user agent (case-insensitive, partial match). (optional)
+  userAgent: "user_agent_example",
+};
+
+const data = await apiInstance.listDeviceGroups(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -226,7 +229,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateDeviceGroup**
-> DeviceGroupResponse partialUpdateDeviceGroup(applicationId, deviceGroupId, patchedDeviceGroupRequest?)
+> DeviceGroupResponse partialUpdateDeviceGroup(request: ApplicationsDeviceGroupsApiPartialUpdateDeviceGroupRequest)
 
 Update one or more fields of an existing Device Group without affecting other fields.
 
@@ -235,23 +238,24 @@ Update one or more fields of an existing Device Group without affecting other fi
 
 ```typescript
 import { createConfiguration, ApplicationsDeviceGroupsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsDeviceGroupsApiPartialUpdateDeviceGroupRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsDeviceGroupsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateDeviceGroup(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // deviceGroupId: A unique integer value identifying the device group.
-  1,
-  // patchedDeviceGroupRequest (optional)
-  {
+const request: ApplicationsDeviceGroupsApiPartialUpdateDeviceGroupRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // A unique integer value identifying the device group.
+  deviceGroupId: 1,
+  
+  patchedDeviceGroupRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     userAgent: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.partialUpdateDeviceGroup(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -295,7 +299,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveDeviceGroup**
-> DeviceGroupResponse retrieveDeviceGroup(applicationId, deviceGroupId, fields?)
+> DeviceGroupResponse retrieveDeviceGroup(request: ApplicationsDeviceGroupsApiRetrieveDeviceGroupRequest)
 
 Retrieve details of a specific Device Group in your account.
 
@@ -304,20 +308,21 @@ Retrieve details of a specific Device Group in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsDeviceGroupsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsDeviceGroupsApiRetrieveDeviceGroupRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsDeviceGroupsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveDeviceGroup(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // deviceGroupId: A unique integer value identifying the device group.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: ApplicationsDeviceGroupsApiRetrieveDeviceGroupRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // A unique integer value identifying the device group.
+  deviceGroupId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveDeviceGroup(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -361,7 +366,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateDeviceGroup**
-> DeviceGroupResponse updateDeviceGroup(applicationId, deviceGroupId, deviceGroupRequest)
+> DeviceGroupResponse updateDeviceGroup(request: ApplicationsDeviceGroupsApiUpdateDeviceGroupRequest)
 
 Update an existing Device Group. This replaces the entire Device Group with the new data provided.
 
@@ -370,23 +375,24 @@ Update an existing Device Group. This replaces the entire Device Group with the 
 
 ```typescript
 import { createConfiguration, ApplicationsDeviceGroupsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsDeviceGroupsApiUpdateDeviceGroupRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsDeviceGroupsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateDeviceGroup(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // deviceGroupId: A unique integer value identifying the device group.
-  1,
-  // deviceGroupRequest
-  {
+const request: ApplicationsDeviceGroupsApiUpdateDeviceGroupRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // A unique integer value identifying the device group.
+  deviceGroupId: 1,
+  
+  deviceGroupRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     userAgent: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.updateDeviceGroup(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

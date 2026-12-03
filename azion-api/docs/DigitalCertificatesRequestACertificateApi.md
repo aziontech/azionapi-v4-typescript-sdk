@@ -8,7 +8,7 @@ Method | HTTP request | Description
 
 
 # **requestCertificate**
-> CertificateResponse requestCertificate(certificateRequest)
+> CertificateResponse requestCertificate(request: DigitalCertificatesRequestACertificateApiRequestCertificateRequest)
 
 Request a new certificate for your account.
 
@@ -17,15 +17,14 @@ Request a new certificate for your account.
 
 ```typescript
 import { createConfiguration, DigitalCertificatesRequestACertificateApi } from '@aziontech/azion-api-v4-sdk';
+import type { DigitalCertificatesRequestACertificateApiRequestCertificateRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new DigitalCertificatesRequestACertificateApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.requestCertificate(
-  // certificateRequest
-  {
+const request: DigitalCertificatesRequestACertificateApiRequestCertificateRequest = {
+  
+  certificateRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     certificate: "jUR,rZ#UM/?R,Fp^l6$ARj",
     privateKey: "jUR,rZ#UM/?R,Fp^l6$ARj",
@@ -40,7 +39,9 @@ const data = await apiInstance.requestCertificate(
     ],
     sourceCertificate: 1,
   },
-);
+};
+
+const data = await apiInstance.requestCertificate(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

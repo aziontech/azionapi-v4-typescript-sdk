@@ -30,17 +30,18 @@ const page = await applications.listApplications();
 
 ### Parameters
 
-Methods take positional parameters, in the order shown in the documentation of each method. To
-skip an optional one, pass `undefined`. For example, `search` is the last parameter of
-`listApplications`:
+Each method takes a single object with its parameters, all named, so you only write the ones you
+need. For example, to filter the applications by a search term:
 
 ```ts
-const page = await applications.listApplications(
-  undefined, undefined, undefined, undefined, undefined, undefined,
-  undefined, undefined, undefined, undefined,
-  "my-application",
-);
+const page = await applications.listApplications({
+  search: "my-application",
+  pageSize: 50,
+});
 ```
+
+The type of that object is exported as `<Class><Method>Request`, for example
+`ApplicationsApiListApplicationsRequest`.
 
 ### Base URL
 

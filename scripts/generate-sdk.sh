@@ -78,7 +78,7 @@ fi
 "${GENERATOR[@]}" generate -i "$TMP_DIR/azion-api.yaml" -g typescript -o "./$STAGE_DIR" \
   -t templates/typescript \
   --git-user-id aziontech --git-repo-id azionapi-v4-typescript-sdk \
-  --additional-properties="npmName=@aziontech/azion-api-v4-sdk,npmVersion=${VERSION},licenseName=MIT,disallowAdditionalPropertiesIfNotPresent=false"
+  --additional-properties="npmName=@aziontech/azion-api-v4-sdk,npmVersion=${VERSION},licenseName=MIT,useObjectParameters=true,disallowAdditionalPropertiesIfNotPresent=false"
 
 # The generator overwrites files but never removes the ones a new spec no longer produces, so
 # APIs and models dropped from the spec would stay, be compiled and be published. Delete what the

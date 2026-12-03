@@ -48,7 +48,7 @@ the CI produce the same output. The script runs the generator like this:
 openapi-generator-cli generate -i <patched copy of azion-api.yaml> -g typescript -o ./azion-api \
   -t templates/typescript \
   --git-user-id aziontech --git-repo-id azionapi-v4-typescript-sdk \
-  --additional-properties=npmName=@aziontech/azion-api-v4-sdk,npmVersion=<current version>,licenseName=MIT,disallowAdditionalPropertiesIfNotPresent=false
+  --additional-properties=npmName=@aziontech/azion-api-v4-sdk,npmVersion=<current version>,licenseName=MIT,useObjectParameters=true,disallowAdditionalPropertiesIfNotPresent=false
 ```
 
 The script generates into a staging directory and only replaces the contents of `azion-api/`

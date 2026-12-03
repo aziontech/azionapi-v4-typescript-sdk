@@ -13,7 +13,7 @@ Method | HTTP request | Description
 
 
 # **createConnector**
-> ConnectorResponse createConnector(connectorRequest?)
+> ConnectorResponse createConnector(request: ConnectorsApiCreateConnectorRequest)
 
 Create a new Connector in your account.
 
@@ -22,16 +22,17 @@ Create a new Connector in your account.
 
 ```typescript
 import { createConfiguration, ConnectorsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ConnectorsApiCreateConnectorRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ConnectorsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createConnector(
-  // connectorRequest (optional)
-  null,
-);
+const request: ConnectorsApiCreateConnectorRequest = {
+  
+  connectorRequest: null,
+};
+
+const data = await apiInstance.createConnector(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -73,7 +74,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteConnector**
-> DeleteAsyncResponse deleteConnector(connectorId)
+> DeleteAsyncResponse deleteConnector(request: ConnectorsApiDeleteConnectorRequest)
 
 Delete a specific Connector in your account.
 
@@ -82,16 +83,17 @@ Delete a specific Connector in your account.
 
 ```typescript
 import { createConfiguration, ConnectorsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ConnectorsApiDeleteConnectorRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ConnectorsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteConnector(
-  // connectorId: A unique integer value identifying the connector.
-  1,
-);
+const request: ConnectorsApiDeleteConnectorRequest = {
+    // A unique integer value identifying the connector.
+  connectorId: 1,
+};
+
+const data = await apiInstance.deleteConnector(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -133,7 +135,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listConnectors**
-> PaginatedConnectorList listConnectors(active?, fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, name?, ordering?, page?, pageSize?, search?, typeIn?)
+> PaginatedConnectorList listConnectors(request: ConnectorsApiListConnectorsRequest)
 
 List all Connectors owned by your account.
 
@@ -142,38 +144,39 @@ List all Connectors owned by your account.
 
 ```typescript
 import { createConfiguration, ConnectorsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ConnectorsApiListConnectorsRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ConnectorsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listConnectors(
-  // active: Filter by active status. (optional)
-  true,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "last_editor_example",
-  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "name_example",
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // search: A search term. (optional)
-  "search_example",
-  // typeIn: Filter by type (accepts comma-separated values). (optional)
-  "type__in_example",
-);
+const request: ConnectorsApiListConnectorsRequest = {
+    // Filter by active status. (optional)
+  active: true,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "last_editor_example",
+    // Filter by last modified date (greater than or equal). (optional)
+  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (less than or equal). (optional)
+  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "name_example",
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // A search term. (optional)
+  search: "search_example",
+    // Filter by type (accepts comma-separated values). (optional)
+  typeIn: "type__in_example",
+};
+
+const data = await apiInstance.listConnectors(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -226,7 +229,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateConnector**
-> ConnectorResponse partialUpdateConnector(connectorId, patchedConnectorRequest?)
+> ConnectorResponse partialUpdateConnector(request: ConnectorsApiPartialUpdateConnectorRequest)
 
 Update one or more fields of an existing Connector without affecting other fields.
 
@@ -235,18 +238,19 @@ Update one or more fields of an existing Connector without affecting other field
 
 ```typescript
 import { createConfiguration, ConnectorsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ConnectorsApiPartialUpdateConnectorRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ConnectorsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateConnector(
-  // connectorId: A unique integer value identifying the connector.
-  1,
-  // patchedConnectorRequest (optional)
-  null,
-);
+const request: ConnectorsApiPartialUpdateConnectorRequest = {
+    // A unique integer value identifying the connector.
+  connectorId: 1,
+  
+  patchedConnectorRequest: null,
+};
+
+const data = await apiInstance.partialUpdateConnector(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -289,7 +293,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveConnector**
-> ConnectorResponse retrieveConnector(connectorId, fields?)
+> ConnectorResponse retrieveConnector(request: ConnectorsApiRetrieveConnectorRequest)
 
 Retrieve details of a specific Connector in your account.
 
@@ -298,18 +302,19 @@ Retrieve details of a specific Connector in your account.
 
 ```typescript
 import { createConfiguration, ConnectorsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ConnectorsApiRetrieveConnectorRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ConnectorsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveConnector(
-  // connectorId: A unique integer value identifying the connector.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: ConnectorsApiRetrieveConnectorRequest = {
+    // A unique integer value identifying the connector.
+  connectorId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveConnector(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -352,7 +357,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateConnector**
-> ConnectorResponse updateConnector(connectorId, connectorRequest?)
+> ConnectorResponse updateConnector(request: ConnectorsApiUpdateConnectorRequest)
 
 Update an existing Connector. This replaces the entire Connector with the new data provided.
 
@@ -361,18 +366,19 @@ Update an existing Connector. This replaces the entire Connector with the new da
 
 ```typescript
 import { createConfiguration, ConnectorsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ConnectorsApiUpdateConnectorRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ConnectorsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateConnector(
-  // connectorId: A unique integer value identifying the connector.
-  1,
-  // connectorRequest (optional)
-  null,
-);
+const request: ConnectorsApiUpdateConnectorRequest = {
+    // A unique integer value identifying the connector.
+  connectorId: 1,
+  
+  connectorRequest: null,
+};
+
+const data = await apiInstance.updateConnector(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

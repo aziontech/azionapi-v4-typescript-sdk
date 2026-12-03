@@ -13,7 +13,7 @@ Method | HTTP request | Description
 
 
 # **createFunction**
-> FunctionResponse createFunction(functionsRequest)
+> FunctionResponse createFunction(request: FunctionsApiCreateFunctionRequest)
 
 Create a new Function in your account.
 
@@ -22,15 +22,14 @@ Create a new Function in your account.
 
 ```typescript
 import { createConfiguration, FunctionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { FunctionsApiCreateFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FunctionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createFunction(
-  // functionsRequest
-  {
+const request: FunctionsApiCreateFunctionRequest = {
+  
+  functionsRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     runtime: null,
@@ -43,7 +42,9 @@ const data = await apiInstance.createFunction(
     },
     code: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.createFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -85,7 +86,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteFunction**
-> DeleteAsyncResponse deleteFunction(functionId)
+> DeleteAsyncResponse deleteFunction(request: FunctionsApiDeleteFunctionRequest)
 
 Delete a specific Function in your account.
 
@@ -94,16 +95,17 @@ Delete a specific Function in your account.
 
 ```typescript
 import { createConfiguration, FunctionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { FunctionsApiDeleteFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FunctionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteFunction(
-  // functionId: A unique integer value identifying the function.
-  1,
-);
+const request: FunctionsApiDeleteFunctionRequest = {
+    // A unique integer value identifying the function.
+  functionId: 1,
+};
+
+const data = await apiInstance.deleteFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -145,7 +147,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listFunctions**
-> PaginatedEdgeFunctionList listFunctions(active?, fields?, id?, languageIn?, lastEditor?, lastModifiedGte?, lastModifiedLte?, name?, ordering?, page?, pageSize?, runtimeEnvironmentIn?, search?)
+> PaginatedEdgeFunctionList listFunctions(request: FunctionsApiListFunctionsRequest)
 
 List all Functions owned by your account.
 
@@ -154,40 +156,41 @@ List all Functions owned by your account.
 
 ```typescript
 import { createConfiguration, FunctionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { FunctionsApiListFunctionsRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FunctionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listFunctions(
-  // active: Filter by active status. (optional)
-  true,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // languageIn: Filter by language (accepts comma-separated values). (optional)
-  "language__in_example",
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "last_editor_example",
-  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "name_example",
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // runtimeEnvironmentIn: Filter by runtime environment (accepts comma-separated values). (optional)
-  "runtime_environment__in_example",
-  // search: A search term. (optional)
-  "search_example",
-);
+const request: FunctionsApiListFunctionsRequest = {
+    // Filter by active status. (optional)
+  active: true,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by language (accepts comma-separated values). (optional)
+  languageIn: "language__in_example",
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "last_editor_example",
+    // Filter by last modified date (greater than or equal). (optional)
+  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (less than or equal). (optional)
+  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "name_example",
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // Filter by runtime environment (accepts comma-separated values). (optional)
+  runtimeEnvironmentIn: "runtime_environment__in_example",
+    // A search term. (optional)
+  search: "search_example",
+};
+
+const data = await apiInstance.listFunctions(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -241,7 +244,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateFunction**
-> FunctionResponse partialUpdateFunction(functionId, patchedFunctionsRequest?)
+> FunctionResponse partialUpdateFunction(request: FunctionsApiPartialUpdateFunctionRequest)
 
 Update one or more fields of an existing Function without affecting other fields.
 
@@ -250,17 +253,16 @@ Update one or more fields of an existing Function without affecting other fields
 
 ```typescript
 import { createConfiguration, FunctionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { FunctionsApiPartialUpdateFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FunctionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateFunction(
-  // functionId: A unique integer value identifying the function.
-  1,
-  // patchedFunctionsRequest (optional)
-  {
+const request: FunctionsApiPartialUpdateFunctionRequest = {
+    // A unique integer value identifying the function.
+  functionId: 1,
+  
+  patchedFunctionsRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     runtime: null,
@@ -273,7 +275,9 @@ const data = await apiInstance.partialUpdateFunction(
     },
     code: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.partialUpdateFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -316,7 +320,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveFunction**
-> FunctionResponse retrieveFunction(functionId, fields?)
+> FunctionResponse retrieveFunction(request: FunctionsApiRetrieveFunctionRequest)
 
 Retrieve details of a specific Function in your account.
 
@@ -325,18 +329,19 @@ Retrieve details of a specific Function in your account.
 
 ```typescript
 import { createConfiguration, FunctionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { FunctionsApiRetrieveFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FunctionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveFunction(
-  // functionId: A unique integer value identifying the function.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: FunctionsApiRetrieveFunctionRequest = {
+    // A unique integer value identifying the function.
+  functionId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -379,7 +384,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateFunction**
-> FunctionResponse updateFunction(functionId, functionsRequest)
+> FunctionResponse updateFunction(request: FunctionsApiUpdateFunctionRequest)
 
 Update an existing Function. This replaces the entire Function with the new data provided.
 
@@ -388,17 +393,16 @@ Update an existing Function. This replaces the entire Function with the new data
 
 ```typescript
 import { createConfiguration, FunctionsApi } from '@aziontech/azion-api-v4-sdk';
+import type { FunctionsApiUpdateFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FunctionsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateFunction(
-  // functionId: A unique integer value identifying the function.
-  1,
-  // functionsRequest
-  {
+const request: FunctionsApiUpdateFunctionRequest = {
+    // A unique integer value identifying the function.
+  functionId: 1,
+  
+  functionsRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     runtime: null,
@@ -411,7 +415,9 @@ const data = await apiInstance.updateFunction(
     },
     code: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.updateFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

@@ -12,7 +12,7 @@ Method | HTTP request | Description
 {{#operations}}
 {{#operation}}
 # **{{{operationId}}}**
-> {{#returnType}}{{{returnType}}} {{/returnType}}{{{operationId}}}({{#allParams}}{{paramName}}{{^required}}?{{/required}}{{^-last}}, {{/-last}}{{/allParams}})
+> {{#returnType}}{{{returnType}}} {{/returnType}}{{{operationId}}}({{#hasParams}}request: {{classname}}{{operationIdCamelCase}}Request{{/hasParams}})
 
 {{#notes}}
 {{{notes}}}
@@ -22,24 +22,30 @@ Method | HTTP request | Description
 
 
 ```typescript
+{{#hasParams}}
 import { createConfiguration, {{classname}} } from '{{{npmName}}}';
+import type { {{classname}}{{operationIdCamelCase}}Request } from '{{{npmName}}}';
+{{/hasParams}}
+{{^hasParams}}
+import { createConfiguration, {{classname}} } from '{{{npmName}}}';
+{{/hasParams}}
 
 const configuration = createConfiguration();
 const apiInstance = new {{classname}}(configuration);
 
 {{#hasParams}}
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.{{{operationId}}}(
+const request: {{classname}}{{operationIdCamelCase}}Request = {
 {{#allParams}}
-  // {{paramName}}{{#description}}: {{{description}}}{{/description}}{{^required}} (optional){{/required}}
-  {{{example}}},
+  {{#description}}  // {{{description}}}{{^required}} (optional){{/required}}{{/description}}
+  {{paramName}}: {{{example}}},
 {{/allParams}}
-);
+};
 {{/hasParams}}
 {{^hasParams}}
-const data = await apiInstance.{{{operationId}}}();
+const request = {};
 {{/hasParams}}
+
+const data = await apiInstance.{{{operationId}}}(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

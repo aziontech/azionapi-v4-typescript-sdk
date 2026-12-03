@@ -13,7 +13,7 @@ Method | HTTP request | Description
 
 
 # **createFirewallFunction**
-> FirewallFunctionInstanceResponse createFirewallFunction(firewallId, firewallFunctionInstanceRequest)
+> FirewallFunctionInstanceResponse createFirewallFunction(request: FirewallsFunctionApiCreateFirewallFunctionRequest)
 
 Create a new Function Instance for a specific Firewall in your account.
 
@@ -22,17 +22,16 @@ Create a new Function Instance for a specific Firewall in your account.
 
 ```typescript
 import { createConfiguration, FirewallsFunctionApi } from '@aziontech/azion-api-v4-sdk';
+import type { FirewallsFunctionApiCreateFirewallFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsFunctionApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createFirewallFunction(
-  // firewallId: A unique integer value identifying the firewall.
-  1,
-  // firewallFunctionInstanceRequest
-  {
+const request: FirewallsFunctionApiCreateFirewallFunctionRequest = {
+    // A unique integer value identifying the firewall.
+  firewallId: 1,
+  
+  firewallFunctionInstanceRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     args: {
       arg: {},
@@ -43,7 +42,9 @@ const data = await apiInstance.createFirewallFunction(
     _function: 1,
     active: true,
   },
-);
+};
+
+const data = await apiInstance.createFirewallFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -86,7 +87,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteFirewallFunction**
-> DeleteAsyncResponse deleteFirewallFunction(firewallId, functionId)
+> DeleteAsyncResponse deleteFirewallFunction(request: FirewallsFunctionApiDeleteFirewallFunctionRequest)
 
 Delete a specific Firewall Function Instance in your account.
 
@@ -95,18 +96,19 @@ Delete a specific Firewall Function Instance in your account.
 
 ```typescript
 import { createConfiguration, FirewallsFunctionApi } from '@aziontech/azion-api-v4-sdk';
+import type { FirewallsFunctionApiDeleteFirewallFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsFunctionApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteFirewallFunction(
-  // firewallId: A unique integer value identifying the firewall.
-  1,
-  // functionId: A unique integer value identifying the function instance.
-  1,
-);
+const request: FirewallsFunctionApiDeleteFirewallFunctionRequest = {
+    // A unique integer value identifying the firewall.
+  firewallId: 1,
+    // A unique integer value identifying the function instance.
+  functionId: 1,
+};
+
+const data = await apiInstance.deleteFirewallFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -149,7 +151,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listFirewallFunction**
-> PaginatedFirewallFunctionInstanceList listFirewallFunction(firewallId, fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, name?, ordering?, page?, pageSize?, search?)
+> PaginatedFirewallFunctionInstanceList listFirewallFunction(request: FirewallsFunctionApiListFirewallFunctionRequest)
 
 List all Function Instances for a specific Firewall owned by your account.
 
@@ -158,36 +160,37 @@ List all Function Instances for a specific Firewall owned by your account.
 
 ```typescript
 import { createConfiguration, FirewallsFunctionApi } from '@aziontech/azion-api-v4-sdk';
+import type { FirewallsFunctionApiListFirewallFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsFunctionApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listFirewallFunction(
-  // firewallId: A unique integer value identifying the firewall.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "last_editor_example",
-  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "name_example",
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // search: A search term. (optional)
-  "search_example",
-);
+const request: FirewallsFunctionApiListFirewallFunctionRequest = {
+    // A unique integer value identifying the firewall.
+  firewallId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "last_editor_example",
+    // Filter by last modified date (greater than or equal). (optional)
+  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (less than or equal). (optional)
+  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "name_example",
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // A search term. (optional)
+  search: "search_example",
+};
+
+const data = await apiInstance.listFirewallFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -239,7 +242,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateFirewallFunction**
-> FirewallFunctionInstanceResponse partialUpdateFirewallFunction(firewallId, functionId, patchedFirewallFunctionInstanceRequest?)
+> FirewallFunctionInstanceResponse partialUpdateFirewallFunction(request: FirewallsFunctionApiPartialUpdateFirewallFunctionRequest)
 
 Update one or more fields of an existing Firewall Function Instance without affecting other fields.
 
@@ -248,19 +251,18 @@ Update one or more fields of an existing Firewall Function Instance without affe
 
 ```typescript
 import { createConfiguration, FirewallsFunctionApi } from '@aziontech/azion-api-v4-sdk';
+import type { FirewallsFunctionApiPartialUpdateFirewallFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsFunctionApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateFirewallFunction(
-  // firewallId: A unique integer value identifying the firewall.
-  1,
-  // functionId: A unique integer value identifying the function instance.
-  1,
-  // patchedFirewallFunctionInstanceRequest (optional)
-  {
+const request: FirewallsFunctionApiPartialUpdateFirewallFunctionRequest = {
+    // A unique integer value identifying the firewall.
+  firewallId: 1,
+    // A unique integer value identifying the function instance.
+  functionId: 1,
+  
+  patchedFirewallFunctionInstanceRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     args: {
       arg: {},
@@ -271,7 +273,9 @@ const data = await apiInstance.partialUpdateFirewallFunction(
     _function: 1,
     active: true,
   },
-);
+};
+
+const data = await apiInstance.partialUpdateFirewallFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -315,7 +319,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveFirewallFunction**
-> FirewallFunctionInstanceResponse retrieveFirewallFunction(firewallId, functionId, fields?)
+> FirewallFunctionInstanceResponse retrieveFirewallFunction(request: FirewallsFunctionApiRetrieveFirewallFunctionRequest)
 
 Retrieve details of a specific Firewall Function Instance in your account.
 
@@ -324,20 +328,21 @@ Retrieve details of a specific Firewall Function Instance in your account.
 
 ```typescript
 import { createConfiguration, FirewallsFunctionApi } from '@aziontech/azion-api-v4-sdk';
+import type { FirewallsFunctionApiRetrieveFirewallFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsFunctionApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveFirewallFunction(
-  // firewallId: A unique integer value identifying the firewall.
-  1,
-  // functionId: A unique integer value identifying the function instance.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: FirewallsFunctionApiRetrieveFirewallFunctionRequest = {
+    // A unique integer value identifying the firewall.
+  firewallId: 1,
+    // A unique integer value identifying the function instance.
+  functionId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveFirewallFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -381,7 +386,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateFirewallFunction**
-> FirewallFunctionInstanceResponse updateFirewallFunction(firewallId, functionId, firewallFunctionInstanceRequest)
+> FirewallFunctionInstanceResponse updateFirewallFunction(request: FirewallsFunctionApiUpdateFirewallFunctionRequest)
 
 Update an existing Firewall Function Instance. This replaces the entire Function Instance with the new data provided.
 
@@ -390,19 +395,18 @@ Update an existing Firewall Function Instance. This replaces the entire Function
 
 ```typescript
 import { createConfiguration, FirewallsFunctionApi } from '@aziontech/azion-api-v4-sdk';
+import type { FirewallsFunctionApiUpdateFirewallFunctionRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new FirewallsFunctionApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateFirewallFunction(
-  // firewallId: A unique integer value identifying the firewall.
-  1,
-  // functionId: A unique integer value identifying the function instance.
-  1,
-  // firewallFunctionInstanceRequest
-  {
+const request: FirewallsFunctionApiUpdateFirewallFunctionRequest = {
+    // A unique integer value identifying the firewall.
+  firewallId: 1,
+    // A unique integer value identifying the function instance.
+  functionId: 1,
+  
+  firewallFunctionInstanceRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     args: {
       arg: {},
@@ -413,7 +417,9 @@ const data = await apiInstance.updateFirewallFunction(
     _function: 1,
     active: true,
   },
-);
+};
+
+const data = await apiInstance.updateFirewallFunction(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

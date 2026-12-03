@@ -14,7 +14,7 @@ Method | HTTP request | Description
 
 
 # **cloneApplication**
-> ApplicationResponse cloneApplication(applicationId, cloneApplicationRequest)
+> ApplicationResponse cloneApplication(request: ApplicationsApiCloneApplicationRequest)
 
 Create a new Application by performing a deep copy of an existing Application, including its Cache Settings, Origins, Error Responses, Function Instances, and Rules Engine.
 
@@ -23,20 +23,21 @@ Create a new Application by performing a deep copy of an existing Application, i
 
 ```typescript
 import { createConfiguration, ApplicationsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsApiCloneApplicationRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.cloneApplication(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // cloneApplicationRequest
-  {
+const request: ApplicationsApiCloneApplicationRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+  
+  cloneApplicationRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.cloneApplication(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -79,7 +80,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **createApplication**
-> ApplicationResponse createApplication(applicationRequest)
+> ApplicationResponse createApplication(request: ApplicationsApiCreateApplicationRequest)
 
 Create a new Application in your account.
 
@@ -88,15 +89,14 @@ Create a new Application in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsApiCreateApplicationRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createApplication(
-  // applicationRequest
-  {
+const request: ApplicationsApiCreateApplicationRequest = {
+  
+  applicationRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     modules: {
       cache: null,
@@ -107,7 +107,9 @@ const data = await apiInstance.createApplication(
     active: true,
     debug: false,
   },
-);
+};
+
+const data = await apiInstance.createApplication(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -149,7 +151,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteApplication**
-> DeleteAsyncResponse deleteApplication(applicationId)
+> DeleteAsyncResponse deleteApplication(request: ApplicationsApiDeleteApplicationRequest)
 
 Delete a specific Application in your account.
 
@@ -158,16 +160,17 @@ Delete a specific Application in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsApiDeleteApplicationRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteApplication(
-  // applicationId: A unique integer value identifying the application.
-  1,
-);
+const request: ApplicationsApiDeleteApplicationRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+};
+
+const data = await apiInstance.deleteApplication(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -209,7 +212,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listApplications**
-> PaginatedApplicationList listApplications(active?, fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, name?, ordering?, page?, pageSize?, search?)
+> PaginatedApplicationList listApplications(request: ApplicationsApiListApplicationsRequest)
 
 List all Applications owned by your account.
 
@@ -218,36 +221,37 @@ List all Applications owned by your account.
 
 ```typescript
 import { createConfiguration, ApplicationsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsApiListApplicationsRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listApplications(
-  // active: Filter by active status. (optional)
-  true,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "last_editor_example",
-  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "name_example",
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // search: A search term. (optional)
-  "search_example",
-);
+const request: ApplicationsApiListApplicationsRequest = {
+    // Filter by active status. (optional)
+  active: true,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "last_editor_example",
+    // Filter by last modified date (greater than or equal). (optional)
+  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (less than or equal). (optional)
+  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "name_example",
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // A search term. (optional)
+  search: "search_example",
+};
+
+const data = await apiInstance.listApplications(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -299,7 +303,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateApplication**
-> ApplicationResponse partialUpdateApplication(applicationId, patchedApplicationRequest?)
+> ApplicationResponse partialUpdateApplication(request: ApplicationsApiPartialUpdateApplicationRequest)
 
 Update one or more fields of an existing Application without affecting other fields.
 
@@ -308,17 +312,16 @@ Update one or more fields of an existing Application without affecting other fie
 
 ```typescript
 import { createConfiguration, ApplicationsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsApiPartialUpdateApplicationRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateApplication(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // patchedApplicationRequest (optional)
-  {
+const request: ApplicationsApiPartialUpdateApplicationRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+  
+  patchedApplicationRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     modules: {
       cache: null,
@@ -329,7 +332,9 @@ const data = await apiInstance.partialUpdateApplication(
     active: true,
     debug: false,
   },
-);
+};
+
+const data = await apiInstance.partialUpdateApplication(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -372,7 +377,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveApplication**
-> ApplicationResponse retrieveApplication(applicationId, fields?)
+> ApplicationResponse retrieveApplication(request: ApplicationsApiRetrieveApplicationRequest)
 
 Retrieve details of a specific Application in your account.
 
@@ -381,18 +386,19 @@ Retrieve details of a specific Application in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsApiRetrieveApplicationRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveApplication(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: ApplicationsApiRetrieveApplicationRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveApplication(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -435,7 +441,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateApplication**
-> ApplicationResponse updateApplication(applicationId, applicationRequest)
+> ApplicationResponse updateApplication(request: ApplicationsApiUpdateApplicationRequest)
 
 Update an existing Application. This replaces the entire Application with the new data provided.
 
@@ -444,17 +450,16 @@ Update an existing Application. This replaces the entire Application with the ne
 
 ```typescript
 import { createConfiguration, ApplicationsApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsApiUpdateApplicationRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateApplication(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // applicationRequest
-  {
+const request: ApplicationsApiUpdateApplicationRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+  
+  applicationRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     modules: {
       cache: null,
@@ -465,7 +470,9 @@ const data = await apiInstance.updateApplication(
     active: true,
     debug: false,
   },
-);
+};
+
+const data = await apiInstance.updateApplication(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

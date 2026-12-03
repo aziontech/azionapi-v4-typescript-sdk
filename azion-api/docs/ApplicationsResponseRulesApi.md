@@ -14,7 +14,7 @@ Method | HTTP request | Description
 
 
 # **createApplicationResponseRule**
-> ResponsePhaseRuleResponse createApplicationResponseRule(applicationId, responsePhaseRuleRequest)
+> ResponsePhaseRuleResponse createApplicationResponseRule(request: ApplicationsResponseRulesApiCreateApplicationResponseRuleRequest)
 
 Create a new Rule for a specific Application in your account.
 
@@ -23,17 +23,16 @@ Create a new Rule for a specific Application in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsResponseRulesApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsResponseRulesApiCreateApplicationResponseRuleRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsResponseRulesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.createApplicationResponseRule(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // responsePhaseRuleRequest
-  {
+const request: ApplicationsResponseRulesApiCreateApplicationResponseRuleRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+  
+  responsePhaseRuleRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     criteria: [
@@ -51,7 +50,9 @@ const data = await apiInstance.createApplicationResponseRule(
     ],
     description: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.createApplicationResponseRule(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -94,7 +95,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **deleteApplicationResponseRule**
-> DeleteAsyncResponse deleteApplicationResponseRule(applicationId, responseRuleId)
+> DeleteAsyncResponse deleteApplicationResponseRule(request: ApplicationsResponseRulesApiDeleteApplicationResponseRuleRequest)
 
 Delete a specific Rule in your account.
 
@@ -103,18 +104,19 @@ Delete a specific Rule in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsResponseRulesApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsResponseRulesApiDeleteApplicationResponseRuleRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsResponseRulesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.deleteApplicationResponseRule(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // responseRuleId: A unique integer value identifying the response rule.
-  1,
-);
+const request: ApplicationsResponseRulesApiDeleteApplicationResponseRuleRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // A unique integer value identifying the response rule.
+  responseRuleId: 1,
+};
+
+const data = await apiInstance.deleteApplicationResponseRule(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -157,7 +159,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **listApplicationResponseRules**
-> PaginatedResponsePhaseRuleList listApplicationResponseRules(applicationId, description?, fields?, id?, lastEditor?, lastModifiedGte?, lastModifiedLte?, name?, orderGte?, orderLte?, ordering?, page?, pageSize?, search?)
+> PaginatedResponsePhaseRuleList listApplicationResponseRules(request: ApplicationsResponseRulesApiListApplicationResponseRulesRequest)
 
 List all Rules for a specific Application owned by your account.
 
@@ -166,42 +168,43 @@ List all Rules for a specific Application owned by your account.
 
 ```typescript
 import { createConfiguration, ApplicationsResponseRulesApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsResponseRulesApiListApplicationResponseRulesRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsResponseRulesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.listApplicationResponseRules(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // description: Filter by description (case-insensitive, partial match). (optional)
-  "description_example",
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-  // id: Filter by id (accepts comma-separated values). (optional)
-  1,
-  // lastEditor: Filter by last editor (case-insensitive, partial match). (optional)
-  "last_editor_example",
-  // lastModifiedGte: Filter by last modified date (greater than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // lastModifiedLte: Filter by last modified date (less than or equal). (optional)
-  new Date('1970-01-01T00:00:00.00Z'),
-  // name: Filter by name (case-insensitive, partial match). (optional)
-  "name_example",
-  // orderGte: Filter by order (greater than or equal). (optional)
-  1,
-  // orderLte: Filter by order (less than or equal). (optional)
-  1,
-  // ordering: Which field to use when ordering the results. (optional)
-  "ordering_example",
-  // page: A page number within the paginated result set. (optional)
-  1,
-  // pageSize: A numeric value that indicates the number of items per page. (optional)
-  1,
-  // search: A search term. (optional)
-  "search_example",
-);
+const request: ApplicationsResponseRulesApiListApplicationResponseRulesRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // Filter by description (case-insensitive, partial match). (optional)
+  description: "description_example",
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+    // Filter by id (accepts comma-separated values). (optional)
+  id: 1,
+    // Filter by last editor (case-insensitive, partial match). (optional)
+  lastEditor: "last_editor_example",
+    // Filter by last modified date (greater than or equal). (optional)
+  lastModifiedGte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by last modified date (less than or equal). (optional)
+  lastModifiedLte: new Date('1970-01-01T00:00:00.00Z'),
+    // Filter by name (case-insensitive, partial match). (optional)
+  name: "name_example",
+    // Filter by order (greater than or equal). (optional)
+  orderGte: 1,
+    // Filter by order (less than or equal). (optional)
+  orderLte: 1,
+    // Which field to use when ordering the results. (optional)
+  ordering: "ordering_example",
+    // A page number within the paginated result set. (optional)
+  page: 1,
+    // A numeric value that indicates the number of items per page. (optional)
+  pageSize: 1,
+    // A search term. (optional)
+  search: "search_example",
+};
+
+const data = await apiInstance.listApplicationResponseRules(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -256,7 +259,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **partialUpdateApplicationResponseRule**
-> ResponsePhaseRuleResponse partialUpdateApplicationResponseRule(applicationId, responseRuleId, patchedResponsePhaseRuleRequest?)
+> ResponsePhaseRuleResponse partialUpdateApplicationResponseRule(request: ApplicationsResponseRulesApiPartialUpdateApplicationResponseRuleRequest)
 
 Update one or more fields of an existing Application Rule  without affecting other fields.
 
@@ -265,19 +268,18 @@ Update one or more fields of an existing Application Rule  without affecting oth
 
 ```typescript
 import { createConfiguration, ApplicationsResponseRulesApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsResponseRulesApiPartialUpdateApplicationResponseRuleRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsResponseRulesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.partialUpdateApplicationResponseRule(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // responseRuleId: A unique integer value identifying the response rule.
-  1,
-  // patchedResponsePhaseRuleRequest (optional)
-  {
+const request: ApplicationsResponseRulesApiPartialUpdateApplicationResponseRuleRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // A unique integer value identifying the response rule.
+  responseRuleId: 1,
+  
+  patchedResponsePhaseRuleRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     criteria: [
@@ -295,7 +297,9 @@ const data = await apiInstance.partialUpdateApplicationResponseRule(
     ],
     description: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.partialUpdateApplicationResponseRule(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -339,7 +343,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **retrieveApplicationResponseRule**
-> ResponsePhaseRuleResponse retrieveApplicationResponseRule(applicationId, responseRuleId, fields?)
+> ResponsePhaseRuleResponse retrieveApplicationResponseRule(request: ApplicationsResponseRulesApiRetrieveApplicationResponseRuleRequest)
 
 Retrieve details of a specific Rule in your account.
 
@@ -348,20 +352,21 @@ Retrieve details of a specific Rule in your account.
 
 ```typescript
 import { createConfiguration, ApplicationsResponseRulesApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsResponseRulesApiRetrieveApplicationResponseRuleRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsResponseRulesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.retrieveApplicationResponseRule(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // responseRuleId: A unique integer value identifying the response rule.
-  1,
-  // fields: Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
-  "fields_example",
-);
+const request: ApplicationsResponseRulesApiRetrieveApplicationResponseRuleRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // A unique integer value identifying the response rule.
+  responseRuleId: 1,
+    // Comma-separated list of field names to include in the response. Nested fields can be accessed using dot notation. (optional)
+  fields: "fields_example",
+};
+
+const data = await apiInstance.retrieveApplicationResponseRule(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -405,7 +410,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateApplicationResponseRule**
-> ResponsePhaseRuleResponse updateApplicationResponseRule(applicationId, responseRuleId, responsePhaseRuleRequest)
+> ResponsePhaseRuleResponse updateApplicationResponseRule(request: ApplicationsResponseRulesApiUpdateApplicationResponseRuleRequest)
 
 Update an existing Rule. This replaces the entire Rule with the new data provided.
 
@@ -414,19 +419,18 @@ Update an existing Rule. This replaces the entire Rule with the new data provide
 
 ```typescript
 import { createConfiguration, ApplicationsResponseRulesApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsResponseRulesApiUpdateApplicationResponseRuleRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsResponseRulesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateApplicationResponseRule(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // responseRuleId: A unique integer value identifying the response rule.
-  1,
-  // responsePhaseRuleRequest
-  {
+const request: ApplicationsResponseRulesApiUpdateApplicationResponseRuleRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+    // A unique integer value identifying the response rule.
+  responseRuleId: 1,
+  
+  responsePhaseRuleRequest: {
     name: "jUR,rZ#UM/?R,Fp^l6$ARj",
     active: true,
     criteria: [
@@ -444,7 +448,9 @@ const data = await apiInstance.updateApplicationResponseRule(
     ],
     description: "jUR,rZ#UM/?R,Fp^l6$ARj",
   },
-);
+};
+
+const data = await apiInstance.updateApplicationResponseRule(request);
 console.log('API called successfully. Returned data:', data);
 ```
 
@@ -488,7 +494,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](README.md#documentation-for-api-endpoints) [[Back to Model list]](README.md#documentation-for-models) [[Back to README]](README.md)
 
 # **updateApplicationResponseRulesOrder**
-> PaginatedResponsePhaseRuleList updateApplicationResponseRulesOrder(applicationId, applicationResponsePhaseRuleEngineOrderRequest, search?)
+> PaginatedResponsePhaseRuleList updateApplicationResponseRulesOrder(request: ApplicationsResponseRulesApiUpdateApplicationResponseRulesOrderRequest)
 
 Reorder all Rules for a specific Application owned by your account.
 
@@ -497,24 +503,25 @@ Reorder all Rules for a specific Application owned by your account.
 
 ```typescript
 import { createConfiguration, ApplicationsResponseRulesApi } from '@aziontech/azion-api-v4-sdk';
+import type { ApplicationsResponseRulesApiUpdateApplicationResponseRulesOrderRequest } from '@aziontech/azion-api-v4-sdk';
 
 const configuration = createConfiguration();
 const apiInstance = new ApplicationsResponseRulesApi(configuration);
 
-// The parameters are positional, in the order of the signature above. To skip an optional
-// one, pass undefined.
-const data = await apiInstance.updateApplicationResponseRulesOrder(
-  // applicationId: A unique integer value identifying the application.
-  1,
-  // applicationResponsePhaseRuleEngineOrderRequest
-  {
+const request: ApplicationsResponseRulesApiUpdateApplicationResponseRulesOrderRequest = {
+    // A unique integer value identifying the application.
+  applicationId: 1,
+  
+  applicationResponsePhaseRuleEngineOrderRequest: {
     order: [
       1,
     ],
   },
-  // search: A search term. (optional)
-  "search_example",
-);
+    // A search term. (optional)
+  search: "search_example",
+};
+
+const data = await apiInstance.updateApplicationResponseRulesOrder(request);
 console.log('API called successfully. Returned data:', data);
 ```
 

@@ -23,7 +23,7 @@ flowchart TD
 | Generate | [`generate.yaml`](../.github/workflows/generate.yaml) | PR opened or updated | `azion-api/` regenerated and committed to the PR branch |
 | Validate | [`ci.yml`](../.github/workflows/ci.yml) | PR to `main` | Build and `npm pack --dry-run` |
 | Gate | [`ossf-scorecard.yml`](../.github/workflows/ossf-scorecard.yml) | PR to `main`, weekly | Required status check |
-| Release | [`release.yaml`](../.github/workflows/release.yaml) | Push to `main` that changes `azion-api/**`, or manual | Tag, npm version, GitHub Release |
+| Release | [`release.yaml`](../.github/workflows/release.yaml) | Push to `main` that changes `azion-api/**` | Tag, npm version, GitHub Release |
 
 ## 1. Spec update
 
@@ -169,18 +169,16 @@ the generation is not reproducible.
 .github/scripts/release-notes.sh v0.4.0 v0.5.0
 ```
 
-**Trigger a release by hand.** Run the `Release` workflow from the Actions tab on `main`
-(`workflow_dispatch`). It tags and publishes the current `main` like a merge would. Starting
-it from another branch does nothing: the `tag` job only runs on `main`. If the current commit
-is already tagged, no new tag is created and the publish is attempted for the existing tag,
-which npm rejects when that version is already published.
-
 **Recover from a failed publish.** The tag is created before the publish. If the publish fails,
 the tag exists but the version is not on npm. Fix the cause (for example, the trusted
 publisher setup) and re-run the failed workflow run from the Actions tab. The commit is
 already tagged, so the `tag` job creates nothing and the `publish` job publishes that same
 tag, followed by the GitHub Release. Do not delete the tag: re-running is enough, and npm does
-not allow republishing a version that was already published.
+not allow republishing a version that was already published. GitHub only lets you re-run a
+workflow for a limited time, so do it soon after the failure.
+
+There is no manual trigger: a release only starts from a push to `main` that changes
+`azion-api/**`.
 
 ## Troubleshooting
 

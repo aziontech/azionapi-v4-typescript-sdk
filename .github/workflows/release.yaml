@@ -7,7 +7,6 @@ on:
     # The tag is the npm version, so only bump when the published package changes.
     paths:
       - 'azion-api/**'
-  workflow_dispatch:
 
 permissions: {}
 
@@ -17,9 +16,6 @@ concurrency:
 
 jobs:
   tag:
-    # github-tag-action tags whatever branch it runs on, and workflow_dispatch can be started
-    # from any branch, so only main may create a version.
-    if: github.ref == 'refs/heads/main'
     permissions:
       contents: write # pushes the version tag
     runs-on: ubuntu-latest

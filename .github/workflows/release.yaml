@@ -17,6 +17,9 @@ concurrency:
 
 jobs:
   tag:
+    # github-tag-action tags whatever branch it runs on, and workflow_dispatch can be started
+    # from any branch, so only main may create a version.
+    if: github.ref == 'refs/heads/main'
     permissions:
       contents: write # pushes the version tag
     runs-on: ubuntu-latest
@@ -120,6 +123,12 @@ jobs:
           if gh release view "$NEW_TAG" >/dev/null 2>&1; then
             echo "Release $NEW_TAG already exists, nothing to do."
             exit 0
+          fi
+
+          # github-tag-action leaves old_tag empty when the commit was already tagged (a re-run),
+          # so fall back to the tag that precedes the new one.
+          if [ -z "$OLD_TAG" ]; then
+            OLD_TAG=$(git describe --tags --abbrev=0 --match 'v[0-9]*' "${NEW_TAG}^")
           fi
 
           .github/scripts/release-notes.sh "$OLD_TAG" "$NEW_TAG" > release-notes.md

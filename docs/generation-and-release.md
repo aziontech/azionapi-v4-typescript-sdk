@@ -85,9 +85,16 @@ touch CI, docs or the spec itself do not create a version. Runs are serialized
 
 ### `tag` job
 
-Uses [`github-tag-action`](https://github.com/anothrNick/github-tag-action) to create the
-next `vX.Y.Z` tag on the merge commit. The bump is **minor** by default. To choose another
-one, put a keyword in the merge commit message:
+Runs only on `main`. Uses [`github-tag-action`](https://github.com/anothrNick/github-tag-action)
+to create the next `vX.Y.Z` tag on the merge commit, starting from the highest `vX.Y.Z` tag in
+the repository.
+
+The action reads the messages of **all commits since the previous tag** (not only the last
+one) and looks for a keyword in them. If several keywords are present, the highest one wins
+(`#major`, then `#minor`, then `#patch`). With no keyword the bump is **minor**. Since the
+spec update PRs always have the same title and the bot commit has a fixed message, a release
+is minor unless someone adds a keyword, for example by editing the squash commit message when
+merging:
 
 | Keyword | Bump |
 | --- | --- |
@@ -163,12 +170,17 @@ the generation is not reproducible.
 ```
 
 **Trigger a release by hand.** Run the `Release` workflow from the Actions tab on `main`
-(`workflow_dispatch`). It tags and publishes the current `main` like a merge would.
+(`workflow_dispatch`). It tags and publishes the current `main` like a merge would. Starting
+it from another branch does nothing: the `tag` job only runs on `main`. If the current commit
+is already tagged, no new tag is created and the publish is attempted for the existing tag,
+which npm rejects when that version is already published.
 
 **Recover from a failed publish.** The tag is created before the publish. If the publish fails,
 the tag exists but the version is not on npm. Fix the cause (for example, the trusted
-publisher setup), delete the tag, and run the `Release` workflow again from `main`. Only do
-this if the version was never published: npm does not allow republishing a version.
+publisher setup) and re-run the failed workflow run from the Actions tab. The commit is
+already tagged, so the `tag` job creates nothing and the `publish` job publishes that same
+tag, followed by the GitHub Release. Do not delete the tag: re-running is enough, and npm does
+not allow republishing a version that was already published.
 
 ## Troubleshooting
 

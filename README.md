@@ -15,7 +15,7 @@ The generated SDK lives in [`azion-api/`](./azion-api) and is published to npm a
 | `azion-api/` | Generated TypeScript SDK — do not edit by hand |
 | `templates/typescript/` | Overrides for the generator's built-in templates |
 | `openapitools.json` | Pins the OpenAPI Generator version used by `openapi-generator-cli` |
-| `OPENAPI_GENERATOR_NOTES.md` | Known issues when generating from `azion-api.yaml` |
+| `docs/` | Documentation: [generation and release flow](./docs/generation-and-release.md) and [generator notes](./docs/OPENAPI_GENERATOR_NOTES.md), the known issues when generating from `azion-api.yaml` |
 
 ## Prerequisites
 
@@ -86,7 +86,7 @@ sed -i '' 's#{{\#lambda.pascalcase}}{{name}}{{/lambda.pascalcase}}Authentication
 
 1. Replace `azion-api.yaml` with the new spec.
 2. Check it for regex patterns the generator can't handle (see
-   [OPENAPI_GENERATOR_NOTES.md](./OPENAPI_GENERATOR_NOTES.md)):
+   [OPENAPI_GENERATOR_NOTES.md](./docs/OPENAPI_GENERATOR_NOTES.md)):
 
    ```sh
    grep -nE "pattern: .+\^" azion-api.yaml
@@ -165,7 +165,7 @@ See [`azion-api/README.md`](./azion-api/README.md) and the per-API docs in
 
 - **`Before caret only new line is allowed!`** — a `pattern` in the spec has a `^` that
   isn't at the start of the regex. See
-  [OPENAPI_GENERATOR_NOTES.md](./OPENAPI_GENERATOR_NOTES.md) for the cause and fix.
+  [OPENAPI_GENERATOR_NOTES.md](./docs/OPENAPI_GENERATOR_NOTES.md) for the cause and fix.
 
 ## License
 

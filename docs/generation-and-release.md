@@ -64,7 +64,7 @@ commit. That is why the build runs inside `generate.yaml`, and it also prevents 
 
 > The generated code in `azion-api/` must not be edited by hand. Fix the spec, the
 > [templates](../templates/typescript) or the generator options instead, and regenerate.
-> Known generator issues are in [OPENAPI_GENERATOR_NOTES.md](../OPENAPI_GENERATOR_NOTES.md).
+> Known generator issues are in [OPENAPI_GENERATOR_NOTES.md](./OPENAPI_GENERATOR_NOTES.md).
 
 ## 3. Review
 
@@ -176,7 +176,7 @@ this if the version was never published: npm does not allow republishing a versi
 | --- | --- |
 | Workflow ends with "Commit message does not match" | The last commit of the PR is not `chore: updated YAML files` |
 | Workflow ends with "azion-api.yaml not modified" | The spec is identical to `main`, or the PR changes another file |
-| `Before caret only new line is allowed!` | A `pattern` in the spec has a `^` that is not at the start; see [OPENAPI_GENERATOR_NOTES.md](../OPENAPI_GENERATOR_NOTES.md) |
+| `Before caret only new line is allowed!` | A `pattern` in the spec has a `^` that is not at the start; see [OPENAPI_GENERATOR_NOTES.md](./OPENAPI_GENERATOR_NOTES.md) |
 | Generation fails at `npm run build` | The generated code does not compile; check the spec and the template overrides |
 | `publish` fails with `ENEEDAUTH` or `E404` | The trusted publisher is not registered on npm, or the workflow file name does not match |
 | No release after a merge | The merge did not touch `azion-api/**`, or the commit message has `#none` |
